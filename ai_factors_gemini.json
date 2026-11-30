@@ -1,33 +1,33 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27 16:42",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30 16:33",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 15.0,
+    "sector": 17.0,
     "macro": 7.0,
-    "trend": 7.0
+    "trend": 8.0
   },
-  "ai_sentiment_index": 72.5,
-  "summary": "全球股市在經歷一個月的下跌後反彈，歐洲股市上揚，亞洲股市連續第二日走高，但聯準會升息預期及中國資本市場風險防禦仍需關注。",
+  "ai_sentiment_index": 80.0,
+  "summary": "在科技股強勁反彈和那斯達克指數大漲的帶動下，台灣股市預計將呈現樂觀走勢，儘管中國銀行降息和美國大型AI股上市可能帶來一些不確定性。",
   "news_zh": [
-    "歐洲股市因關稅擔憂緩解及歐洲央行領導層穩定而收高。",
-    "全球股市在經歷一個月的下跌後反彈，美元有望實現第三個月上漲。",
-    "中國將加強防範資本市場的輸入性風險，並有國家隊進場提振市場。",
-    "亞洲股市連續第二日上漲，美國公債殖利率下滑。",
-    "儘管股市動盪，聯準會仍可能升息。",
-    "半導體銷售預計在2027年達到2.6兆美元，相關股票值得關注。"
+    "亞洲股市反彈，輝達表現受關注。",
+    "那斯達克指數跳漲超過2%，投資者情緒改善。",
+    "中國銀行據報將下調銀行間活期存款利率。",
+    "台灣監管機構表示市場穩定措施終將結束。",
+    "大型AI股上市削弱了美國股市的關鍵支撐。",
+    "費城半導體指數強勁反彈，記憶體股在大幅拋售後是否值得買入引發討論。"
   ],
   "news": [
-    "[Reuters] Turkey's capital markets catch cold from funds crisis - Reuters - Turkey's capital markets catch cold from funds crisis&nbsp;&nbsp;Reuters",
-    "[Reuters] US, Qatar to help Venezuela clear regional development bank arrears, sources say - Reuters - US, Qatar to help Venezuela clear regional development bank arrears, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] European stocks end higher on easing tariff fears, ECB leadership continuity - Reuters - European stocks end higher on easing tariff fears, ECB leadership continuity&nbsp;&nbsp;Reuters",
-    "[Reuters] Shares bounce after bruising month, dollar on course for third monthly gain - Reuters - Shares bounce after bruising month, dollar on course for third monthly gain&nbsp;&nbsp;Reuters",
-    "[Reuters] China to strengthen defense against imported risks in capital markets - Reuters - China to strengthen defense against imported risks in capital markets&nbsp;&nbsp;Reuters",
-    "[Reuters] VIEW China markets surge as Beijing unleashes national team - Reuters - VIEW China markets surge as Beijing unleashes national team&nbsp;&nbsp;Reuters",
-    "[Reuters] Morning Bid: Is this a dead turkey bounce? - Reuters - Morning Bid: Is this a dead turkey bounce?&nbsp;&nbsp;Reuters",
-    "[Reuters] Europe CEO sentiment hits two-year high, survey says - Reuters - Europe CEO sentiment hits two-year high, survey says&nbsp;&nbsp;Reuters",
-    "[Semis] Hawkish Fed poised to raise rates despite stock market turmoil - Financial Times - Hawkish Fed poised to raise rates despite stock market turmoil&nbsp;&nbsp;Financial Times",
-    "[Semis] Asian Stocks Rise for Second Day, Treasuries Slip: Markets Wrap - Bloomberg.com - Asian Stocks Rise for Second Day, Treasuries Slip: Markets Wrap&nbsp;&nbsp;Bloomberg.com"
+    "[Reuters] Giant AI stock listings undercut key source of support for US stocks - Reuters - Giant AI stock listings undercut key source of support for US stocks&nbsp;&nbsp;Reuters",
+    "[Reuters] Morning Bid: Mr Huang goes to Washington - Reuters - Morning Bid: Mr Huang goes to Washington&nbsp;&nbsp;Reuters",
+    "[Reuters] Chinese banks to cut rate on interbank demand deposits, sources say - Reuters - Chinese banks to cut rate on interbank demand deposits, sources say&nbsp;&nbsp;Reuters",
+    "[Reuters] Market stabilisation measures will eventually end, Taiwan regulator says - Reuters - Market stabilisation measures will eventually end, Taiwan regulator says&nbsp;&nbsp;Reuters",
+    "[Reuters] Asia shares bounce, Nvidia under the microscope - Reuters - Asia shares bounce, Nvidia under the microscope&nbsp;&nbsp;Reuters",
+    "[Reuters] Indian shares advance as markets head for best month in six years - Reuters - Indian shares advance as markets head for best month in six years&nbsp;&nbsp;Reuters",
+    "[Reuters] Australia's financial system faces rising risks from AI, central banker says - Reuters - Australia's financial system faces rising risks from AI, central banker says&nbsp;&nbsp;Reuters",
+    "[Reuters] South Korea to increase size of stock stabilisation fund after market slump - Reuters - South Korea to increase size of stock stabilisation fund after market slump&nbsp;&nbsp;Reuters",
+    "[Semis] Nasdaq to expand trading hours. What does that mean? - NewsNation - Nasdaq to expand trading hours. What does that mean?&nbsp;&nbsp;NewsNation",
+    "[Semis] Markets Brief: Are Memory Stocks a Buy After Their Big Selloff? - Morningstar - Markets Brief: Are Memory Stocks a Buy After Their Big Selloff?&nbsp;&nbsp;Morningstar"
   ],
   "debug_error": ""
 }
