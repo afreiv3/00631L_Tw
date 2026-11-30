@@ -6128,18 +6128,18 @@
     },
     {
       "date": "2026-11-30",
-      "time": "11:15",
-      "price": 26.81,
-      "score": 42,
+      "time": "11:30",
+      "price": 27.08,
+      "score": 60,
       "zone": "amber",
-      "quant_sum": 28,
+      "quant_sum": 45,
       "ai_sum": 15,
       "ai_ok": true,
       "factors": {
         "pattern": {
-          "pts": 10.0,
+          "pts": 20,
           "max": 20,
-          "note": "開+5.9%、小幅回落，型態中性"
+          "note": "現價守在開盤之上(開+5.9%) → 有利"
         },
         "sector": {
           "pts": 10,
@@ -6147,19 +6147,19 @@
           "note": "美股Black Friday Nasdaq +2.31%、週漲+6.68%偏強，但SOX仍熊市（8,454，-42.5%），NVDA CEO辭職(-10.1%)，AVGO近ATH（+AI），板塊分歧評10分"
         },
         "entry": {
-          "pts": 7.5,
-          "max": 15,
-          "note": "現價在區間中段(43%)"
-        },
-        "volume": {
           "pts": 0,
           "max": 15,
-          "note": "推估量約均量1.9倍 → 爆量(疑換手/出貨)"
+          "note": "現價在區間上緣(83%) → 屬追高"
+        },
+        "volume": {
+          "pts": 15,
+          "max": 15,
+          "note": "推估量約均量0.9倍 → 正常"
         },
         "vwap": {
           "pts": 10,
           "max": 10,
-          "note": "現價在VWAP之上(+0.05%) → 有利"
+          "note": "現價在VWAP之上(+0.72%) → 有利"
         },
         "macro": {
           "pts": 5,
