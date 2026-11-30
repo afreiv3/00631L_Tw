@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27 17:36 (Taipei)",
+  "updated": "2026-11-30 09:00 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6106,6 +6106,69 @@
           "pts": 2,
           "max": 10,
           "note": "加權11/27收39,308，兩連陽結構稍改善；但仍低於年線(~39,551)且季線~45,000壓力不變，外資連10賣超，中期偏空確立，給2分。"
+        }
+      },
+      "paper": {
+        "cash": 940973,
+        "equity": 940973,
+        "market_value": 0,
+        "return_pct": -5.9,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 16,
+        "wins": 5,
+        "win_rate": 31.2,
+        "realized_pnl": -59027
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "09:00",
+      "price": null,
+      "score": 45,
+      "zone": "amber",
+      "quant_sum": 30,
+      "ai_sum": 15,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 10,
+          "max": 20,
+          "note": "美股Black Friday Nasdaq +2.31%、週漲+6.68%偏強，但SOX仍熊市（8,454，-42.5%），NVDA CEO辭職(-10.1%)，AVGO近ATH（+AI），板塊分歧評10分"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 5,
+          "max": 10,
+          "note": "Fed 12月升息機率高、核心PCE 3.3-3.8%，10年期殖利率約5%，WTI約$83伊朗戰事油價偏高，系統性風險略升溫，評略波動5分"
+        },
+        "trend": {
+          "pts": 0,
+          "max": 10,
+          "note": "台股11/27收39,308，低於年線(~39,551)且遠低於季線(~45,000)，外資連10賣超月賣超逾1.1兆，結構偏空，評跌破/轉弱0分"
         }
       },
       "paper": {
