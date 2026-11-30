@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 11:45 (Taipei)",
+  "updated": "2026-11-30 12:00 (Taipei)",
   "history": [
     {
       "date": "2026-09-07",
@@ -3467,16 +3467,16 @@
     },
     {
       "date": "2026-11-30",
-      "time": "11:45",
-      "price": 27.55,
-      "tier1": 38,
+      "time": "12:00",
+      "price": 27.64,
+      "tier1": 45,
       "ai_index": 50.0,
       "target": 0.0,
       "zone": "red",
       "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
       "gate_open": false,
       "market_ok": false,
-      "asset_trend_ok": false,
+      "asset_trend_ok": true,
       "ai_ok": false,
       "summary": "（今日盤前判讀尚未產生，暫以中性計）",
       "news": [],
@@ -3507,7 +3507,7 @@
         "cooldown_remaining": 0,
         "last_action": "SELL",
         "last_action_reason": "DATA_INVALID_NO_TRADE",
-        "tier1": 38,
+        "tier1": 45,
         "ai_index": 50.0,
         "target": 0.0,
         "zone": "red",
