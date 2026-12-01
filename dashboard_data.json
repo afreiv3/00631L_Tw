@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 09:15 (Taipei)",
+  "updated": "2026-12-01 09:30 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6190,18 +6190,18 @@
     },
     {
       "date": "2026-12-01",
-      "time": "09:15",
-      "price": null,
-      "score": 47,
+      "time": "09:30",
+      "price": 28.09,
+      "score": 62,
       "zone": "amber",
-      "quant_sum": 30,
+      "quant_sum": 45,
       "ai_sum": 17,
       "ai_ok": true,
       "factors": {
         "pattern": {
-          "pts": 10.0,
+          "pts": 20,
           "max": 20,
-          "note": "盤中資料缺，型態以中性計"
+          "note": "現價守在開盤之上(開+0.2%) → 有利"
         },
         "sector": {
           "pts": 12,
@@ -6209,19 +6209,19 @@
           "note": "11/30 Nasdaq+1.45%、NVDA+1.4%、SOX 11/27+4.69%，隔夜AI科技偏強；但SOX仍在技術熊市（距ATH -37%）、NVDA CEO辭職後信心未完全恢復，分歧偏強，給12分"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 0,
           "max": 15,
-          "note": "區間資料缺，以中性計"
+          "note": "現價在區間上緣(100%) → 屬追高"
         },
         "volume": {
-          "pts": 7.5,
+          "pts": 15,
           "max": 15,
-          "note": "量能資料缺，以中性計"
+          "note": "推估量約均量0.9倍 → 正常"
         },
         "vwap": {
-          "pts": 5.0,
+          "pts": 10,
           "max": 10,
-          "note": "VWAP 資料缺，以中性計"
+          "note": "現價在VWAP之上(+0.58%) → 有利"
         },
         "macro": {
           "pts": 3,
