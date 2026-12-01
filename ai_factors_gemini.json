@@ -1,33 +1,33 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30 16:33",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02 00:10",
   "model": "gemini-2.5-flash",
   "factors": {
     "sector": 17.0,
-    "macro": 7.0,
+    "macro": 8.0,
     "trend": 8.0
   },
-  "ai_sentiment_index": 80.0,
-  "summary": "在科技股強勁反彈和那斯達克指數大漲的帶動下，台灣股市預計將呈現樂觀走勢，儘管中國銀行降息和美國大型AI股上市可能帶來一些不確定性。",
+  "ai_sentiment_index": 82.5,
+  "summary": "全球股市在科技股領漲下迎來12月開局，美元走軟，市場關注聯準會動向與AI發展。",
   "news_zh": [
-    "亞洲股市反彈，輝達表現受關注。",
-    "那斯達克指數跳漲超過2%，投資者情緒改善。",
-    "中國銀行據報將下調銀行間活期存款利率。",
-    "台灣監管機構表示市場穩定措施終將結束。",
-    "大型AI股上市削弱了美國股市的關鍵支撐。",
-    "費城半導體指數強勁反彈，記憶體股在大幅拋售後是否值得買入引發討論。"
+    "全球股市12月開局上漲，美元走軟。",
+    "華爾街期貨預示科技股帶動市場進一步上漲。",
+    "投資者關注輝達執行長黃仁勳的聽證會，帶動道瓊、標普500和那斯達克100期貨上漲。",
+    "聯準會可能影響股市表現，市場擔憂其政策。",
+    "社團法人準備因應AI數據中心融資放緩。",
+    "油價衝擊未阻礙2026年經濟成長，聯準會面臨困境。"
   ],
   "news": [
-    "[Reuters] Giant AI stock listings undercut key source of support for US stocks - Reuters - Giant AI stock listings undercut key source of support for US stocks&nbsp;&nbsp;Reuters",
-    "[Reuters] Morning Bid: Mr Huang goes to Washington - Reuters - Morning Bid: Mr Huang goes to Washington&nbsp;&nbsp;Reuters",
-    "[Reuters] Chinese banks to cut rate on interbank demand deposits, sources say - Reuters - Chinese banks to cut rate on interbank demand deposits, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] Market stabilisation measures will eventually end, Taiwan regulator says - Reuters - Market stabilisation measures will eventually end, Taiwan regulator says&nbsp;&nbsp;Reuters",
-    "[Reuters] Asia shares bounce, Nvidia under the microscope - Reuters - Asia shares bounce, Nvidia under the microscope&nbsp;&nbsp;Reuters",
-    "[Reuters] Indian shares advance as markets head for best month in six years - Reuters - Indian shares advance as markets head for best month in six years&nbsp;&nbsp;Reuters",
-    "[Reuters] Australia's financial system faces rising risks from AI, central banker says - Reuters - Australia's financial system faces rising risks from AI, central banker says&nbsp;&nbsp;Reuters",
-    "[Reuters] South Korea to increase size of stock stabilisation fund after market slump - Reuters - South Korea to increase size of stock stabilisation fund after market slump&nbsp;&nbsp;Reuters",
-    "[Semis] Nasdaq to expand trading hours. What does that mean? - NewsNation - Nasdaq to expand trading hours. What does that mean?&nbsp;&nbsp;NewsNation",
-    "[Semis] Markets Brief: Are Memory Stocks a Buy After Their Big Selloff? - Morningstar - Markets Brief: Are Memory Stocks a Buy After Their Big Selloff?&nbsp;&nbsp;Morningstar"
+    "[Reuters] World stocks kick off December with gains, dollar eases - Reuters - World stocks kick off December with gains, dollar eases&nbsp;&nbsp;Reuters",
+    "[Reuters] COMMENTARY: Morning Bid: Final hurdles of wild 2026 - Reuters - COMMENTARY: Morning Bid: Final hurdles of wild 2026&nbsp;&nbsp;Reuters",
+    "[Reuters] Indonesia's succession of setbacks for market sentiment in 2026 - Reuters - Indonesia's succession of setbacks for market sentiment in 2026&nbsp;&nbsp;Reuters",
+    "[Reuters] Tesla registrations rise across Europe in November, Norway bucks trend - Reuters - Tesla registrations rise across Europe in November, Norway bucks trend&nbsp;&nbsp;Reuters",
+    "[Reuters] German coalition agrees to scale back early retirement option, sources say - Reuters - German coalition agrees to scale back early retirement option, sources say&nbsp;&nbsp;Reuters",
+    "[Reuters] RBI eases FX curbs, restores half of oil refiners' dollar demand to market - Reuters - RBI eases FX curbs, restores half of oil refiners' dollar demand to market&nbsp;&nbsp;Reuters",
+    "[Reuters] COMMENTARY: Oil shock didn't stall 2026 growth, leaving the Fed at sea - Reuters - COMMENTARY: Oil shock didn't stall 2026 growth, leaving the Fed at sea&nbsp;&nbsp;Reuters",
+    "[Reuters] SocGen prepares for slowdown in AI-driven data centre financing - Reuters - SocGen prepares for slowdown in AI-driven data centre financing&nbsp;&nbsp;Reuters",
+    "[Semis] Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga - Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings&nbsp;&nbsp;Benzinga",
+    "[Semis] World stocks kick off December with gains, dollar eases - Reuters - World stocks kick off December with gains, dollar eases&nbsp;&nbsp;Reuters"
   ],
   "debug_error": ""
 }
