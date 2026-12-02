@@ -6262,18 +6262,18 @@
     },
     {
       "date": "2026-12-02",
-      "time": "09:15",
-      "price": null,
-      "score": 52,
+      "time": "09:30",
+      "price": 29.06,
+      "score": 62,
       "zone": "amber",
-      "quant_sum": 30,
+      "quant_sum": 40,
       "ai_sum": 22,
       "ai_ok": true,
       "factors": {
         "pattern": {
           "pts": 10.0,
           "max": 20,
-          "note": "盤中資料缺，型態以中性計"
+          "note": "開+4.1%、小幅回落，型態中性"
         },
         "sector": {
           "pts": 18,
@@ -6281,19 +6281,19 @@
           "note": "SOX+4.7%至9,773、Nasdaq+1.31%、NVDA+2.7%、AMD+8.4%、AVGO大摩升評，台積電ADR走高，半導體/AI板塊全面強勢，給18分"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 15,
           "max": 15,
-          "note": "區間資料缺，以中性計"
+          "note": "現價近今日低點(區間2%) → 接近支撐"
         },
         "volume": {
-          "pts": 7.5,
+          "pts": 15,
           "max": 15,
-          "note": "量能資料缺，以中性計"
+          "note": "推估量約均量1.2倍 → 正常"
         },
         "vwap": {
-          "pts": 5.0,
+          "pts": 0,
           "max": 10,
-          "note": "VWAP 資料缺，以中性計"
+          "note": "現價在VWAP之下(-0.78%) → 弱勢"
         },
         "macro": {
           "pts": 4,
@@ -6308,9 +6308,9 @@
       },
       "paper": {
         "cash": 658297,
-        "equity": 658297,
-        "market_value": 0,
-        "return_pct": -34.17,
+        "equity": 945614,
+        "market_value": 287316,
+        "return_pct": -5.44,
         "holding": true,
         "position": {
           "shares": 9887,
@@ -6323,8 +6323,8 @@
         },
         "shares": 9887,
         "avg_cost": 28.55,
-        "unrealized": -282676,
-        "unrealized_pct": -100.0,
+        "unrealized": 4640,
+        "unrealized_pct": 1.64,
         "trades": 16,
         "wins": 5,
         "win_rate": 31.2,

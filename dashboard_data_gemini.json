@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 09:15 (Taipei)",
+  "updated": "2026-12-02 09:30 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -4373,16 +4373,16 @@
     },
     {
       "date": "2026-12-02",
-      "time": "09:15",
-      "price": null,
-      "tier1": 30,
+      "time": "09:30",
+      "price": 29.06,
+      "tier1": 40,
       "ai_index": 82.5,
-      "target": null,
-      "zone": null,
-      "zone_label": null,
-      "gate_open": null,
+      "target": 0.0,
+      "zone": "red",
+      "zone_label": "⚪ 觀望（等好買點＋趨勢）",
+      "gate_open": false,
       "market_ok": false,
-      "asset_trend_ok": null,
+      "asset_trend_ok": true,
       "ai_ok": true,
       "summary": "全球股市在科技股領漲下迎來12月開局，美元走軟，市場關注聯準會動向與AI發展。",
       "news": [
@@ -4410,12 +4410,12 @@
         "trades": 43,
         "max_asset": 1012557,
         "frenzy_days": 0,
-        "tier1": 30,
+        "tier1": 40,
         "ai_index": 82.5,
-        "target": null,
-        "zone": null,
-        "zone_label": null,
-        "gate_open": null
+        "target": 0.0,
+        "zone": "red",
+        "zone_label": "⚪ 觀望（等好買點＋趨勢）",
+        "gate_open": false
       }
     }
   ]
