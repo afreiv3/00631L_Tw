@@ -1,18 +1,10 @@
 {
-  "cash": 658297.3813534998,
-  "position": {
-    "shares": 9887,
-    "entry_price": 28.55,
-    "entry_date": "2026-12-01",
-    "entry_time": "12:15",
-    "cost": 282676.09,
-    "entry_score": 70,
-    "frac": 0.3
-  },
+  "cash": 936434.6588584998,
+  "position": null,
   "start_capital": 1000000.0,
-  "realized_pnl": -59026.51692274993,
-  "trades": 16,
+  "realized_pnl": -63565.32941774995,
+  "trades": 17,
   "wins": 5,
-  "updated": "2026-12-02 12:00",
-  "last_trade_date": "2026-12-01"
+  "updated": "2026-12-02 12:15",
+  "last_trade_date": "2026-12-02"
 }

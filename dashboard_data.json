@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 12:00 (Taipei)",
+  "updated": "2026-12-02 12:15 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6261,18 +6261,18 @@
     },
     {
       "date": "2026-12-02",
-      "time": "12:00",
-      "price": 27.98,
-      "score": 52,
-      "zone": "amber",
-      "quant_sum": 30,
+      "time": "12:15",
+      "price": 28.2,
+      "score": 37,
+      "zone": "red",
+      "quant_sum": 15,
       "ai_sum": 22,
       "ai_ok": true,
       "factors": {
         "pattern": {
           "pts": 0,
           "max": 20,
-          "note": "開高(+4.1%)走低、吐回131%漲幅 → 不利"
+          "note": "開高(+4.1%)走低、吐回112%漲幅 → 不利"
         },
         "sector": {
           "pts": 18,
@@ -6282,17 +6282,17 @@
         "entry": {
           "pts": 15,
           "max": 15,
-          "note": "現價近今日低點(區間9%) → 接近支撐"
+          "note": "現價近今日低點(區間22%) → 接近支撐"
         },
         "volume": {
-          "pts": 15,
+          "pts": 0,
           "max": 15,
-          "note": "推估量約均量0.9倍 → 正常"
+          "note": "推估量約均量2.4倍 → 爆量(疑換手/出貨)"
         },
         "vwap": {
           "pts": 0,
           "max": 10,
-          "note": "現價在VWAP之下(-2.22%) → 弱勢"
+          "note": "現價在VWAP之下(-0.50%) → 弱勢"
         },
         "macro": {
           "pts": 4,
@@ -6306,28 +6306,20 @@
         }
       },
       "paper": {
-        "cash": 658297,
-        "equity": 934936,
-        "market_value": 276638,
-        "return_pct": -6.51,
-        "holding": true,
-        "position": {
-          "shares": 9887,
-          "entry_price": 28.55,
-          "entry_date": "2026-12-01",
-          "entry_time": "12:15",
-          "cost": 282676.09,
-          "entry_score": 70,
-          "frac": 0.3
-        },
-        "shares": 9887,
-        "avg_cost": 28.55,
-        "unrealized": -6038,
-        "unrealized_pct": -2.14,
-        "trades": 16,
+        "cash": 936435,
+        "equity": 936435,
+        "market_value": 0,
+        "return_pct": -6.36,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 17,
         "wins": 5,
-        "win_rate": 31.2,
-        "realized_pnl": -59027
+        "win_rate": 29.4,
+        "realized_pnl": -63565
       }
     }
   ]
