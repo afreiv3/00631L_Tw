@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 13:30 (Taipei)",
+  "updated": "2026-12-02 09:00 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6253,6 +6253,77 @@
         "avg_cost": 28.55,
         "unrealized": -2676,
         "unrealized_pct": -0.95,
+        "trades": 16,
+        "wins": 5,
+        "win_rate": 31.2,
+        "realized_pnl": -59027
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "time": "09:00",
+      "price": null,
+      "score": 52,
+      "zone": "amber",
+      "quant_sum": 30,
+      "ai_sum": 22,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 18,
+          "max": 20,
+          "note": "SOX+4.7%至9,773、Nasdaq+1.31%、NVDA+2.7%、AMD+8.4%、AVGO大摩升評，台積電ADR走高，半導體/AI板塊全面強勢，給18分"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 4,
+          "max": 10,
+          "note": "Fed 12月升息92%近確定（10Y升至5.05%破5%警戒線），Brent+4.8%至$94.79（霍爾木茲受阻），油價殖利率雙升壓力明顯，VIX降至19.26略緩和，給4分"
+        },
+        "trend": {
+          "pts": 0,
+          "max": 10,
+          "note": "台股加權41,540大幅低於季線44,966（-8%），季線明確跌破，結構偏弱，外資期指空單逾11萬口仍在壓制，給0分"
+        }
+      },
+      "paper": {
+        "cash": 658297,
+        "equity": 658297,
+        "market_value": 0,
+        "return_pct": -34.17,
+        "holding": true,
+        "position": {
+          "shares": 9887,
+          "entry_price": 28.55,
+          "entry_date": "2026-12-01",
+          "entry_time": "12:15",
+          "cost": 282676.09,
+          "entry_score": 70,
+          "frac": 0.3
+        },
+        "shares": 9887,
+        "avg_cost": 28.55,
+        "unrealized": -282676,
+        "unrealized_pct": -100.0,
         "trades": 16,
         "wins": 5,
         "win_rate": 31.2,
