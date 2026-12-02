@@ -1,33 +1,31 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02 00:10",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03 05:38",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 17.0,
-    "macro": 8.0,
-    "trend": 8.0
+    "sector": 6.0,
+    "macro": 6.0,
+    "trend": 7.0
   },
-  "ai_sentiment_index": 82.5,
-  "summary": "全球股市在科技股領漲下迎來12月開局，美元走軟，市場關注聯準會動向與AI發展。",
+  "ai_sentiment_index": 47.5,
+  "summary": "美股科技股與半導體族群遭遇賣壓拉回，那斯達克走跌但道瓊指數走強，整體市場呈現分化格局，對台股開盤動能帶來短線壓力。",
   "news_zh": [
-    "全球股市12月開局上漲，美元走軟。",
-    "華爾街期貨預示科技股帶動市場進一步上漲。",
-    "投資者關注輝達執行長黃仁勳的聽證會，帶動道瓊、標普500和那斯達克100期貨上漲。",
-    "聯準會可能影響股市表現，市場擔憂其政策。",
-    "社團法人準備因應AI數據中心融資放緩。",
-    "油價衝擊未阻礙2026年經濟成長，聯準會面臨困境。"
+    "華爾街股市表現分歧，輝達下跌拖累那斯達克指數走弱",
+    "美國股市漲跌互見，晶片製造商暫停近期強勁漲勢",
+    "投資人自科技股撤出，導致那斯達克下挫而道瓊指數上揚",
+    "聯準會緊縮政策擔憂再起，引發市場對利率與融資環境的關注"
   ],
   "news": [
-    "[Reuters] World stocks kick off December with gains, dollar eases - Reuters - World stocks kick off December with gains, dollar eases&nbsp;&nbsp;Reuters",
-    "[Reuters] COMMENTARY: Morning Bid: Final hurdles of wild 2026 - Reuters - COMMENTARY: Morning Bid: Final hurdles of wild 2026&nbsp;&nbsp;Reuters",
-    "[Reuters] Indonesia's succession of setbacks for market sentiment in 2026 - Reuters - Indonesia's succession of setbacks for market sentiment in 2026&nbsp;&nbsp;Reuters",
-    "[Reuters] Tesla registrations rise across Europe in November, Norway bucks trend - Reuters - Tesla registrations rise across Europe in November, Norway bucks trend&nbsp;&nbsp;Reuters",
-    "[Reuters] German coalition agrees to scale back early retirement option, sources say - Reuters - German coalition agrees to scale back early retirement option, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] RBI eases FX curbs, restores half of oil refiners' dollar demand to market - Reuters - RBI eases FX curbs, restores half of oil refiners' dollar demand to market&nbsp;&nbsp;Reuters",
-    "[Reuters] COMMENTARY: Oil shock didn't stall 2026 growth, leaving the Fed at sea - Reuters - COMMENTARY: Oil shock didn't stall 2026 growth, leaving the Fed at sea&nbsp;&nbsp;Reuters",
-    "[Reuters] SocGen prepares for slowdown in AI-driven data centre financing - Reuters - SocGen prepares for slowdown in AI-driven data centre financing&nbsp;&nbsp;Reuters",
-    "[Semis] Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga - Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings&nbsp;&nbsp;Benzinga",
-    "[Semis] World stocks kick off December with gains, dollar eases - Reuters - World stocks kick off December with gains, dollar eases&nbsp;&nbsp;Reuters"
+    "[Reuters] Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters - Wall Street ends mixed; Nvidia weighs on Nasdaq&nbsp;&nbsp;Reuters",
+    "[Reuters] FTSE 100 closes at record high after broad-based rally - Reuters - FTSE 100 closes at record high after broad-based rally&nbsp;&nbsp;Reuters",
+    "[Reuters] Nigeria's Dangote refinery shares close 10% lower on second trading day after record IPO - Reuters - Nigeria's Dangote refinery shares close 10% lower on second trading day after record IPO&nbsp;&nbsp;Reuters",
+    "[Reuters] Gulf markets mixed as Iran conflict, maritime risks weigh on investors - Reuters - Gulf markets mixed as Iran conflict, maritime risks weigh on investors&nbsp;&nbsp;Reuters",
+    "[Reuters] COMMENTARY: As Fed tightens, \"real\" rates are still zero - Reuters - COMMENTARY: As Fed tightens, \"real\" rates are still zero&nbsp;&nbsp;Reuters",
+    "[Reuters] For King Dollar, big tech is friend, and foe - Reuters - For King Dollar, big tech is friend, and foe&nbsp;&nbsp;Reuters",
+    "[Reuters] AI debt selloff exposes growing divide in financing its growth - Reuters - AI debt selloff exposes growing divide in financing its growth&nbsp;&nbsp;Reuters",
+    "[Reuters] AI companies will likely come under EU financial supervision, regulators say - Reuters - AI companies will likely come under EU financial supervision, regulators say&nbsp;&nbsp;Reuters",
+    "[Semis] MDxHealth SA Announces Reverse Stock Split and Receipt of Nasdaq Notification Regarding Minimum Market Value of Listed Securities Requirement - Nasdaq - MDxHealth SA Announces Reverse Stock Split and Receipt of Nasdaq Notification Regarding Minimum Market Value of Listed Securities Requirement&nbsp;&nbsp;Nasdaq",
+    "[Semis] Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks - The Motley Fool - Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks&nbsp;&nbsp;The Motley Fool"
   ],
   "debug_error": ""
 }
