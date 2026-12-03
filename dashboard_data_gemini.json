@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 09:15 (Taipei)",
+  "updated": "2026-12-03 09:30 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -4420,16 +4420,16 @@
     },
     {
       "date": "2026-12-03",
-      "time": "09:15",
-      "price": null,
-      "tier1": 30,
+      "time": "09:30",
+      "price": 28.18,
+      "tier1": 38,
       "ai_index": 47.5,
-      "target": null,
-      "zone": null,
-      "zone_label": null,
-      "gate_open": null,
+      "target": 0.0,
+      "zone": "red",
+      "zone_label": "⚪ 觀望（等好買點＋趨勢）",
+      "gate_open": false,
       "market_ok": false,
-      "asset_trend_ok": null,
+      "asset_trend_ok": true,
       "ai_ok": true,
       "summary": "美股科技股與半導體族群遭遇賣壓拉回，那斯達克走跌但道瓊指數走強，整體市場呈現分化格局，對台股開盤動能帶來短線壓力。",
       "news": [
@@ -4457,12 +4457,12 @@
         "trades": 43,
         "max_asset": 1012557,
         "frenzy_days": 0,
-        "tier1": 30,
+        "tier1": 38,
         "ai_index": 47.5,
-        "target": null,
-        "zone": null,
-        "zone_label": null,
-        "gate_open": null
+        "target": 0.0,
+        "zone": "red",
+        "zone_label": "⚪ 觀望（等好買點＋趨勢）",
+        "gate_open": false
       }
     }
   ]
