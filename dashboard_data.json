@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 13:30 (Taipei)",
+  "updated": "2026-12-04 09:14 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6366,6 +6366,69 @@
           "pts": 0,
           "max": 10,
           "note": "加權指數41,252低於季線~44,966約-8.3%，昨日長上影線黑K假突破失敗進一步確認下降壓力帶，外資期指空單逾11萬口，大盤結構持續偏弱，給0分"
+        }
+      },
+      "paper": {
+        "cash": 936435,
+        "equity": 936435,
+        "market_value": 0,
+        "return_pct": -6.36,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 17,
+        "wins": 5,
+        "win_rate": 29.4,
+        "realized_pnl": -63565
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "time": "09:14",
+      "price": null,
+      "score": 52,
+      "zone": "amber",
+      "quant_sum": 30,
+      "ai_sum": 22,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 16,
+          "max": 20,
+          "note": "SOX反彈3.9%至10,002點、AMD+7.14%、TSM ADR+1.47%、MU+5.78%，半導體板塊大幅回穩偏強；NVDA-0.76%略弱（聽證壓力），整體板塊強勢"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 3,
+          "max": 10,
+          "note": "Fed 12/9升息機率升至99.2%（比昨日91.5%更高），10Y殖利率5.09%居高，升息幾乎鎖定；WTI油價查不到確切數字以中性計（~$82-86），宏觀緊縮壓力升溫"
+        },
+        "trend": {
+          "pts": 3,
+          "max": 10,
+          "note": "加權指數12/3收42,043（+1.92%）收復月線，但距季線（~44,966）仍約3,000點（-6.6%），外資期指淨空單逾10.6萬口，台指期夜盤41,915小幅拉回，結構偏弱"
         }
       },
       "paper": {

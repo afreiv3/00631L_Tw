@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 13:30 (Taipei)",
+  "updated": "2026-12-04 09:14 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -4463,6 +4463,53 @@
         "zone": "red",
         "zone_label": "⚪ 觀望（等好買點＋趨勢）",
         "gate_open": false
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "time": "09:14",
+      "price": null,
+      "tier1": 30,
+      "ai_index": 72.5,
+      "target": null,
+      "zone": null,
+      "zone_label": null,
+      "gate_open": null,
+      "market_ok": false,
+      "asset_trend_ok": null,
+      "ai_ok": true,
+      "summary": "美股主指表現分歧且輝達執行長面臨國會質詢，加上加密貨幣市場重挫，可能對台股科技權值股帶來短線震盪壓力。",
+      "news": [
+        "[Reuters] Wall Street ends mixed after US senators grill Nvidia CEO - Reuters - Wall Street ends mixed after US senators grill Nvidia CEO&nbsp;&nbsp;Reuters",
+        "[Reuters] Stocks rise, bitcoin tumbles on encryption worries - Reuters - Stocks rise, bitcoin tumbles on encryption worries&nbsp;&nbsp;Reuters",
+        "[Reuters] COMMENTARY: Economic 'fundamentals' don't warrant yen intervention - Reuters - COMMENTARY: Economic 'fundamentals' don't warrant yen intervention&nbsp;&nbsp;Reuters",
+        "[Reuters] Le Pen's economic strategist warns markets will punish failure to cut deficit - Reuters - Le Pen's economic strategist warns markets will punish failure to cut deficit&nbsp;&nbsp;Reuters",
+        "[Reuters] Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters - Dollar climbs on Fed rate hike expectations, safe-haven boost&nbsp;&nbsp;Reuters",
+        "[Reuters] Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters - Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks&nbsp;&nbsp;Reuters",
+        "[Reuters] Japan, US finance chiefs reaffirm FX cooperation as yen slumps - Reuters - Japan, US finance chiefs reaffirm FX cooperation as yen slumps&nbsp;&nbsp;Reuters",
+        "[Reuters] Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters - Crypto market value plunges below $2 trillion after big tech encryption warning&nbsp;&nbsp;Reuters",
+        "[Semis] Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge - Nasdaq - Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge&nbsp;&nbsp;Nasdaq",
+        "[Semis] Stocks rise, bitcoin tumbles on encryption worries - Reuters - Stocks rise, bitcoin tumbles on encryption worries&nbsp;&nbsp;Reuters"
+      ],
+      "paper": {
+        "cash": 960119,
+        "shares": 0.0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "equity": 960119,
+        "market_value": 0,
+        "position_pct": 0.0,
+        "return_pct": -3.99,
+        "trades": 43,
+        "max_asset": 1012557,
+        "frenzy_days": 0,
+        "tier1": 30,
+        "ai_index": 72.5,
+        "target": null,
+        "zone": null,
+        "zone_label": null,
+        "gate_open": null
       }
     }
   ]
