@@ -1,31 +1,32 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03 05:38",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04 09:09",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 6.0,
-    "macro": 6.0,
-    "trend": 7.0
+    "sector": 14.0,
+    "macro": 7.0,
+    "trend": 8.0
   },
-  "ai_sentiment_index": 47.5,
-  "summary": "美股科技股與半導體族群遭遇賣壓拉回，那斯達克走跌但道瓊指數走強，整體市場呈現分化格局，對台股開盤動能帶來短線壓力。",
+  "ai_sentiment_index": 72.5,
+  "summary": "美股主指表現分歧且輝達執行長面臨國會質詢，加上加密貨幣市場重挫，可能對台股科技權值股帶來短線震盪壓力。",
   "news_zh": [
-    "華爾街股市表現分歧，輝達下跌拖累那斯達克指數走弱",
-    "美國股市漲跌互見，晶片製造商暫停近期強勁漲勢",
-    "投資人自科技股撤出，導致那斯達克下挫而道瓊指數上揚",
-    "聯準會緊縮政策擔憂再起，引發市場對利率與融資環境的關注"
+    "華爾街股市收盤表現分歧，因美國參議員對輝達執行長進行質詢",
+    "由於加密貨幣相關疑慮與大型科技股警示，數位資產市值跌破兩兆美元",
+    "聯準會升息預期及避險需求推動美元走強",
+    "市場評估供應增加與地緣政治風險，導致油價每桶下跌兩美元",
+    "日美財金首長在日圓走貶之際重申外匯合作"
   ],
   "news": [
-    "[Reuters] Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters - Wall Street ends mixed; Nvidia weighs on Nasdaq&nbsp;&nbsp;Reuters",
-    "[Reuters] FTSE 100 closes at record high after broad-based rally - Reuters - FTSE 100 closes at record high after broad-based rally&nbsp;&nbsp;Reuters",
-    "[Reuters] Nigeria's Dangote refinery shares close 10% lower on second trading day after record IPO - Reuters - Nigeria's Dangote refinery shares close 10% lower on second trading day after record IPO&nbsp;&nbsp;Reuters",
-    "[Reuters] Gulf markets mixed as Iran conflict, maritime risks weigh on investors - Reuters - Gulf markets mixed as Iran conflict, maritime risks weigh on investors&nbsp;&nbsp;Reuters",
-    "[Reuters] COMMENTARY: As Fed tightens, \"real\" rates are still zero - Reuters - COMMENTARY: As Fed tightens, \"real\" rates are still zero&nbsp;&nbsp;Reuters",
-    "[Reuters] For King Dollar, big tech is friend, and foe - Reuters - For King Dollar, big tech is friend, and foe&nbsp;&nbsp;Reuters",
-    "[Reuters] AI debt selloff exposes growing divide in financing its growth - Reuters - AI debt selloff exposes growing divide in financing its growth&nbsp;&nbsp;Reuters",
-    "[Reuters] AI companies will likely come under EU financial supervision, regulators say - Reuters - AI companies will likely come under EU financial supervision, regulators say&nbsp;&nbsp;Reuters",
-    "[Semis] MDxHealth SA Announces Reverse Stock Split and Receipt of Nasdaq Notification Regarding Minimum Market Value of Listed Securities Requirement - Nasdaq - MDxHealth SA Announces Reverse Stock Split and Receipt of Nasdaq Notification Regarding Minimum Market Value of Listed Securities Requirement&nbsp;&nbsp;Nasdaq",
-    "[Semis] Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks - The Motley Fool - Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks&nbsp;&nbsp;The Motley Fool"
+    "[Reuters] Wall Street ends mixed after US senators grill Nvidia CEO - Reuters - Wall Street ends mixed after US senators grill Nvidia CEO&nbsp;&nbsp;Reuters",
+    "[Reuters] Stocks rise, bitcoin tumbles on encryption worries - Reuters - Stocks rise, bitcoin tumbles on encryption worries&nbsp;&nbsp;Reuters",
+    "[Reuters] COMMENTARY: Economic 'fundamentals' don't warrant yen intervention - Reuters - COMMENTARY: Economic 'fundamentals' don't warrant yen intervention&nbsp;&nbsp;Reuters",
+    "[Reuters] Le Pen's economic strategist warns markets will punish failure to cut deficit - Reuters - Le Pen's economic strategist warns markets will punish failure to cut deficit&nbsp;&nbsp;Reuters",
+    "[Reuters] Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters - Dollar climbs on Fed rate hike expectations, safe-haven boost&nbsp;&nbsp;Reuters",
+    "[Reuters] Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters - Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks&nbsp;&nbsp;Reuters",
+    "[Reuters] Japan, US finance chiefs reaffirm FX cooperation as yen slumps - Reuters - Japan, US finance chiefs reaffirm FX cooperation as yen slumps&nbsp;&nbsp;Reuters",
+    "[Reuters] Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters - Crypto market value plunges below $2 trillion after big tech encryption warning&nbsp;&nbsp;Reuters",
+    "[Semis] Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge - Nasdaq - Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge&nbsp;&nbsp;Nasdaq",
+    "[Semis] Stocks rise, bitcoin tumbles on encryption worries - Reuters - Stocks rise, bitcoin tumbles on encryption worries&nbsp;&nbsp;Reuters"
   ],
   "debug_error": ""
 }
