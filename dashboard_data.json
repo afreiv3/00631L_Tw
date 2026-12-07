@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 21:41 (Taipei)",
+  "updated": "2026-12-07 09:00 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6429,6 +6429,69 @@
           "pts": 2,
           "max": 10,
           "note": "TWII估收~41,130再度失守42K，距季線（~44,966）距離擴大至約3,836點（-8.5%），外資期指空單偏高（今日確認數據查不到），結構偏弱且今日進一步惡化"
+        }
+      },
+      "paper": {
+        "cash": 936435,
+        "equity": 936435,
+        "market_value": 0,
+        "return_pct": -6.36,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 17,
+        "wins": 5,
+        "win_rate": 29.4,
+        "realized_pnl": -63565
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "time": "09:00",
+      "price": null,
+      "score": 30,
+      "zone": "red",
+      "quant_sum": 30,
+      "ai_sum": 0,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 0,
+          "max": 20,
+          "note": "SOX -6.4%、NVDA -7.8%至138.81美元、AVGO -7.82%至316.92美元、TSM ADR -4.69%至358.41美元，半導體板塊全面崩跌，轉弱確認"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 0,
+          "max": 10,
+          "note": "NVDA內控危機疊加Fed 12/8-9升息25bp（全價格），10Y殖利率~5.0%居高，多重系統性風險同步升溫"
+        },
+        "trend": {
+          "pts": 0,
+          "max": 10,
+          "note": "TWII 12/4收40,963，遠低於季線MA60~44,724，差距-8.4%，結構持續跌破轉弱，無改善跡象"
         }
       },
       "paper": {
