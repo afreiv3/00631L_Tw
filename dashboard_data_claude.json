@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 13:30 (Taipei)",
+  "updated": "2026-12-07 17:42 (Taipei)",
   "history": [
     {
       "date": "2026-09-07",
@@ -3761,19 +3761,30 @@
     },
     {
       "date": "2026-12-07",
-      "time": "13:30",
-      "price": 24.85,
-      "tier1": 32,
-      "ai_index": 50.0,
+      "time": "17:42",
+      "price": 24.7,
+      "tier1": 25,
+      "ai_index": 47.5,
       "target": 0.0,
       "zone": "red",
-      "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+      "zone_label": "⚪ 今日已交易過",
       "gate_open": false,
       "market_ok": false,
       "asset_trend_ok": false,
-      "ai_ok": false,
-      "summary": "（今日盤前判讀尚未產生，暫以中性計）",
-      "news": [],
+      "ai_ok": true,
+      "summary": "亞股普遍回檔且輝達走勢疲軟，加上美國聯準會決策與CPI數據將至，市場觀望情緒濃厚。",
+      "news": [
+        "[Reuters] US stocks begin 23-hour trading in new era for Wall Street - Reuters - US stocks begin 23-hour trading in new era for Wall Street&nbsp;&nbsp;Reuters",
+        "[Reuters] Shares slip in Asia, Nvidia reporting deadline looms - Reuters - Shares slip in Asia, Nvidia reporting deadline looms&nbsp;&nbsp;Reuters",
+        "[Reuters] BOJ set to raise rates in December, cautious of back-to-back hike, sources say - Reuters - BOJ set to raise rates in December, cautious of back-to-back hike, sources say&nbsp;&nbsp;Reuters",
+        "[Reuters] Healthcare stocks prove an antidote to tech tremors - Reuters - Healthcare stocks prove an antidote to tech tremors&nbsp;&nbsp;Reuters",
+        "[Reuters] Indian stocks set for modest 2027 gains as macro support fades, Nomura says - Reuters - Indian stocks set for modest 2027 gains as macro support fades, Nomura says&nbsp;&nbsp;Reuters",
+        "[Reuters] UK watchdogs to set out rules for tokenised markets by 2028 - Reuters - UK watchdogs to set out rules for tokenised markets by 2028&nbsp;&nbsp;Reuters",
+        "[Reuters] Standard Chartered restores digital banking services in some countries after outage - Reuters - Standard Chartered restores digital banking services in some countries after outage&nbsp;&nbsp;Reuters",
+        "[Reuters] COMMENTARY: Europe rewrites its winter gas playbook at its peril - Reuters - COMMENTARY: Europe rewrites its winter gas playbook at its peril&nbsp;&nbsp;Reuters",
+        "[Semis] Nasdaq Explains: What is 23/5 Trading? - Nasdaq - Nasdaq Explains: What is 23/5 Trading?&nbsp;&nbsp;Nasdaq",
+        "[Semis] Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's - Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week&nbsp;&nbsp;Barron's"
+      ],
       "paper": {
         "cash": 986962,
         "shares": 0.0,
@@ -3801,11 +3812,11 @@
         "cooldown_remaining": 0,
         "last_action": "SELL",
         "last_action_reason": "DATA_INVALID_NO_TRADE",
-        "tier1": 32,
-        "ai_index": 50.0,
+        "tier1": 25,
+        "ai_index": 47.5,
         "target": 0.0,
         "zone": "red",
-        "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+        "zone_label": "⚪ 今日已交易過",
         "gate_open": false
       }
     }
