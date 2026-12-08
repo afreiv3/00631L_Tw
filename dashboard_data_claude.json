@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 13:30 (Taipei)",
+  "updated": "2026-12-08 19:47 (Taipei)",
   "history": [
     {
       "date": "2026-09-07",
@@ -3822,19 +3822,30 @@
     },
     {
       "date": "2026-12-08",
-      "time": "13:30",
-      "price": 24.72,
-      "tier1": 38,
-      "ai_index": 50.0,
+      "time": "19:47",
+      "price": 24.68,
+      "tier1": 45,
+      "ai_index": 37.5,
       "target": 0.0,
       "zone": "red",
-      "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+      "zone_label": "⚪ 今日已交易過",
       "gate_open": false,
       "market_ok": false,
       "asset_trend_ok": false,
-      "ai_ok": false,
-      "summary": "（今日盤前判讀尚未產生，暫以中性計）",
-      "news": [],
+      "ai_ok": true,
+      "summary": "美股受AI成長疑慮與輝達、特斯拉下跌拖累而走低，恐對今日台灣半導體與大盤帶來修正壓力。",
+      "news": [
+        "[Reuters] ECB would only help France if market panics, Lane says - Reuters - ECB would only help France if market panics, Lane says&nbsp;&nbsp;Reuters",
+        "[Reuters] EXCLUSIVE: India weighs tax breaks for corporate debt to draw foreign investors, sources say - Reuters - EXCLUSIVE: India weighs tax breaks for corporate debt to draw foreign investors, sources say&nbsp;&nbsp;Reuters",
+        "[Reuters] Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters - Wall Street drops as AI growth worries mount, Tesla tumbles&nbsp;&nbsp;Reuters",
+        "[Reuters] Wall Street extends the trading day, faces test of overnight liquidity - Reuters - Wall Street extends the trading day, faces test of overnight liquidity&nbsp;&nbsp;Reuters",
+        "[Reuters] Zelenskiy urges US to be decisive in its backing for Ukraine - Reuters - Zelenskiy urges US to be decisive in its backing for Ukraine&nbsp;&nbsp;Reuters",
+        "[Reuters] Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters - Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed&nbsp;&nbsp;Reuters",
+        "[Reuters] UK watchdogs to set out rules for tokenised markets by 2028 - Reuters - UK watchdogs to set out rules for tokenised markets by 2028&nbsp;&nbsp;Reuters",
+        "[Reuters] Australia's central bank keeps policy restrictive, markets eye earlier easing - Reuters - Australia's central bank keeps policy restrictive, markets eye earlier easing&nbsp;&nbsp;Reuters",
+        "[Semis] U.S. Stock Trading Now Runs 23 Hours a Day, Five Days a Week - Nasdaq - U.S. Stock Trading Now Runs 23 Hours a Day, Five Days a Week&nbsp;&nbsp;Nasdaq",
+        "[Semis] Stock Market Today, December 8, 2026: Futures Rise Before the Fed Meeting After Two Tech Sell-Offs - Eurasia Business News - Stock Market Today, December 8, 2026: Futures Rise Before the Fed Meeting After Two Tech Sell-Offs&nbsp;&nbsp;Eurasia Business News"
+      ],
       "paper": {
         "cash": 986962,
         "shares": 0.0,
@@ -3862,11 +3873,11 @@
         "cooldown_remaining": 0,
         "last_action": "SELL",
         "last_action_reason": "DATA_INVALID_NO_TRADE",
-        "tier1": 38,
-        "ai_index": 50.0,
+        "tier1": 45,
+        "ai_index": 37.5,
         "target": 0.0,
         "zone": "red",
-        "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+        "zone_label": "⚪ 今日已交易過",
         "gate_open": false
       }
     }
