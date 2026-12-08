@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07 16:23",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08 18:58",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 7.0,
+    "sector": 4.0,
     "macro": 6.0,
-    "trend": 6.0
+    "trend": 5.0
   },
-  "ai_sentiment_index": 47.5,
-  "summary": "亞股普遍回檔且輝達走勢疲軟，加上美國聯準會決策與CPI數據將至，市場觀望情緒濃厚。",
+  "ai_sentiment_index": 37.5,
+  "summary": "美股受AI成長疑慮與輝達、特斯拉下跌拖累而走低，恐對今日台灣半導體與大盤帶來修正壓力。",
   "news_zh": [
-    "亞股隨美股期指走滑，市場聚焦輝達財報與後續影響",
-    "美國股市正式啟動23小時全天候交易新紀元",
-    "聯準會利率決策與通膨數據公布在即，成為本週市場焦點",
-    "日本央行預計12月升息但態度審慎"
+    "美股因AI成長疑慮與特斯拉重挫而下跌",
+    "輝達因內部控制缺失與執行長爭議導致股價走跌拖累那斯達克",
+    "市場在聯準會會議前夕擔憂AI泡沫並觀望殖利率走勢",
+    "歐洲央行表示僅在市場恐慌時才會援助法國"
   ],
   "news": [
-    "[Reuters] US stocks begin 23-hour trading in new era for Wall Street - Reuters - US stocks begin 23-hour trading in new era for Wall Street&nbsp;&nbsp;Reuters",
-    "[Reuters] Shares slip in Asia, Nvidia reporting deadline looms - Reuters - Shares slip in Asia, Nvidia reporting deadline looms&nbsp;&nbsp;Reuters",
-    "[Reuters] BOJ set to raise rates in December, cautious of back-to-back hike, sources say - Reuters - BOJ set to raise rates in December, cautious of back-to-back hike, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] Healthcare stocks prove an antidote to tech tremors - Reuters - Healthcare stocks prove an antidote to tech tremors&nbsp;&nbsp;Reuters",
-    "[Reuters] Indian stocks set for modest 2027 gains as macro support fades, Nomura says - Reuters - Indian stocks set for modest 2027 gains as macro support fades, Nomura says&nbsp;&nbsp;Reuters",
+    "[Reuters] ECB would only help France if market panics, Lane says - Reuters - ECB would only help France if market panics, Lane says&nbsp;&nbsp;Reuters",
+    "[Reuters] EXCLUSIVE: India weighs tax breaks for corporate debt to draw foreign investors, sources say - Reuters - EXCLUSIVE: India weighs tax breaks for corporate debt to draw foreign investors, sources say&nbsp;&nbsp;Reuters",
+    "[Reuters] Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters - Wall Street drops as AI growth worries mount, Tesla tumbles&nbsp;&nbsp;Reuters",
+    "[Reuters] Wall Street extends the trading day, faces test of overnight liquidity - Reuters - Wall Street extends the trading day, faces test of overnight liquidity&nbsp;&nbsp;Reuters",
+    "[Reuters] Zelenskiy urges US to be decisive in its backing for Ukraine - Reuters - Zelenskiy urges US to be decisive in its backing for Ukraine&nbsp;&nbsp;Reuters",
+    "[Reuters] Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters - Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed&nbsp;&nbsp;Reuters",
     "[Reuters] UK watchdogs to set out rules for tokenised markets by 2028 - Reuters - UK watchdogs to set out rules for tokenised markets by 2028&nbsp;&nbsp;Reuters",
-    "[Reuters] Standard Chartered restores digital banking services in some countries after outage - Reuters - Standard Chartered restores digital banking services in some countries after outage&nbsp;&nbsp;Reuters",
-    "[Reuters] COMMENTARY: Europe rewrites its winter gas playbook at its peril - Reuters - COMMENTARY: Europe rewrites its winter gas playbook at its peril&nbsp;&nbsp;Reuters",
-    "[Semis] Nasdaq Explains: What is 23/5 Trading? - Nasdaq - Nasdaq Explains: What is 23/5 Trading?&nbsp;&nbsp;Nasdaq",
-    "[Semis] Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's - Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week&nbsp;&nbsp;Barron's"
+    "[Reuters] Australia's central bank keeps policy restrictive, markets eye earlier easing - Reuters - Australia's central bank keeps policy restrictive, markets eye earlier easing&nbsp;&nbsp;Reuters",
+    "[Semis] U.S. Stock Trading Now Runs 23 Hours a Day, Five Days a Week - Nasdaq - U.S. Stock Trading Now Runs 23 Hours a Day, Five Days a Week&nbsp;&nbsp;Nasdaq",
+    "[Semis] Stock Market Today, December 8, 2026: Futures Rise Before the Fed Meeting After Two Tech Sell-Offs - Eurasia Business News - Stock Market Today, December 8, 2026: Futures Rise Before the Fed Meeting After Two Tech Sell-Offs&nbsp;&nbsp;Eurasia Business News"
   ],
   "debug_error": ""
 }
