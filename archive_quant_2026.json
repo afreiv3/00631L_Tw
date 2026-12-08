@@ -6514,18 +6514,18 @@
     },
     {
       "date": "2026-12-08",
-      "time": "09:15",
-      "price": null,
-      "score": 30,
-      "zone": "red",
-      "quant_sum": 30,
+      "time": "09:30",
+      "price": 24.27,
+      "score": 45,
+      "zone": "amber",
+      "quant_sum": 45,
       "ai_sum": 0,
       "ai_ok": true,
       "factors": {
         "pattern": {
-          "pts": 10.0,
+          "pts": 20,
           "max": 20,
-          "note": "盤中資料缺，型態以中性計"
+          "note": "現價守在開盤之上(開-2.6%) → 有利"
         },
         "sector": {
           "pts": 0,
@@ -6533,19 +6533,19 @@
           "note": "SOX 12/7 -3.96%至8,992，兩日累跌10.1%；NVDA多重利空（出口管制+申報延遲+董事會調查）拖累AVGO(-3%)、TSM ADR，AI供應鏈板塊全面轉弱"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 0,
           "max": 15,
-          "note": "區間資料缺，以中性計"
+          "note": "現價在區間上緣(90%) → 屬追高"
         },
         "volume": {
-          "pts": 7.5,
+          "pts": 15,
           "max": 15,
-          "note": "量能資料缺，以中性計"
+          "note": "推估量約均量1.1倍 → 正常"
         },
         "vwap": {
-          "pts": 5.0,
+          "pts": 10,
           "max": 10,
-          "note": "VWAP 資料缺，以中性計"
+          "note": "現價在VWAP之上(+0.39%) → 有利"
         },
         "macro": {
           "pts": 0,
