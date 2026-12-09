@@ -6577,11 +6577,11 @@
     },
     {
       "date": "2026-12-09",
-      "time": "13:00",
-      "price": 24.16,
-      "score": 50,
+      "time": "13:15",
+      "price": 24.25,
+      "score": 55,
       "zone": "amber",
-      "quant_sum": 40,
+      "quant_sum": 45,
       "ai_sum": 10,
       "ai_ok": true,
       "factors": {
@@ -6598,7 +6598,7 @@
         "entry": {
           "pts": 7.5,
           "max": 15,
-          "note": "現價在區間中段(40%)"
+          "note": "現價在區間中段(51%)"
         },
         "volume": {
           "pts": 7.5,
@@ -6606,9 +6606,9 @@
           "note": "推估量約均量0.5倍 → 偏離"
         },
         "vwap": {
-          "pts": 5.0,
+          "pts": 10,
           "max": 10,
-          "note": "現價貼近VWAP(-0.22%)"
+          "note": "現價在VWAP之上(+0.15%) → 有利"
         },
         "macro": {
           "pts": 3,
