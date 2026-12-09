@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 13:30 (Taipei)",
+  "updated": "2026-12-09 20:36 (Taipei)",
   "history": [
     {
       "date": "2026-09-07",
@@ -3883,19 +3883,30 @@
     },
     {
       "date": "2026-12-09",
-      "time": "13:30",
-      "price": 24.25,
-      "tier1": 45,
-      "ai_index": 50.0,
+      "time": "20:36",
+      "price": 24.15,
+      "tier1": 40,
+      "ai_index": 67.5,
       "target": 0.0,
       "zone": "red",
-      "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+      "zone_label": "⚪ 今日已交易過",
       "gate_open": false,
       "market_ok": false,
       "asset_trend_ok": false,
-      "ai_ok": false,
-      "summary": "（今日盤前判讀尚未產生，暫以中性計）",
-      "news": [],
+      "ai_ok": true,
+      "summary": "美股科技股反彈帶動晶片股表現，但市場在聯準會利率決策前夕轉趨觀望，亞洲股市走勢偏弱。",
+      "news": [
+        "[Reuters] Only half of euro zone workers find AI useful, ECB poll shows - Reuters - Only half of euro zone workers find AI useful, ECB poll shows&nbsp;&nbsp;Reuters",
+        "[Reuters] ECB would only help France if market panics, Lane says - Reuters - ECB would only help France if market panics, Lane says&nbsp;&nbsp;Reuters",
+        "[Reuters] Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters - Wall Street indexes advance as tech rebounds, investors await Fed decision&nbsp;&nbsp;Reuters",
+        "[Reuters] EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility - Reuters - EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility&nbsp;&nbsp;Reuters",
+        "[Reuters] Wall Street sees the Fed walking a tightrope on rates after hikes - Reuters - Wall Street sees the Fed walking a tightrope on rates after hikes&nbsp;&nbsp;Reuters",
+        "[Reuters] TSX futures little changed ahead of Fed, BoC rate calls - Reuters - TSX futures little changed ahead of Fed, BoC rate calls&nbsp;&nbsp;Reuters",
+        "[Reuters] Corporate resistance tests SEC's vision for blockchain-based stock trading - Reuters - Corporate resistance tests SEC's vision for blockchain-based stock trading&nbsp;&nbsp;Reuters",
+        "[Reuters] Stocks rise along with tech shares; US dollar up before Fed decision - Reuters - Stocks rise along with tech shares; US dollar up before Fed decision&nbsp;&nbsp;Reuters",
+        "[Semis] Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - Nasdaq - Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?&nbsp;&nbsp;Nasdaq",
+        "[Semis] Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters - Wall Street indexes advance as tech rebounds, investors await Fed decision&nbsp;&nbsp;Reuters"
+      ],
       "paper": {
         "cash": 986962,
         "shares": 0.0,
@@ -3923,11 +3934,11 @@
         "cooldown_remaining": 0,
         "last_action": "SELL",
         "last_action_reason": "DATA_INVALID_NO_TRADE",
-        "tier1": 45,
-        "ai_index": 50.0,
+        "tier1": 40,
+        "ai_index": 67.5,
         "target": 0.0,
         "zone": "red",
-        "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+        "zone_label": "⚪ 今日已交易過",
         "gate_open": false
       }
     }
