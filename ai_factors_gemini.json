@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08 18:58",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09 19:33",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 4.0,
+    "sector": 14.0,
     "macro": 6.0,
-    "trend": 5.0
+    "trend": 7.0
   },
-  "ai_sentiment_index": 37.5,
-  "summary": "美股受AI成長疑慮與輝達、特斯拉下跌拖累而走低，恐對今日台灣半導體與大盤帶來修正壓力。",
+  "ai_sentiment_index": 67.5,
+  "summary": "美股科技股反彈帶動晶片股表現，但市場在聯準會利率決策前夕轉趨觀望，亞洲股市走勢偏弱。",
   "news_zh": [
-    "美股因AI成長疑慮與特斯拉重挫而下跌",
-    "輝達因內部控制缺失與執行長爭議導致股價走跌拖累那斯達克",
-    "市場在聯準會會議前夕擔憂AI泡沫並觀望殖利率走勢",
-    "歐洲央行表示僅在市場恐慌時才會援助法國"
+    "華爾街股市因科技股反彈而上漲，投資人靜待聯準會利率決策。",
+    "美國股指期貨在聯準會決策前夕回落，輝達相關動向備受關注。",
+    "亞洲股市因市場等待聯準會利率決定而下跌。",
+    "歐洲央行民調顯示僅半數歐洲勞工認為AI有用。"
   ],
   "news": [
+    "[Reuters] Only half of euro zone workers find AI useful, ECB poll shows - Reuters - Only half of euro zone workers find AI useful, ECB poll shows&nbsp;&nbsp;Reuters",
     "[Reuters] ECB would only help France if market panics, Lane says - Reuters - ECB would only help France if market panics, Lane says&nbsp;&nbsp;Reuters",
-    "[Reuters] EXCLUSIVE: India weighs tax breaks for corporate debt to draw foreign investors, sources say - Reuters - EXCLUSIVE: India weighs tax breaks for corporate debt to draw foreign investors, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters - Wall Street drops as AI growth worries mount, Tesla tumbles&nbsp;&nbsp;Reuters",
-    "[Reuters] Wall Street extends the trading day, faces test of overnight liquidity - Reuters - Wall Street extends the trading day, faces test of overnight liquidity&nbsp;&nbsp;Reuters",
-    "[Reuters] Zelenskiy urges US to be decisive in its backing for Ukraine - Reuters - Zelenskiy urges US to be decisive in its backing for Ukraine&nbsp;&nbsp;Reuters",
-    "[Reuters] Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters - Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed&nbsp;&nbsp;Reuters",
-    "[Reuters] UK watchdogs to set out rules for tokenised markets by 2028 - Reuters - UK watchdogs to set out rules for tokenised markets by 2028&nbsp;&nbsp;Reuters",
-    "[Reuters] Australia's central bank keeps policy restrictive, markets eye earlier easing - Reuters - Australia's central bank keeps policy restrictive, markets eye earlier easing&nbsp;&nbsp;Reuters",
-    "[Semis] U.S. Stock Trading Now Runs 23 Hours a Day, Five Days a Week - Nasdaq - U.S. Stock Trading Now Runs 23 Hours a Day, Five Days a Week&nbsp;&nbsp;Nasdaq",
-    "[Semis] Stock Market Today, December 8, 2026: Futures Rise Before the Fed Meeting After Two Tech Sell-Offs - Eurasia Business News - Stock Market Today, December 8, 2026: Futures Rise Before the Fed Meeting After Two Tech Sell-Offs&nbsp;&nbsp;Eurasia Business News"
+    "[Reuters] Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters - Wall Street indexes advance as tech rebounds, investors await Fed decision&nbsp;&nbsp;Reuters",
+    "[Reuters] EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility - Reuters - EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility&nbsp;&nbsp;Reuters",
+    "[Reuters] Wall Street sees the Fed walking a tightrope on rates after hikes - Reuters - Wall Street sees the Fed walking a tightrope on rates after hikes&nbsp;&nbsp;Reuters",
+    "[Reuters] TSX futures little changed ahead of Fed, BoC rate calls - Reuters - TSX futures little changed ahead of Fed, BoC rate calls&nbsp;&nbsp;Reuters",
+    "[Reuters] Corporate resistance tests SEC's vision for blockchain-based stock trading - Reuters - Corporate resistance tests SEC's vision for blockchain-based stock trading&nbsp;&nbsp;Reuters",
+    "[Reuters] Stocks rise along with tech shares; US dollar up before Fed decision - Reuters - Stocks rise along with tech shares; US dollar up before Fed decision&nbsp;&nbsp;Reuters",
+    "[Semis] Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - Nasdaq - Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?&nbsp;&nbsp;Nasdaq",
+    "[Semis] Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters - Wall Street indexes advance as tech rebounds, investors await Fed decision&nbsp;&nbsp;Reuters"
   ],
   "debug_error": ""
 }
