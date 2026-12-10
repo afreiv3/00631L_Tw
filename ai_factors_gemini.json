@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09 19:33",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 22:31",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 14.0,
-    "macro": 6.0,
-    "trend": 7.0
+    "sector": 10.0,
+    "macro": 5.0,
+    "trend": 6.0
   },
-  "ai_sentiment_index": 67.5,
-  "summary": "美股科技股反彈帶動晶片股表現，但市場在聯準會利率決策前夕轉趨觀望，亞洲股市走勢偏弱。",
+  "ai_sentiment_index": 52.5,
+  "summary": "美國聯準會釋出鷹派訊號並引發市場對AI融資壓力的擔憂，導致美股期貨下跌與半導體股表現分化，為台灣加權指數開盤帶來震盪壓力。",
   "news_zh": [
-    "華爾街股市因科技股反彈而上漲，投資人靜待聯準會利率決策。",
-    "美國股指期貨在聯準會決策前夕回落，輝達相關動向備受關注。",
-    "亞洲股市因市場等待聯準會利率決定而下跌。",
-    "歐洲央行民調顯示僅半數歐洲勞工認為AI有用。"
+    "美國期貨受聯準會鷹派立場與通膨數據前瞻影響而下跌",
+    "晶片股因市場消化AI融資疑慮與聯準會鷹派訊號而表現分化",
+    "標普500指數在聯準會暗示進一步升息後收盤幾近持平",
+    "市場擔憂AI資金籌措壓力，拖累相關科技股情緒"
   ],
   "news": [
-    "[Reuters] Only half of euro zone workers find AI useful, ECB poll shows - Reuters - Only half of euro zone workers find AI useful, ECB poll shows&nbsp;&nbsp;Reuters",
-    "[Reuters] ECB would only help France if market panics, Lane says - Reuters - ECB would only help France if market panics, Lane says&nbsp;&nbsp;Reuters",
-    "[Reuters] Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters - Wall Street indexes advance as tech rebounds, investors await Fed decision&nbsp;&nbsp;Reuters",
-    "[Reuters] EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility - Reuters - EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility&nbsp;&nbsp;Reuters",
-    "[Reuters] Wall Street sees the Fed walking a tightrope on rates after hikes - Reuters - Wall Street sees the Fed walking a tightrope on rates after hikes&nbsp;&nbsp;Reuters",
-    "[Reuters] TSX futures little changed ahead of Fed, BoC rate calls - Reuters - TSX futures little changed ahead of Fed, BoC rate calls&nbsp;&nbsp;Reuters",
-    "[Reuters] Corporate resistance tests SEC's vision for blockchain-based stock trading - Reuters - Corporate resistance tests SEC's vision for blockchain-based stock trading&nbsp;&nbsp;Reuters",
-    "[Reuters] Stocks rise along with tech shares; US dollar up before Fed decision - Reuters - Stocks rise along with tech shares; US dollar up before Fed decision&nbsp;&nbsp;Reuters",
-    "[Semis] Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - Nasdaq - Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?&nbsp;&nbsp;Nasdaq",
-    "[Semis] Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters - Wall Street indexes advance as tech rebounds, investors await Fed decision&nbsp;&nbsp;Reuters"
+    "[Reuters] US futures fall after hawkish Fed as inflation test looms - Reuters - US futures fall after hawkish Fed as inflation test looms&nbsp;&nbsp;Reuters",
+    "[Reuters] EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, people say - Reuters - EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, people say&nbsp;&nbsp;Reuters",
+    "[Reuters] COMMENTARY: AI is forcing the Fed to break things - Reuters - COMMENTARY: AI is forcing the Fed to break things&nbsp;&nbsp;Reuters",
+    "[Reuters] COMMENTARY: Fed's hawkish surprise isn't hawkish enough - Reuters - COMMENTARY: Fed's hawkish surprise isn't hawkish enough&nbsp;&nbsp;Reuters",
+    "[Reuters] Indonesia strengthens stock market law enforcement, orders violators to return illicit gains, regulator says - Reuters - Indonesia strengthens stock market law enforcement, orders violators to return illicit gains, regulator says&nbsp;&nbsp;Reuters",
+    "[Reuters] IT, Reliance lead decline as Indian shares fall after US rate hike - Reuters - IT, Reliance lead decline as Indian shares fall after US rate hike&nbsp;&nbsp;Reuters",
+    "[Reuters] Breakingviews - COMMENTARY: EU diversification bazooka is sensibly scattergun - Reuters - Breakingviews - COMMENTARY: EU diversification bazooka is sensibly scattergun&nbsp;&nbsp;Reuters",
+    "[Reuters] S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters - S&P 500 finishes near flat after Fed raises rates, flags more hikes&nbsp;&nbsp;Reuters",
+    "[Semis] Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap - Bloomberg.com - Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap&nbsp;&nbsp;Bloomberg.com",
+    "[Semis] Knightscope, Inc. Enters $30,000,000 At The Market Offering Agreement - Nasdaq - Knightscope, Inc. Enters $30,000,000 At The Market Offering Agreement&nbsp;&nbsp;Nasdaq"
   ],
   "debug_error": ""
 }
