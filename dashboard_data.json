@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 20:36 (Taipei)",
+  "updated": "2026-12-10 09:00 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6618,6 +6618,69 @@
           "pts": 2,
           "max": 10,
           "note": "TAIEX今日開低走低，估收盤38,700附近（查不到確認），仍遠低於季線MA60估~44,900（差距約-14%）；外資期貨淨空97,085口，空頭結構確認，計2分"
+        }
+      },
+      "paper": {
+        "cash": 936435,
+        "equity": 936435,
+        "market_value": 0,
+        "return_pct": -6.36,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 17,
+        "wins": 5,
+        "win_rate": 29.4,
+        "realized_pnl": -63565
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "time": "09:00",
+      "price": null,
+      "score": 41,
+      "zone": "amber",
+      "quant_sum": 30,
+      "ai_sum": 11,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 10,
+          "max": 20,
+          "note": "SOX費半12/9反彈+1.7%（前四連跌後止跌），NVDA+1.9%、AVGO+1.2%、TSM ADR+0.89%小幅收紅；但SOX仍在6月高點14,655下方約38%，半導體處於深度修正後的修復嘗試，訊號分歧，計10分"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 1,
+          "max": 10,
+          "note": "Fed台北12/10凌晨升息25bp至4%-4.25%（全票通過），dot plot鷹派暗示2027年底再升，10Y殖利率~5.02%仍高；WTI~2.74較9月02高峰回落為唯一正面偏移，整體風險升溫，計1分"
+        },
+        "trend": {
+          "pts": 0,
+          "max": 10,
+          "note": "加權指數12/9確認收38,633(-0.88%)，低於季線（估約44,900）約14.1%，外資連四日賣超1,126億元，跌破季線結構確認，空頭格局未改，計0分"
         }
       },
       "paper": {
