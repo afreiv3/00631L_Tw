@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 09:15 (Taipei)",
+  "updated": "2026-12-11 09:30 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6702,18 +6702,18 @@
     },
     {
       "date": "2026-12-11",
-      "time": "09:15",
-      "price": null,
-      "score": 30,
+      "time": "09:30",
+      "price": 22.35,
+      "score": 25,
       "zone": "red",
-      "quant_sum": 30,
+      "quant_sum": 25,
       "ai_sum": 0,
       "ai_ok": true,
       "factors": {
         "pattern": {
           "pts": 10.0,
           "max": 20,
-          "note": "盤中資料缺，型態以中性計"
+          "note": "開-7.9%、小幅回落，型態中性"
         },
         "sector": {
           "pts": 0,
@@ -6721,19 +6721,19 @@
           "note": "SOX費半-4.6%（Babypips，僅一源）、NVDA-5.46%至$125.57（10-Q遲報揭出口管制可能罰款）、Nasdaq-3.03%，半導體/科技全面轉弱；AVGO逆勢上漲為唯一亮點，但板塊整體偏空"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 15,
           "max": 15,
-          "note": "區間資料缺，以中性計"
+          "note": "現價近今日低點(區間11%) → 接近支撐"
         },
         "volume": {
-          "pts": 7.5,
+          "pts": 0,
           "max": 15,
-          "note": "量能資料缺，以中性計"
+          "note": "推估量約均量2.2倍 → 爆量(疑換手/出貨)"
         },
         "vwap": {
-          "pts": 5.0,
+          "pts": 0,
           "max": 10,
-          "note": "VWAP 資料缺，以中性計"
+          "note": "現價在VWAP之下(-0.37%) → 弱勢"
         },
         "macro": {
           "pts": 0,
