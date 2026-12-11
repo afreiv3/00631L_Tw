@@ -1,6 +1,6 @@
 {
   "year": "2026",
-  "count": 101,
+  "count": 102,
   "history": [
     {
       "date": "2026-07-20",
@@ -6682,6 +6682,69 @@
           "pts": 3,
           "max": 10,
           "note": "加權38,976仍遠低於季線估~44,900（差距約-14.1%），空頭結構未改；今日反彈+0.89%為技術修復，但高點39,601未守、收盤低於日VWAP估算，趨勢偏弱，計3分"
+        }
+      },
+      "paper": {
+        "cash": 936435,
+        "equity": 936435,
+        "market_value": 0,
+        "return_pct": -6.36,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 17,
+        "wins": 5,
+        "win_rate": 29.4,
+        "realized_pnl": -63565
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "time": "09:00",
+      "price": null,
+      "score": 30,
+      "zone": "red",
+      "quant_sum": 30,
+      "ai_sum": 0,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 0,
+          "max": 20,
+          "note": "SOX費半-4.6%（Babypips，僅一源）、NVDA-5.46%至$125.57（10-Q遲報揭出口管制可能罰款）、Nasdaq-3.03%，半導體/科技全面轉弱；AVGO逆勢上漲為唯一亮點，但板塊整體偏空"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 0,
+          "max": 10,
+          "note": "Fed 12/9升息25bps至4.00-4.25%（12-0鷹派），點陣圖2027中位4.6%；CPI黏著，10Y殖利率約4.92-4.96%；AI融資疑慮升溫，美股市值蒸發$1.9兆，系統性風險升溫"
+        },
+        "trend": {
+          "pts": 0,
+          "max": 10,
+          "note": "台指期夜盤暴跌1273點，加權預計今日開盤大幅下挫；外資現貨連5日賣超共1,209億、期貨淨空單突破10萬口；季線(60MA)查不到，依前日記錄加權遠低季線~44,900，結構轉弱"
         }
       },
       "paper": {
