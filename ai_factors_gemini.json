@@ -1,31 +1,32 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10 22:31",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11 23:15",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 10.0,
-    "macro": 5.0,
-    "trend": 6.0
+    "sector": 3.0,
+    "macro": 4.0,
+    "trend": 4.0
   },
-  "ai_sentiment_index": 52.5,
-  "summary": "美國聯準會釋出鷹派訊號並引發市場對AI融資壓力的擔憂，導致美股期貨下跌與半導體股表現分化，為台灣加權指數開盤帶來震盪壓力。",
+  "ai_sentiment_index": 27.5,
+  "summary": "受到美股科技股AI賣壓與聯準會鷹派立場影響，市場面臨修正壓力。",
   "news_zh": [
-    "美國期貨受聯準會鷹派立場與通膨數據前瞻影響而下跌",
-    "晶片股因市場消化AI融資疑慮與聯準會鷹派訊號而表現分化",
-    "標普500指數在聯準會暗示進一步升息後收盤幾近持平",
-    "市場擔憂AI資金籌措壓力，拖累相關科技股情緒"
+    "美股期指雖試圖反彈，但人工智慧類股遭到拋售，拖累亞洲與歐洲市場表現",
+    "人工智慧產業的債務融資潮開始引發信用市場的憂慮",
+    "川普抨擊聯準會的利率政策，認為是導致股市大跌的元兇",
+    "投資人擔憂通膨僵固與利率走高，導致股市普遍下跌",
+    "市場受到鷹派聯準會及AI信用緊縮的雙重打擊而走低"
   ],
   "news": [
-    "[Reuters] US futures fall after hawkish Fed as inflation test looms - Reuters - US futures fall after hawkish Fed as inflation test looms&nbsp;&nbsp;Reuters",
-    "[Reuters] EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, people say - Reuters - EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, people say&nbsp;&nbsp;Reuters",
-    "[Reuters] COMMENTARY: AI is forcing the Fed to break things - Reuters - COMMENTARY: AI is forcing the Fed to break things&nbsp;&nbsp;Reuters",
-    "[Reuters] COMMENTARY: Fed's hawkish surprise isn't hawkish enough - Reuters - COMMENTARY: Fed's hawkish surprise isn't hawkish enough&nbsp;&nbsp;Reuters",
-    "[Reuters] Indonesia strengthens stock market law enforcement, orders violators to return illicit gains, regulator says - Reuters - Indonesia strengthens stock market law enforcement, orders violators to return illicit gains, regulator says&nbsp;&nbsp;Reuters",
-    "[Reuters] IT, Reliance lead decline as Indian shares fall after US rate hike - Reuters - IT, Reliance lead decline as Indian shares fall after US rate hike&nbsp;&nbsp;Reuters",
-    "[Reuters] Breakingviews - COMMENTARY: EU diversification bazooka is sensibly scattergun - Reuters - Breakingviews - COMMENTARY: EU diversification bazooka is sensibly scattergun&nbsp;&nbsp;Reuters",
-    "[Reuters] S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters - S&P 500 finishes near flat after Fed raises rates, flags more hikes&nbsp;&nbsp;Reuters",
-    "[Semis] Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap - Bloomberg.com - Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap&nbsp;&nbsp;Bloomberg.com",
-    "[Semis] Knightscope, Inc. Enters $30,000,000 At The Market Offering Agreement - Nasdaq - Knightscope, Inc. Enters $30,000,000 At The Market Offering Agreement&nbsp;&nbsp;Nasdaq"
+    "[Reuters] US futures bounce but AI selloff knocks Asia and Europe - Reuters - US futures bounce but AI selloff knocks Asia and Europe&nbsp;&nbsp;Reuters",
+    "[Reuters] AI debt binge is starting to rattle credit markets - Reuters - AI debt binge is starting to rattle credit markets&nbsp;&nbsp;Reuters",
+    "[Reuters] COMMENTARY: Morning Bid: Don't fight the Fed - Reuters - COMMENTARY: Morning Bid: Don't fight the Fed&nbsp;&nbsp;Reuters",
+    "[Reuters] 2026's last act - Reuters - 2026's last act&nbsp;&nbsp;Reuters",
+    "[Reuters] EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival - Reuters - EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival&nbsp;&nbsp;Reuters",
+    "[Reuters] Only one more to go? Five questions for the ECB - Reuters - Only one more to go? Five questions for the ECB&nbsp;&nbsp;Reuters",
+    "[Reuters] Indian shares log weekly gains as lower crude offsets US rate woes - Reuters - Indian shares log weekly gains as lower crude offsets US rate woes&nbsp;&nbsp;Reuters",
+    "[Reuters] COMMENTARY: Israel's shakeup, junk bond jitters and higher-for-longer Fed: The financial week in five charts - Reuters - COMMENTARY: Israel's shakeup, junk bond jitters and higher-for-longer Fed: The financial week in five charts&nbsp;&nbsp;Reuters",
+    "[Semis] Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ - Stock Futures Steady as Investors Catch Breath After Thursday Selloff&nbsp;&nbsp;WSJ",
+    "[Semis] Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance - Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'&nbsp;&nbsp;Yahoo Finance"
   ],
   "debug_error": ""
 }
