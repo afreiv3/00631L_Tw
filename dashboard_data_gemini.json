@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 11:45 (Taipei)",
+  "updated": "2026-12-11 12:00 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -4702,9 +4702,9 @@
     },
     {
       "date": "2026-12-11",
-      "time": "11:45",
-      "price": 21.87,
-      "tier1": 32,
+      "time": "12:00",
+      "price": 21.98,
+      "tier1": 40,
       "ai_index": 50.0,
       "target": 0.0,
       "zone": "red",
@@ -4728,7 +4728,7 @@
         "trades": 43,
         "max_asset": 1012557,
         "frenzy_days": 0,
-        "tier1": 32,
+        "tier1": 40,
         "ai_index": 50.0,
         "target": 0.0,
         "zone": "red",
