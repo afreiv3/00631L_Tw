@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11 23:15",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14 22:18",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 3.0,
-    "macro": 4.0,
-    "trend": 4.0
+    "sector": 12.0,
+    "macro": 6.0,
+    "trend": 6.0
   },
-  "ai_sentiment_index": 27.5,
-  "summary": "受到美股科技股AI賣壓與聯準會鷹派立場影響，市場面臨修正壓力。",
+  "ai_sentiment_index": 60.0,
+  "summary": "全球市場受AI族群震盪與Fed政策動向影響，美股期貨走勢溫和回穩，惟亞洲半導體貿易仍面臨政府干預與泡棉疑慮的考驗。",
   "news_zh": [
-    "美股期指雖試圖反彈，但人工智慧類股遭到拋售，拖累亞洲與歐洲市場表現",
-    "人工智慧產業的債務融資潮開始引發信用市場的憂慮",
-    "川普抨擊聯準會的利率政策，認為是導致股市大跌的元兇",
-    "投資人擔憂通膨僵固與利率走高，導致股市普遍下跌",
-    "市場受到鷹派聯準會及AI信用緊縮的雙重打擊而走低"
+    "美國股市期貨走平，AI類股在先前遭遇拋售後逐步回穩",
+    "亞洲熱絡的AI貿易引發疑慮，各國政府紛紛介入監管",
+    "聯準會官員的言論引發市場擔憂，增添未來股市的不確定性",
+    "中國新人民幣貸款在政策支持下超預期反彈",
+    "國際油價上漲，同時歐元對美元匯率觸及21個月新低"
   ],
   "news": [
-    "[Reuters] US futures bounce but AI selloff knocks Asia and Europe - Reuters - US futures bounce but AI selloff knocks Asia and Europe&nbsp;&nbsp;Reuters",
-    "[Reuters] AI debt binge is starting to rattle credit markets - Reuters - AI debt binge is starting to rattle credit markets&nbsp;&nbsp;Reuters",
-    "[Reuters] COMMENTARY: Morning Bid: Don't fight the Fed - Reuters - COMMENTARY: Morning Bid: Don't fight the Fed&nbsp;&nbsp;Reuters",
-    "[Reuters] 2026's last act - Reuters - 2026's last act&nbsp;&nbsp;Reuters",
-    "[Reuters] EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival - Reuters - EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival&nbsp;&nbsp;Reuters",
-    "[Reuters] Only one more to go? Five questions for the ECB - Reuters - Only one more to go? Five questions for the ECB&nbsp;&nbsp;Reuters",
-    "[Reuters] Indian shares log weekly gains as lower crude offsets US rate woes - Reuters - Indian shares log weekly gains as lower crude offsets US rate woes&nbsp;&nbsp;Reuters",
-    "[Reuters] COMMENTARY: Israel's shakeup, junk bond jitters and higher-for-longer Fed: The financial week in five charts - Reuters - COMMENTARY: Israel's shakeup, junk bond jitters and higher-for-longer Fed: The financial week in five charts&nbsp;&nbsp;Reuters",
-    "[Semis] Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ - Stock Futures Steady as Investors Catch Breath After Thursday Selloff&nbsp;&nbsp;WSJ",
-    "[Semis] Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance - Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'&nbsp;&nbsp;Yahoo Finance"
+    "[Reuters] Stock rebound fades, euro/dollar hits fresh 21-month low, oil up - Reuters - Stock rebound fades, euro/dollar hits fresh 21-month low, oil up&nbsp;&nbsp;Reuters",
+    "[Reuters] COMMENTARY: Morning Bid: Final push for 2026 - Reuters - COMMENTARY: Morning Bid: Final push for 2026&nbsp;&nbsp;Reuters",
+    "[Reuters] US stock futures muted as AI stocks steady after selloff - Reuters - US stock futures muted as AI stocks steady after selloff&nbsp;&nbsp;Reuters",
+    "[Reuters] Doubt abounds in Asia's once-hot AI trade as governments step in - Reuters - Doubt abounds in Asia's once-hot AI trade as governments step in&nbsp;&nbsp;Reuters",
+    "[Reuters] UK stocks edge higher with financials and energy lift - Reuters - UK stocks edge higher with financials and energy lift&nbsp;&nbsp;Reuters",
+    "[Reuters] A year after selling BofA's revival, Moynihan confronts a tougher reality - Reuters - A year after selling BofA's revival, Moynihan confronts a tougher reality&nbsp;&nbsp;Reuters",
+    "[Reuters] China's new yuan loans rebound more than expected on policy support - Reuters - China's new yuan loans rebound more than expected on policy support&nbsp;&nbsp;Reuters",
+    "[Reuters] Britain's Monzo Bank valued at $9.4 billion in latest fundraising - Reuters - Britain's Monzo Bank valued at $9.4 billion in latest fundraising&nbsp;&nbsp;Reuters",
+    "[Semis] The Stock Market Sounds an Alarm for the First Time in Nearly 27 Years. Here Is Where History Says the S&P 500 Is Headed Next. - Nasdaq - The Stock Market Sounds an Alarm for the First Time in Nearly 27 Years. Here Is Where History Says the S&P 500 Is Headed Next.&nbsp;&nbsp;Nasdaq",
+    "[Semis] Fed Chair Kevin Warsh Just Uttered 11 Words That Terrified The Stock Market. Here's Why Investors Should Be Buying Anyway. - The Motley Fool - Fed Chair Kevin Warsh Just Uttered 11 Words That Terrified The Stock Market. Here's Why Investors Should Be Buying Anyway.&nbsp;&nbsp;The Motley Fool"
   ],
   "debug_error": ""
 }
