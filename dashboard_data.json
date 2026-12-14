@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 09:15 (Taipei)",
+  "updated": "2026-12-14 09:30 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6765,18 +6765,18 @@
     },
     {
       "date": "2026-12-14",
-      "time": "09:15",
-      "price": null,
-      "score": 50,
+      "time": "09:30",
+      "price": 22.88,
+      "score": 55,
       "zone": "amber",
-      "quant_sum": 30,
+      "quant_sum": 35,
       "ai_sum": 20,
       "ai_ok": true,
       "factors": {
         "pattern": {
-          "pts": 10.0,
+          "pts": 20,
           "max": 20,
-          "note": "盤中資料缺，型態以中性計"
+          "note": "現價守在開盤之上(開+4.9%) → 有利"
         },
         "sector": {
           "pts": 15,
@@ -6786,17 +6786,17 @@
         "entry": {
           "pts": 7.5,
           "max": 15,
-          "note": "區間資料缺，以中性計"
+          "note": "現價在區間中段(46%)"
         },
         "volume": {
           "pts": 7.5,
           "max": 15,
-          "note": "量能資料缺，以中性計"
+          "note": "推估量約均量1.7倍 → 偏離"
         },
         "vwap": {
-          "pts": 5.0,
+          "pts": 0,
           "max": 10,
-          "note": "VWAP 資料缺，以中性計"
+          "note": "現價在VWAP之下(-0.31%) → 弱勢"
         },
         "macro": {
           "pts": 5,
