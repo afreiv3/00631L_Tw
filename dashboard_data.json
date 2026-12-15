@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 23:30 (Taipei)",
+  "updated": "2026-12-15 09:00 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6807,6 +6807,69 @@
           "pts": 2,
           "max": 10,
           "note": "TAIEX 37,133遠低於季線（估~40,000+，Yahoo API 403無法精確確認）；12/11崩跌後首日量縮反彈不確認底部；外資連六日賣超持股降至2005最低，空頭趨勢明確，給2分"
+        }
+      },
+      "paper": {
+        "cash": 936435,
+        "equity": 936435,
+        "market_value": 0,
+        "return_pct": -6.36,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 17,
+        "wins": 5,
+        "win_rate": 29.4,
+        "realized_pnl": -63565
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "time": "09:00",
+      "price": null,
+      "score": 38,
+      "zone": "red",
+      "quant_sum": 30,
+      "ai_sum": 8,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 3,
+          "max": 20,
+          "note": "費半SOX -3.07%、NVDA -3.07%、TSM ADR -2.35%，半導體/科技板塊明顯轉弱，接近滿分0但非崩潰，給3分"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 3,
+          "max": 10,
+          "note": "Fed 12/9升息至4.00-4.25%，點陣圖4.6%+1月再升預期；10Y殖利率~4.88%高位；金融條件緊縮、風險升溫，給3分"
+        },
+        "trend": {
+          "pts": 2,
+          "max": 10,
+          "note": "加權指數~37,028遠低於估計季線~40,000+（Yahoo API 403無法精確確認），台指期淨空單91,932口，結構偏弱，給2分"
         }
       },
       "paper": {
