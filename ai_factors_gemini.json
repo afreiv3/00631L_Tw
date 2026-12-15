@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14 22:18",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16 03:35",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 12.0,
-    "macro": 6.0,
-    "trend": 6.0
+    "sector": 8.0,
+    "macro": 4.0,
+    "trend": 3.0
   },
-  "ai_sentiment_index": 60.0,
-  "summary": "全球市場受AI族群震盪與Fed政策動向影響，美股期貨走勢溫和回穩，惟亞洲半導體貿易仍面臨政府干預與泡棉疑慮的考驗。",
+  "ai_sentiment_index": 37.5,
+  "summary": "美股因銀行與能源股拖累而下跌，標普500指數下滑且納斯達克出現死亡交叉信號，加上通膨僵固與聯準會風險，導致台股00631L今日面臨較大的下方壓力。",
   "news_zh": [
-    "美國股市期貨走平，AI類股在先前遭遇拋售後逐步回穩",
-    "亞洲熱絡的AI貿易引發疑慮，各國政府紛紛介入監管",
-    "聯準會官員的言論引發市場擔憂，增添未來股市的不確定性",
-    "中國新人民幣貸款在政策支持下超預期反彈",
-    "國際油價上漲，同時歐元對美元匯率觸及21個月新低"
+    "標普500指數因銀行與能源類股下跌而走低，儘管甲骨文財報亮眼帶動股價大漲",
+    "納斯達克100指數出現死亡交叉技術訊號，引發市場對美股後市的擔憂",
+    "摩根大通與傑富瑞因市場漲勢動能減弱而紛紛下調標普500指數目標價",
+    "分析指出通膨仍然僵固，且聯準會政策被視為當前股市面臨的最大潛在風險",
+    "美國10年期公債殖利率下滑，但整體市場面臨的宏觀壓力依然顯著"
   ],
   "news": [
-    "[Reuters] Stock rebound fades, euro/dollar hits fresh 21-month low, oil up - Reuters - Stock rebound fades, euro/dollar hits fresh 21-month low, oil up&nbsp;&nbsp;Reuters",
-    "[Reuters] COMMENTARY: Morning Bid: Final push for 2026 - Reuters - COMMENTARY: Morning Bid: Final push for 2026&nbsp;&nbsp;Reuters",
-    "[Reuters] US stock futures muted as AI stocks steady after selloff - Reuters - US stock futures muted as AI stocks steady after selloff&nbsp;&nbsp;Reuters",
-    "[Reuters] Doubt abounds in Asia's once-hot AI trade as governments step in - Reuters - Doubt abounds in Asia's once-hot AI trade as governments step in&nbsp;&nbsp;Reuters",
-    "[Reuters] UK stocks edge higher with financials and energy lift - Reuters - UK stocks edge higher with financials and energy lift&nbsp;&nbsp;Reuters",
-    "[Reuters] A year after selling BofA's revival, Moynihan confronts a tougher reality - Reuters - A year after selling BofA's revival, Moynihan confronts a tougher reality&nbsp;&nbsp;Reuters",
-    "[Reuters] China's new yuan loans rebound more than expected on policy support - Reuters - China's new yuan loans rebound more than expected on policy support&nbsp;&nbsp;Reuters",
-    "[Reuters] Britain's Monzo Bank valued at $9.4 billion in latest fundraising - Reuters - Britain's Monzo Bank valued at $9.4 billion in latest fundraising&nbsp;&nbsp;Reuters",
-    "[Semis] The Stock Market Sounds an Alarm for the First Time in Nearly 27 Years. Here Is Where History Says the S&P 500 Is Headed Next. - Nasdaq - The Stock Market Sounds an Alarm for the First Time in Nearly 27 Years. Here Is Where History Says the S&P 500 Is Headed Next.&nbsp;&nbsp;Nasdaq",
-    "[Semis] Fed Chair Kevin Warsh Just Uttered 11 Words That Terrified The Stock Market. Here's Why Investors Should Be Buying Anyway. - The Motley Fool - Fed Chair Kevin Warsh Just Uttered 11 Words That Terrified The Stock Market. Here's Why Investors Should Be Buying Anyway.&nbsp;&nbsp;The Motley Fool"
+    "[Reuters] Stocks mixed, but Oracle climbs after forecast; US 10-yr yield dips - Reuters - Stocks mixed, but Oracle climbs after forecast; US 10-yr yield dips&nbsp;&nbsp;Reuters",
+    "[Reuters] S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises - Reuters - S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises&nbsp;&nbsp;Reuters",
+    "[Reuters] Europe's market rally faces a 2027 stress test - Reuters - Europe's market rally faces a 2027 stress test&nbsp;&nbsp;Reuters",
+    "[Reuters] L'Oreal, Essilux near stake deal valuing Armani at €5.3 billion, sources say - Reuters - L'Oreal, Essilux near stake deal valuing Armani at €5.3 billion, sources say&nbsp;&nbsp;Reuters",
+    "[Reuters] Indian shares end muted as investors assess US trade deal - Reuters - Indian shares end muted as investors assess US trade deal&nbsp;&nbsp;Reuters",
+    "[Reuters] PODCAST: The surprises financial markets may spring in 2027 - Reuters - PODCAST: The surprises financial markets may spring in 2027&nbsp;&nbsp;Reuters",
+    "[Reuters] EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters - EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say&nbsp;&nbsp;Reuters",
+    "[Reuters] J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam - Reuters - J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam&nbsp;&nbsp;Reuters",
+    "[Semis] Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge - Nasdaq - Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge&nbsp;&nbsp;Nasdaq",
+    "[Semis] The Nasdaq-100 Flashes The 'Death Cross' Signal. Is It Time To Flee The Stock Market? - Investor's Business Daily - The Nasdaq-100 Flashes The 'Death Cross' Signal. Is It Time To Flee The Stock Market?&nbsp;&nbsp;Investor's Business Daily"
   ],
   "debug_error": ""
 }
