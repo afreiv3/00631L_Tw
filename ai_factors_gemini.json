@@ -1,32 +1,31 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16 03:35",
+  "generated_at": "2026-12-16 19:46",
   "model": "gemini-2.5-flash",
   "factors": {
     "sector": 8.0,
     "macro": 4.0,
-    "trend": 3.0
+    "trend": 4.0
   },
-  "ai_sentiment_index": 37.5,
-  "summary": "美股因銀行與能源股拖累而下跌，標普500指數下滑且納斯達克出現死亡交叉信號，加上通膨僵固與聯準會風險，導致台股00631L今日面臨較大的下方壓力。",
+  "ai_sentiment_index": 40.0,
+  "summary": "美股受通膨數據黏著與能源股拖累走低，加上全球股市動能減弱，今日台股早盤預期將面臨修正壓力。",
   "news_zh": [
-    "標普500指數因銀行與能源類股下跌而走低，儘管甲骨文財報亮眼帶動股價大漲",
-    "納斯達克100指數出現死亡交叉技術訊號，引發市場對美股後市的擔憂",
-    "摩根大通與傑富瑞因市場漲勢動能減弱而紛紛下調標普500指數目標價",
-    "分析指出通膨仍然僵固，且聯準會政策被視為當前股市面臨的最大潛在風險",
-    "美國10年期公債殖利率下滑，但整體市場面臨的宏觀壓力依然顯著"
+    "美股因通膨數據僵固與能源股下挫收低，標普500指數創4月以來最低收盤",
+    "美國期貨指數小幅反彈，科技股試圖帶領市場展開新一波復甦",
+    "全球股市因聖誕行情希望幻滅而出現震盪走弱",
+    "G20領袖立場分歧，地緣政治與貿易不確定性持續干擾市場"
   ],
   "news": [
-    "[Reuters] Stocks mixed, but Oracle climbs after forecast; US 10-yr yield dips - Reuters - Stocks mixed, but Oracle climbs after forecast; US 10-yr yield dips&nbsp;&nbsp;Reuters",
-    "[Reuters] S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises - Reuters - S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises&nbsp;&nbsp;Reuters",
-    "[Reuters] Europe's market rally faces a 2027 stress test - Reuters - Europe's market rally faces a 2027 stress test&nbsp;&nbsp;Reuters",
-    "[Reuters] L'Oreal, Essilux near stake deal valuing Armani at €5.3 billion, sources say - Reuters - L'Oreal, Essilux near stake deal valuing Armani at €5.3 billion, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] Indian shares end muted as investors assess US trade deal - Reuters - Indian shares end muted as investors assess US trade deal&nbsp;&nbsp;Reuters",
-    "[Reuters] PODCAST: The surprises financial markets may spring in 2027 - Reuters - PODCAST: The surprises financial markets may spring in 2027&nbsp;&nbsp;Reuters",
-    "[Reuters] EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters - EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam - Reuters - J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam&nbsp;&nbsp;Reuters",
-    "[Semis] Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge - Nasdaq - Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge&nbsp;&nbsp;Nasdaq",
-    "[Semis] The Nasdaq-100 Flashes The 'Death Cross' Signal. Is It Time To Flee The Stock Market? - Investor's Business Daily - The Nasdaq-100 Flashes The 'Death Cross' Signal. Is It Time To Flee The Stock Market?&nbsp;&nbsp;Investor's Business Daily"
+    "[Reuters] EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say - Reuters - EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say&nbsp;&nbsp;Reuters",
+    "[Reuters] World stocks wobble as Santa rally hopes fade - Reuters - World stocks wobble as Santa rally hopes fade&nbsp;&nbsp;Reuters",
+    "[Reuters] COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters - COMMENTARY: Trading Day: S&P 500 posts lowest close since April&nbsp;&nbsp;Reuters",
+    "[Reuters] Round-the-clock US stock trading starts slow, but American market rumbles across Asia - Reuters - Round-the-clock US stock trading starts slow, but American market rumbles across Asia&nbsp;&nbsp;Reuters",
+    "[Reuters] Stocks fall with energy shares, US Treasury yields dip - Reuters - Stocks fall with energy shares, US Treasury yields dip&nbsp;&nbsp;Reuters",
+    "[Reuters] Volkswagen plans to adjust its China-made car software for European market, source says - Reuters - Volkswagen plans to adjust its China-made car software for European market, source says&nbsp;&nbsp;Reuters",
+    "[Reuters] Oracle jumps but US stocks close down as energy shares weigh - Reuters - Oracle jumps but US stocks close down as energy shares weigh&nbsp;&nbsp;Reuters",
+    "[Reuters] G20 leaders diverge from Trump before he dines with Xi - Reuters - G20 leaders diverge from Trump before he dines with Xi&nbsp;&nbsp;Reuters",
+    "[Semis] Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data - Nasdaq - Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data&nbsp;&nbsp;Nasdaq",
+    "[Semis] US Futures Rise as Tech Leads Fresh Recovery Bid: Markets Wrap - Bloomberg.com - US Futures Rise as Tech Leads Fresh Recovery Bid: Markets Wrap&nbsp;&nbsp;Bloomberg.com"
   ],
   "debug_error": ""
 }
