@@ -1,6 +1,6 @@
 {
   "year": "2026",
-  "count": 104,
+  "count": 105,
   "history": [
     {
       "date": "2026-07-20",
@@ -6871,6 +6871,69 @@
           "pts": 2,
           "max": 10,
           "note": "加權指數~37,028遠低於估計季線~40,000+（Yahoo API 403無法精確確認），台指期淨空單91,932口，結構偏弱，給2分"
+        }
+      },
+      "paper": {
+        "cash": 936435,
+        "equity": 936435,
+        "market_value": 0,
+        "return_pct": -6.36,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 17,
+        "wins": 5,
+        "win_rate": 29.4,
+        "realized_pnl": -63565
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "time": "09:00",
+      "price": null,
+      "score": 38,
+      "zone": "red",
+      "quant_sum": 30,
+      "ai_sum": 8,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 5,
+          "max": 20,
+          "note": "SOX 12/15再跌至~8,840(-47.78點)，NVDA至18個月低位(~$128)，Nasdaq -0.87%，半導體/科技板塊持續轉弱；AVGO盤中小企穩但板塊大方向偏弱，給5分"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 2,
+          "max": 10,
+          "note": "核心PPI偏熱，Fed 1月再升預期升至82.7%，10Y殖利率~5%，Fed持續4.00-4.25%緊縮週期，系統性風險升溫，給2分"
+        },
+        "trend": {
+          "pts": 1,
+          "max": 10,
+          "note": "TAIEX 36,102遠低於季線（~40,000+，Yahoo API 403無法精確確認），日K連五黑，逼近35,442前低，外資淨空單~9.2萬口，結構深度偏空，給1分"
         }
       },
       "paper": {
