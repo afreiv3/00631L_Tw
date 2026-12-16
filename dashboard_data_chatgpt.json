@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 09:15 (Taipei)",
+  "updated": "2026-12-16 09:30 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6485,17 +6485,17 @@
     },
     {
       "date": "2026-12-16",
-      "time": "09:15",
-      "price": null,
-      "tier1": 30,
+      "time": "09:30",
+      "price": 20.47,
+      "tier1": 42,
       "ai_index": 37.5,
       "target": 0.0,
       "zone": "red",
-      "zone_label": "⚪ 資料缺，不動作",
+      "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
       "gate_open": false,
       "market_ok": false,
-      "asset_trend_ok": null,
-      "ma10_ok": null,
+      "asset_trend_ok": false,
+      "ma10_ok": false,
       "ai_ok": true,
       "summary": "美股因銀行與能源股拖累而下跌，標普500指數下滑且納斯達克出現死亡交叉信號，加上通膨僵固與聯準會風險，導致台股00631L今日面臨較大的下方壓力。",
       "news": [
@@ -6538,11 +6538,11 @@
         "frenzy_days": 0,
         "last_action": "SELL",
         "last_action_reason": "DATA_INVALID_NO_TRADE",
-        "tier1": 30,
+        "tier1": 42,
         "ai_index": 37.5,
         "target": 0.0,
         "zone": "red",
-        "zone_label": "⚪ 資料缺，不動作",
+        "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
         "gate_open": false
       }
     }
