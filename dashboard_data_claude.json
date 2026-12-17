@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 11:30 (Taipei)",
+  "updated": "2026-12-17 11:45 (Taipei)",
   "history": [
     {
       "date": "2026-09-07",
@@ -4227,9 +4227,9 @@
     },
     {
       "date": "2026-12-17",
-      "time": "11:30",
-      "price": 23.4,
-      "tier1": 45,
+      "time": "11:45",
+      "price": 23.31,
+      "tier1": 52,
       "ai_index": 50.0,
       "target": 0.0,
       "zone": "red",
@@ -4267,7 +4267,7 @@
         "cooldown_remaining": 0,
         "last_action": "SELL",
         "last_action_reason": "DATA_INVALID_NO_TRADE",
-        "tier1": 45,
+        "tier1": 52,
         "ai_index": 50.0,
         "target": 0.0,
         "zone": "red",
