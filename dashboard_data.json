@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 10:45 (Taipei)",
+  "updated": "2026-12-17 11:00 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6954,11 +6954,11 @@
     },
     {
       "date": "2026-12-17",
-      "time": "10:45",
-      "price": 23.31,
-      "score": 78,
+      "time": "11:00",
+      "price": 23.45,
+      "score": 71,
       "zone": "green",
-      "quant_sum": 52,
+      "quant_sum": 45,
       "ai_sum": 26,
       "ai_ok": true,
       "factors": {
@@ -6973,19 +6973,19 @@
           "note": "隔夜 SOX 費半大漲 +5.99% 至 9,370、NVDA +3.41%、TSM ADR +約 4-5%，半導體板塊明顯強勢，主因 Apple Micron 訂單與晶片禁令鬆動傳言；但 NVDA 中國出貨限制仍未正式解除，不給滿分，給 18 分"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 0,
           "max": 15,
-          "note": "現價在區間中段(61%)"
+          "note": "現價在區間上緣(83%) → 屬追高"
         },
         "volume": {
           "pts": 15,
           "max": 15,
-          "note": "推估量約均量1.3倍 → 正常"
+          "note": "推估量約均量1.2倍 → 正常"
         },
         "vwap": {
           "pts": 10,
           "max": 10,
-          "note": "現價在VWAP之上(+0.13%) → 有利"
+          "note": "現價在VWAP之上(+0.72%) → 有利"
         },
         "macro": {
           "pts": 4,
@@ -7000,9 +7000,9 @@
       },
       "paper": {
         "cash": 655117,
-        "equity": 934954,
-        "market_value": 279837,
-        "return_pct": -6.5,
+        "equity": 936635,
+        "market_value": 281517,
+        "return_pct": -6.34,
         "holding": true,
         "position": {
           "shares": 12005,
@@ -7015,8 +7015,8 @@
         },
         "shares": 12005,
         "avg_cost": 23.4,
-        "unrealized": -1481,
-        "unrealized_pct": -0.53,
+        "unrealized": 200,
+        "unrealized_pct": 0.07,
         "trades": 17,
         "wins": 5,
         "win_rate": 29.4,
