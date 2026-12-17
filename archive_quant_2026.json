@@ -1,6 +1,6 @@
 {
   "year": "2026",
-  "count": 105,
+  "count": 106,
   "history": [
     {
       "date": "2026-07-20",
@@ -6934,6 +6934,69 @@
           "pts": 4,
           "max": 10,
           "note": "今日收 36,873 仍低於季線（估 ~40,000 附近），結構未修復；但今日大量大反彈打破連跌格局，短線有望進入整理修復期，給 4 分"
+        }
+      },
+      "paper": {
+        "cash": 936435,
+        "equity": 936435,
+        "market_value": 0,
+        "return_pct": -6.36,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 17,
+        "wins": 5,
+        "win_rate": 29.4,
+        "realized_pnl": -63565
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "time": "09:00",
+      "price": null,
+      "score": 56,
+      "zone": "amber",
+      "quant_sum": 30,
+      "ai_sum": 26,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 18,
+          "max": 20,
+          "note": "隔夜 SOX 費半大漲 +5.99% 至 9,370、NVDA +3.41%、TSM ADR +約 4-5%，半導體板塊明顯強勢，主因 Apple Micron 訂單與晶片禁令鬆動傳言；但 NVDA 中國出貨限制仍未正式解除，不給滿分，給 18 分"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 4,
+          "max": 10,
+          "note": "Fed 升至 4.00-4.25%，10Y 殖利率 ~4.90-4.96%，1 月再升預期 67%；晶片出口管制地緣風險持續；今日台灣央行會議增添不確定性；油價穩定約 $76（中性），系統性風險偏升溫，給 4 分"
+        },
+        "trend": {
+          "pts": 4,
+          "max": 10,
+          "note": "加權指數 12/16 收 36,873，明顯低於季線（估 ~40,000 附近），結構尚未修復屬跌破狀態；但昨日大反彈 +2.14%、今日隔夜強勁，短線回彈動能增加，給 4 分"
         }
       },
       "paper": {
