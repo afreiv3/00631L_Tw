@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 13:30 (Taipei)",
+  "updated": "2026-12-17 15:06 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -4868,8 +4868,8 @@
     },
     {
       "date": "2026-12-17",
-      "time": "13:30",
-      "price": 23.61,
+      "time": "15:06",
+      "price": 23.74,
       "tier1": 38,
       "ai_index": 50.0,
       "target": 0.0,
@@ -4878,9 +4878,20 @@
       "gate_open": false,
       "market_ok": false,
       "asset_trend_ok": false,
-      "ai_ok": false,
-      "summary": "（今日 Gemini 盤前判讀尚未產生，暫以中性計）",
-      "news": [],
+      "ai_ok": true,
+      "summary": "（Gemini 判讀失敗，暫以中性計）",
+      "news": [
+        "[Reuters] EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters - EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say&nbsp;&nbsp;Reuters",
+        "[Reuters] Japan to consider selling Y40 trln in new debt next year, sources say - Reuters - Japan to consider selling Y40 trln in new debt next year, sources say&nbsp;&nbsp;Reuters",
+        "[Reuters] Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters - Anthropic in talks for $17 billion financing to buy Nvidia chips, source says&nbsp;&nbsp;Reuters",
+        "[Reuters] US stocks rally, powered by tech shares - Reuters - US stocks rally, powered by tech shares&nbsp;&nbsp;Reuters",
+        "[Reuters] US stocks jump with tech; US yields, dollar also rise - Reuters - US stocks jump with tech; US yields, dollar also rise&nbsp;&nbsp;Reuters",
+        "[Reuters] Round-the-clock US stock trading starts slow, but American market rumbles across Asia - Reuters - Round-the-clock US stock trading starts slow, but American market rumbles across Asia&nbsp;&nbsp;Reuters",
+        "[Reuters] EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say - Reuters - EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say&nbsp;&nbsp;Reuters",
+        "[Reuters] EU leaders appoint De Cos as next ECB head - Reuters - EU leaders appoint De Cos as next ECB head&nbsp;&nbsp;Reuters",
+        "[Semis] US stocks rally, powered by tech shares - Reuters - US stocks rally, powered by tech shares&nbsp;&nbsp;Reuters",
+        "[Semis] History Says the Nasdaq Could Rebound in 2027. 3 AI Stocks to Buy Before It Does. - Nasdaq - History Says the Nasdaq Could Rebound in 2027. 3 AI Stocks to Buy Before It Does.&nbsp;&nbsp;Nasdaq"
+      ],
       "paper": {
         "cash": 960119,
         "shares": 0.0,
