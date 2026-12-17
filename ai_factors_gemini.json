@@ -1,31 +1,26 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16 19:46",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17 13:59",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 8.0,
-    "macro": 4.0,
-    "trend": 4.0
+    "sector": 10.0,
+    "macro": 5.0,
+    "trend": 5.0
   },
-  "ai_sentiment_index": 40.0,
-  "summary": "美股受通膨數據黏著與能源股拖累走低，加上全球股市動能減弱，今日台股早盤預期將面臨修正壓力。",
-  "news_zh": [
-    "美股因通膨數據僵固與能源股下挫收低，標普500指數創4月以來最低收盤",
-    "美國期貨指數小幅反彈，科技股試圖帶領市場展開新一波復甦",
-    "全球股市因聖誕行情希望幻滅而出現震盪走弱",
-    "G20領袖立場分歧，地緣政治與貿易不確定性持續干擾市場"
-  ],
+  "ai_sentiment_index": 50.0,
+  "summary": "（Gemini 判讀失敗，暫以中性計）",
+  "news_zh": [],
   "news": [
-    "[Reuters] EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say - Reuters - EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] World stocks wobble as Santa rally hopes fade - Reuters - World stocks wobble as Santa rally hopes fade&nbsp;&nbsp;Reuters",
-    "[Reuters] COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters - COMMENTARY: Trading Day: S&P 500 posts lowest close since April&nbsp;&nbsp;Reuters",
+    "[Reuters] EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters - EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say&nbsp;&nbsp;Reuters",
+    "[Reuters] Japan to consider selling Y40 trln in new debt next year, sources say - Reuters - Japan to consider selling Y40 trln in new debt next year, sources say&nbsp;&nbsp;Reuters",
+    "[Reuters] Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters - Anthropic in talks for $17 billion financing to buy Nvidia chips, source says&nbsp;&nbsp;Reuters",
+    "[Reuters] US stocks rally, powered by tech shares - Reuters - US stocks rally, powered by tech shares&nbsp;&nbsp;Reuters",
+    "[Reuters] US stocks jump with tech; US yields, dollar also rise - Reuters - US stocks jump with tech; US yields, dollar also rise&nbsp;&nbsp;Reuters",
     "[Reuters] Round-the-clock US stock trading starts slow, but American market rumbles across Asia - Reuters - Round-the-clock US stock trading starts slow, but American market rumbles across Asia&nbsp;&nbsp;Reuters",
-    "[Reuters] Stocks fall with energy shares, US Treasury yields dip - Reuters - Stocks fall with energy shares, US Treasury yields dip&nbsp;&nbsp;Reuters",
-    "[Reuters] Volkswagen plans to adjust its China-made car software for European market, source says - Reuters - Volkswagen plans to adjust its China-made car software for European market, source says&nbsp;&nbsp;Reuters",
-    "[Reuters] Oracle jumps but US stocks close down as energy shares weigh - Reuters - Oracle jumps but US stocks close down as energy shares weigh&nbsp;&nbsp;Reuters",
-    "[Reuters] G20 leaders diverge from Trump before he dines with Xi - Reuters - G20 leaders diverge from Trump before he dines with Xi&nbsp;&nbsp;Reuters",
-    "[Semis] Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data - Nasdaq - Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data&nbsp;&nbsp;Nasdaq",
-    "[Semis] US Futures Rise as Tech Leads Fresh Recovery Bid: Markets Wrap - Bloomberg.com - US Futures Rise as Tech Leads Fresh Recovery Bid: Markets Wrap&nbsp;&nbsp;Bloomberg.com"
+    "[Reuters] EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say - Reuters - EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say&nbsp;&nbsp;Reuters",
+    "[Reuters] EU leaders appoint De Cos as next ECB head - Reuters - EU leaders appoint De Cos as next ECB head&nbsp;&nbsp;Reuters",
+    "[Semis] US stocks rally, powered by tech shares - Reuters - US stocks rally, powered by tech shares&nbsp;&nbsp;Reuters",
+    "[Semis] History Says the Nasdaq Could Rebound in 2027. 3 AI Stocks to Buy Before It Does. - Nasdaq - History Says the Nasdaq Could Rebound in 2027. 3 AI Stocks to Buy Before It Does.&nbsp;&nbsp;Nasdaq"
   ],
-  "debug_error": ""
+  "debug_error": "RuntimeError: 重試後仍失敗：HTTP 404 @gemini-2.0-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen"
 }
