@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 13:15 (Taipei)",
+  "updated": "2026-12-18 13:30 (Taipei)",
   "history": [
     {
       "date": "2026-09-07",
@@ -4288,19 +4288,30 @@
     },
     {
       "date": "2026-12-18",
-      "time": "13:15",
-      "price": 23.84,
+      "time": "13:30",
+      "price": 23.8,
       "tier1": 22,
-      "ai_index": 50.0,
+      "ai_index": 90.0,
       "target": 0.0,
       "zone": "red",
       "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
       "gate_open": false,
       "market_ok": false,
       "asset_trend_ok": false,
-      "ai_ok": false,
-      "summary": "（今日盤前判讀尚未產生，暫以中性計）",
-      "news": [],
+      "ai_ok": true,
+      "summary": "美股受AI概念與晶片股強勁反彈激勵而大漲，那斯達克指數飆升超過4%，費城半導體相關標的表現強勢，有助於台股今日開盤走高。",
+      "news": [
+        "[Reuters] Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters - Stocks surge, Nasdaq leaps more than 4% as tech powers rally&nbsp;&nbsp;Reuters",
+        "[Reuters] Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters - Behind China's renewed push to turn geopolitical turmoil into yuan gains&nbsp;&nbsp;Reuters",
+        "[Reuters] China's new measures to promote global yuan use - Reuters - China's new measures to promote global yuan use&nbsp;&nbsp;Reuters",
+        "[Reuters] Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters - Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike&nbsp;&nbsp;Reuters",
+        "[Reuters] European shares rebound as tech, commodity stocks gain; ECB raises rates - Reuters - European shares rebound as tech, commodity stocks gain; ECB raises rates&nbsp;&nbsp;Reuters",
+        "[Reuters] Nike misses sales estimates as record China slump clouds Hill's turnaround - Reuters - Nike misses sales estimates as record China slump clouds Hill's turnaround&nbsp;&nbsp;Reuters",
+        "[Reuters] Jeep maker Stellantis cash burn fuels investor fears of capital raise - Reuters - Jeep maker Stellantis cash burn fuels investor fears of capital raise&nbsp;&nbsp;Reuters",
+        "[Reuters] Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023 - Reuters - Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023&nbsp;&nbsp;Reuters",
+        "[Semis] Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - Nasdaq - Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?&nbsp;&nbsp;Nasdaq",
+        "[Semis] Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters - Stocks surge, Nasdaq leaps more than 4% as tech powers rally&nbsp;&nbsp;Reuters"
+      ],
       "paper": {
         "cash": 986962,
         "shares": 0.0,
@@ -4329,7 +4340,7 @@
         "last_action": "SELL",
         "last_action_reason": "DATA_INVALID_NO_TRADE",
         "tier1": 22,
-        "ai_index": 50.0,
+        "ai_index": 90.0,
         "target": 0.0,
         "zone": "red",
         "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
