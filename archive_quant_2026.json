@@ -1,6 +1,6 @@
 {
   "year": "2026",
-  "count": 106,
+  "count": 107,
   "history": [
     {
       "date": "2026-07-20",
@@ -7018,6 +7018,77 @@
         "avg_cost": 23.4,
         "unrealized": 3681,
         "unrealized_pct": 1.31,
+        "trades": 17,
+        "wins": 5,
+        "win_rate": 29.4,
+        "realized_pnl": -63565
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "time": "09:00",
+      "price": null,
+      "score": 55,
+      "zone": "amber",
+      "quant_sum": 30,
+      "ai_sum": 25,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 18,
+          "max": 20,
+          "note": "Nasdaq +4.14%、NVDA約+10%、科技領漲；SOX與TSM ADR確切數字查不到，故略扣2分"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 4,
+          "max": 10,
+          "note": "Fed 4.00-4.25%且1月升息機率>80%、台灣央行升息至2.125%；10Y/油價今日查不到，偏緊縮給4分"
+        },
+        "trend": {
+          "pts": 3,
+          "max": 10,
+          "note": "加權前日估收~38,267仍低於季線~40,000約4.5%（Yahoo抓取失敗，為推估），結構未修復給3分"
+        }
+      },
+      "paper": {
+        "cash": 655117,
+        "equity": 655117,
+        "market_value": 0,
+        "return_pct": -34.49,
+        "holding": true,
+        "position": {
+          "shares": 12005,
+          "entry_price": 23.4,
+          "entry_date": "2026-12-17",
+          "entry_time": "10:30",
+          "cost": 281317.31,
+          "entry_score": 71,
+          "frac": 0.3
+        },
+        "shares": 12005,
+        "avg_cost": 23.4,
+        "unrealized": -281317,
+        "unrealized_pct": -100.0,
         "trades": 17,
         "wins": 5,
         "win_rate": 29.4,
