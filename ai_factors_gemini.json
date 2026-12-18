@@ -1,26 +1,32 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17 13:59",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18 13:30",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 10.0,
-    "macro": 5.0,
-    "trend": 5.0
+    "sector": 19.0,
+    "macro": 8.0,
+    "trend": 9.0
   },
-  "ai_sentiment_index": 50.0,
-  "summary": "（Gemini 判讀失敗，暫以中性計）",
-  "news_zh": [],
-  "news": [
-    "[Reuters] EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters - EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] Japan to consider selling Y40 trln in new debt next year, sources say - Reuters - Japan to consider selling Y40 trln in new debt next year, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters - Anthropic in talks for $17 billion financing to buy Nvidia chips, source says&nbsp;&nbsp;Reuters",
-    "[Reuters] US stocks rally, powered by tech shares - Reuters - US stocks rally, powered by tech shares&nbsp;&nbsp;Reuters",
-    "[Reuters] US stocks jump with tech; US yields, dollar also rise - Reuters - US stocks jump with tech; US yields, dollar also rise&nbsp;&nbsp;Reuters",
-    "[Reuters] Round-the-clock US stock trading starts slow, but American market rumbles across Asia - Reuters - Round-the-clock US stock trading starts slow, but American market rumbles across Asia&nbsp;&nbsp;Reuters",
-    "[Reuters] EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say - Reuters - EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] EU leaders appoint De Cos as next ECB head - Reuters - EU leaders appoint De Cos as next ECB head&nbsp;&nbsp;Reuters",
-    "[Semis] US stocks rally, powered by tech shares - Reuters - US stocks rally, powered by tech shares&nbsp;&nbsp;Reuters",
-    "[Semis] History Says the Nasdaq Could Rebound in 2027. 3 AI Stocks to Buy Before It Does. - Nasdaq - History Says the Nasdaq Could Rebound in 2027. 3 AI Stocks to Buy Before It Does.&nbsp;&nbsp;Nasdaq"
+  "ai_sentiment_index": 90.0,
+  "summary": "美股受AI概念與晶片股強勁反彈激勵而大漲，那斯達克指數飆升超過4%，費城半導體相關標的表現強勢，有助於台股今日開盤走高。",
+  "news_zh": [
+    "美股強勢反彈，那斯達克因科技股帶動大漲超過4%",
+    "輝達股價暴漲近12%，消弭市場對人工智慧板塊的疑慮",
+    "歐洲股市隨科技與商品股走高而全面反彈",
+    "日本央行如期升息，日圓匯率持穩",
+    "中國推出新措施促進人民幣全球使用並強化市場支撐"
   ],
-  "debug_error": "RuntimeError: 重試後仍失敗：HTTP 404 @gemini-2.0-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen"
+  "news": [
+    "[Reuters] Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters - Stocks surge, Nasdaq leaps more than 4% as tech powers rally&nbsp;&nbsp;Reuters",
+    "[Reuters] Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters - Behind China's renewed push to turn geopolitical turmoil into yuan gains&nbsp;&nbsp;Reuters",
+    "[Reuters] China's new measures to promote global yuan use - Reuters - China's new measures to promote global yuan use&nbsp;&nbsp;Reuters",
+    "[Reuters] Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters - Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike&nbsp;&nbsp;Reuters",
+    "[Reuters] European shares rebound as tech, commodity stocks gain; ECB raises rates - Reuters - European shares rebound as tech, commodity stocks gain; ECB raises rates&nbsp;&nbsp;Reuters",
+    "[Reuters] Nike misses sales estimates as record China slump clouds Hill's turnaround - Reuters - Nike misses sales estimates as record China slump clouds Hill's turnaround&nbsp;&nbsp;Reuters",
+    "[Reuters] Jeep maker Stellantis cash burn fuels investor fears of capital raise - Reuters - Jeep maker Stellantis cash burn fuels investor fears of capital raise&nbsp;&nbsp;Reuters",
+    "[Reuters] Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023 - Reuters - Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023&nbsp;&nbsp;Reuters",
+    "[Semis] Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - Nasdaq - Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?&nbsp;&nbsp;Nasdaq",
+    "[Semis] Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters - Stocks surge, Nasdaq leaps more than 4% as tech powers rally&nbsp;&nbsp;Reuters"
+  ],
+  "debug_error": ""
 }
