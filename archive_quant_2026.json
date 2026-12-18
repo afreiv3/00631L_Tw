@@ -7026,18 +7026,18 @@
     },
     {
       "date": "2026-12-18",
-      "time": "09:15",
-      "price": null,
-      "score": 55,
+      "time": "09:30",
+      "price": 24.66,
+      "score": 50,
       "zone": "amber",
-      "quant_sum": 30,
+      "quant_sum": 25,
       "ai_sum": 25,
       "ai_ok": true,
       "factors": {
         "pattern": {
           "pts": 10.0,
           "max": 20,
-          "note": "盤中資料缺，型態以中性計"
+          "note": "開+4.8%、小幅回落，型態中性"
         },
         "sector": {
           "pts": 18,
@@ -7045,19 +7045,19 @@
           "note": "Nasdaq +4.14%、NVDA約+10%、科技領漲；SOX與TSM ADR確切數字查不到，故略扣2分"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 15,
           "max": 15,
-          "note": "區間資料缺，以中性計"
+          "note": "現價近今日低點(區間15%) → 接近支撐"
         },
         "volume": {
-          "pts": 7.5,
+          "pts": 0,
           "max": 15,
-          "note": "量能資料缺，以中性計"
+          "note": "推估量約均量2.6倍 → 爆量(疑換手/出貨)"
         },
         "vwap": {
-          "pts": 5.0,
+          "pts": 0,
           "max": 10,
-          "note": "VWAP 資料缺，以中性計"
+          "note": "現價在VWAP之下(-0.44%) → 弱勢"
         },
         "macro": {
           "pts": 4,
@@ -7072,9 +7072,9 @@
       },
       "paper": {
         "cash": 655117,
-        "equity": 655117,
-        "market_value": 0,
-        "return_pct": -34.49,
+        "equity": 951161,
+        "market_value": 296043,
+        "return_pct": -4.88,
         "holding": true,
         "position": {
           "shares": 12005,
@@ -7087,8 +7087,8 @@
         },
         "shares": 12005,
         "avg_cost": 23.4,
-        "unrealized": -281317,
-        "unrealized_pct": -100.0,
+        "unrealized": 14726,
+        "unrealized_pct": 5.23,
         "trades": 17,
         "wins": 5,
         "win_rate": 29.4,
