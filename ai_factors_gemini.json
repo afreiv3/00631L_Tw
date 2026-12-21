@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18 13:30",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21 13:47",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 19.0,
-    "macro": 8.0,
-    "trend": 9.0
+    "sector": 16.0,
+    "macro": 7.0,
+    "trend": 8.0
   },
-  "ai_sentiment_index": 90.0,
-  "summary": "美股受AI概念與晶片股強勁反彈激勵而大漲，那斯達克指數飆升超過4%，費城半導體相關標的表現強勢，有助於台股今日開盤走高。",
+  "ai_sentiment_index": 77.5,
+  "summary": "美股期貨攀升且亞洲股市普遍走揚，加上美元自高點回落，為台股帶來穩健的偏多預期。",
   "news_zh": [
-    "美股強勢反彈，那斯達克因科技股帶動大漲超過4%",
-    "輝達股價暴漲近12%，消弭市場對人工智慧板塊的疑慮",
-    "歐洲股市隨科技與商品股走高而全面反彈",
-    "日本央行如期升息，日圓匯率持穩",
-    "中國推出新措施促進人民幣全球使用並強化市場支撐"
+    "亞股隨美股漲勢走高，惟投資人對輝達與通膨保持警戒",
+    "美股期貨夜盤走強，那斯達克與標普500期貨在連勝後繼續攀升",
+    "美元從高點回落，市場正為假期交投清淡做準備",
+    "中國維持貸款市場報價利率不變，符合市場預期",
+    "亞洲股市投資人聚焦新年新決策，呼籲降低集中度風險"
   ],
   "news": [
-    "[Reuters] Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters - Stocks surge, Nasdaq leaps more than 4% as tech powers rally&nbsp;&nbsp;Reuters",
-    "[Reuters] Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters - Behind China's renewed push to turn geopolitical turmoil into yuan gains&nbsp;&nbsp;Reuters",
-    "[Reuters] China's new measures to promote global yuan use - Reuters - China's new measures to promote global yuan use&nbsp;&nbsp;Reuters",
-    "[Reuters] Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters - Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike&nbsp;&nbsp;Reuters",
-    "[Reuters] European shares rebound as tech, commodity stocks gain; ECB raises rates - Reuters - European shares rebound as tech, commodity stocks gain; ECB raises rates&nbsp;&nbsp;Reuters",
-    "[Reuters] Nike misses sales estimates as record China slump clouds Hill's turnaround - Reuters - Nike misses sales estimates as record China slump clouds Hill's turnaround&nbsp;&nbsp;Reuters",
-    "[Reuters] Jeep maker Stellantis cash burn fuels investor fears of capital raise - Reuters - Jeep maker Stellantis cash burn fuels investor fears of capital raise&nbsp;&nbsp;Reuters",
-    "[Reuters] Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023 - Reuters - Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023&nbsp;&nbsp;Reuters",
-    "[Semis] Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - Nasdaq - Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?&nbsp;&nbsp;Nasdaq",
-    "[Semis] Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters - Stocks surge, Nasdaq leaps more than 4% as tech powers rally&nbsp;&nbsp;Reuters"
+    "[Reuters] Another record wave of borrowing could shake global markets in 2027 - Reuters - Another record wave of borrowing could shake global markets in 2027&nbsp;&nbsp;Reuters",
+    "[Reuters] Shares climb in Asia, traders wary on Nvidia, inflation - Reuters - Shares climb in Asia, traders wary on Nvidia, inflation&nbsp;&nbsp;Reuters",
+    "[Reuters] Dollar retreats from highs as traders prepare to stand down for holidays - Reuters - Dollar retreats from highs as traders prepare to stand down for holidays&nbsp;&nbsp;Reuters",
+    "[Reuters] Indian shares open on subdued note as PSU banks, metal stocks drag - Reuters - Indian shares open on subdued note as PSU banks, metal stocks drag&nbsp;&nbsp;Reuters",
+    "[Reuters] China holds lending benchmarks in December for 19th successive month - Reuters - China holds lending benchmarks in December for 19th successive month&nbsp;&nbsp;Reuters",
+    "[Reuters] Morning Bid: Nvidia aims for sleeper hit of the holidays - Reuters - Morning Bid: Nvidia aims for sleeper hit of the holidays&nbsp;&nbsp;Reuters",
+    "[Reuters] OpenAI faces harsher demands from lenders, FT reports - Reuters - OpenAI faces harsher demands from lenders, FT reports&nbsp;&nbsp;Reuters",
+    "[Reuters] COMMENTARY: The Asian equity investor's New Year's resolution? Cut concentration risk - Reuters - COMMENTARY: The Asian equity investor's New Year's resolution? Cut concentration risk&nbsp;&nbsp;Reuters",
+    "[Semis] The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News) - Nasdaq - The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News)&nbsp;&nbsp;Nasdaq",
+    "[Semis] 3 Key Takeaways Investors Should Know About GCT Semiconductor Stock - The Motley Fool - 3 Key Takeaways Investors Should Know About GCT Semiconductor Stock&nbsp;&nbsp;The Motley Fool"
   ],
   "debug_error": ""
 }
