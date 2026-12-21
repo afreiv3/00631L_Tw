@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 14:26 (Taipei)",
+  "updated": "2026-12-21 09:00 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -7067,6 +7067,69 @@
           "pts": 3,
           "max": 10,
           "note": "今日加權收盤查不到，12/17收38,267仍低於季線~40,000，盤中拉回20日線附近，結構未修復給3"
+        }
+      },
+      "paper": {
+        "cash": 945533,
+        "equity": 945533,
+        "market_value": 0,
+        "return_pct": -5.45,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 18,
+        "wins": 6,
+        "win_rate": 33.3,
+        "realized_pnl": -54467
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "09:00",
+      "price": null,
+      "score": 47,
+      "zone": "amber",
+      "quant_sum": 30,
+      "ai_sum": 17,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 10,
+          "max": 20,
+          "note": "隔夜Nasdaq+1.9%但費半僅+0.1%、美光-6.2%拖累，半導體分歧給10；TSM ADR查不到"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 4,
+          "max": 10,
+          "note": "Fed偏鷹(1月升息機率高)、台灣央行升息已上路；10Y與油價查不到，維持略偏緊4分"
+        },
+        "trend": {
+          "pts": 3,
+          "max": 10,
+          "note": "12/17加權38,267仍低於季線約40,000，12/18收盤查不到，結構未修復給3"
         }
       },
       "paper": {
