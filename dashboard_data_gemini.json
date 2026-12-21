@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 10:15 (Taipei)",
+  "updated": "2026-12-21 10:30 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -4962,8 +4962,8 @@
     },
     {
       "date": "2026-12-21",
-      "time": "10:15",
-      "price": 24.97,
+      "time": "10:30",
+      "price": 25.23,
       "tier1": 45,
       "ai_index": 50.0,
       "target": 0.0,
@@ -4971,7 +4971,7 @@
       "zone_label": "⚪ 觀望（等好買點＋趨勢）",
       "gate_open": false,
       "market_ok": false,
-      "asset_trend_ok": false,
+      "asset_trend_ok": true,
       "ai_ok": false,
       "summary": "（今日 Gemini 盤前判讀尚未產生，暫以中性計）",
       "news": [],
