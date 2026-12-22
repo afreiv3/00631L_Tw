@@ -1,32 +1,31 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21 13:47",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22 14:48",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 16.0,
-    "macro": 7.0,
+    "sector": 15.0,
+    "macro": 6.0,
     "trend": 8.0
   },
-  "ai_sentiment_index": 77.5,
-  "summary": "美股期貨攀升且亞洲股市普遍走揚，加上美元自高點回落，為台股帶來穩健的偏多預期。",
+  "ai_sentiment_index": 72.5,
+  "summary": "美股受惠於科技股與AI動能持續收高，第四度連續上揚，但亞洲晶片限制與油價高檔為台股帶來部分觀望壓力。",
   "news_zh": [
-    "亞股隨美股漲勢走高，惟投資人對輝達與通膨保持警戒",
-    "美股期貨夜盤走強，那斯達克與標普500期貨在連勝後繼續攀升",
-    "美元從高點回落，市場正為假期交投清淡做準備",
-    "中國維持貸款市場報價利率不變，符合市場預期",
-    "亞洲股市投資人聚焦新年新決策，呼籲降低集中度風險"
+    "華爾街股市連續第四日收高，受Alphabet與Meta股價上漲帶動",
+    "人工智慧樂觀情緒與科技股買盤支撐美股大盤走高",
+    "美國晶片禁令憂慮使部分亞洲科技股與半導體動能受阻",
+    "油價維持在每桶90美元上方，引發投資人對通膨及宏觀風險的關注"
   ],
   "news": [
+    "[Reuters] Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters - Inflation, AI and debt will test central bankers' mettle in 2027&nbsp;&nbsp;Reuters",
+    "[Reuters] Indian shares extend losses as investors book profits, oil stays above $90 - Reuters - Indian shares extend losses as investors book profits, oil stays above $90&nbsp;&nbsp;Reuters",
+    "[Reuters] Wall Street and oil gain as investors eye AI, inflation risks - Reuters - Wall Street and oil gain as investors eye AI, inflation risks&nbsp;&nbsp;Reuters",
+    "[Reuters] GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say - Reuters - GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say&nbsp;&nbsp;Reuters",
     "[Reuters] Another record wave of borrowing could shake global markets in 2027 - Reuters - Another record wave of borrowing could shake global markets in 2027&nbsp;&nbsp;Reuters",
-    "[Reuters] Shares climb in Asia, traders wary on Nvidia, inflation - Reuters - Shares climb in Asia, traders wary on Nvidia, inflation&nbsp;&nbsp;Reuters",
-    "[Reuters] Dollar retreats from highs as traders prepare to stand down for holidays - Reuters - Dollar retreats from highs as traders prepare to stand down for holidays&nbsp;&nbsp;Reuters",
-    "[Reuters] Indian shares open on subdued note as PSU banks, metal stocks drag - Reuters - Indian shares open on subdued note as PSU banks, metal stocks drag&nbsp;&nbsp;Reuters",
-    "[Reuters] China holds lending benchmarks in December for 19th successive month - Reuters - China holds lending benchmarks in December for 19th successive month&nbsp;&nbsp;Reuters",
-    "[Reuters] Morning Bid: Nvidia aims for sleeper hit of the holidays - Reuters - Morning Bid: Nvidia aims for sleeper hit of the holidays&nbsp;&nbsp;Reuters",
-    "[Reuters] OpenAI faces harsher demands from lenders, FT reports - Reuters - OpenAI faces harsher demands from lenders, FT reports&nbsp;&nbsp;Reuters",
-    "[Reuters] COMMENTARY: The Asian equity investor's New Year's resolution? Cut concentration risk - Reuters - COMMENTARY: The Asian equity investor's New Year's resolution? Cut concentration risk&nbsp;&nbsp;Reuters",
-    "[Semis] The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News) - Nasdaq - The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News)&nbsp;&nbsp;Nasdaq",
-    "[Semis] 3 Key Takeaways Investors Should Know About GCT Semiconductor Stock - The Motley Fool - 3 Key Takeaways Investors Should Know About GCT Semiconductor Stock&nbsp;&nbsp;The Motley Fool"
+    "[Reuters] Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters - Wall St closes higher for fourth straight day as Alphabet, Meta climb&nbsp;&nbsp;Reuters",
+    "[Reuters] Gold hits near three-week low as US rate hike bets weigh - Reuters - Gold hits near three-week low as US rate hike bets weigh&nbsp;&nbsp;Reuters",
+    "[Reuters] Asian shares drift as US chip curb sours AI mood - Reuters - Asian shares drift as US chip curb sours AI mood&nbsp;&nbsp;Reuters",
+    "[Semis] Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq - Stocks Settle Higher as AI Optimism Boosts Market Sentiment&nbsp;&nbsp;Nasdaq",
+    "[Semis] Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com - Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap&nbsp;&nbsp;Bloomberg.com"
   ],
   "debug_error": ""
 }
