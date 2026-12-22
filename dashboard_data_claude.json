@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 13:30 (Taipei)",
+  "updated": "2026-12-22 15:28 (Taipei)",
   "history": [
     {
       "date": "2026-09-07",
@@ -4410,19 +4410,30 @@
     },
     {
       "date": "2026-12-22",
-      "time": "13:30",
-      "price": 24.31,
+      "time": "15:28",
+      "price": 24.16,
       "tier1": 32,
-      "ai_index": 50.0,
+      "ai_index": 72.5,
       "target": 0.0,
       "zone": "red",
-      "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+      "zone_label": "⚪ 今日已交易過",
       "gate_open": false,
       "market_ok": false,
       "asset_trend_ok": false,
-      "ai_ok": false,
-      "summary": "（今日盤前判讀尚未產生，暫以中性計）",
-      "news": [],
+      "ai_ok": true,
+      "summary": "美股受惠於科技股與AI動能持續收高，第四度連續上揚，但亞洲晶片限制與油價高檔為台股帶來部分觀望壓力。",
+      "news": [
+        "[Reuters] Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters - Inflation, AI and debt will test central bankers' mettle in 2027&nbsp;&nbsp;Reuters",
+        "[Reuters] Indian shares extend losses as investors book profits, oil stays above $90 - Reuters - Indian shares extend losses as investors book profits, oil stays above $90&nbsp;&nbsp;Reuters",
+        "[Reuters] Wall Street and oil gain as investors eye AI, inflation risks - Reuters - Wall Street and oil gain as investors eye AI, inflation risks&nbsp;&nbsp;Reuters",
+        "[Reuters] GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say - Reuters - GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say&nbsp;&nbsp;Reuters",
+        "[Reuters] Another record wave of borrowing could shake global markets in 2027 - Reuters - Another record wave of borrowing could shake global markets in 2027&nbsp;&nbsp;Reuters",
+        "[Reuters] Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters - Wall St closes higher for fourth straight day as Alphabet, Meta climb&nbsp;&nbsp;Reuters",
+        "[Reuters] Gold hits near three-week low as US rate hike bets weigh - Reuters - Gold hits near three-week low as US rate hike bets weigh&nbsp;&nbsp;Reuters",
+        "[Reuters] Asian shares drift as US chip curb sours AI mood - Reuters - Asian shares drift as US chip curb sours AI mood&nbsp;&nbsp;Reuters",
+        "[Semis] Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq - Stocks Settle Higher as AI Optimism Boosts Market Sentiment&nbsp;&nbsp;Nasdaq",
+        "[Semis] Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com - Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap&nbsp;&nbsp;Bloomberg.com"
+      ],
       "paper": {
         "cash": 986962,
         "shares": 0.0,
@@ -4451,10 +4462,10 @@
         "last_action": "SELL",
         "last_action_reason": "DATA_INVALID_NO_TRADE",
         "tier1": 32,
-        "ai_index": 50.0,
+        "ai_index": 72.5,
         "target": 0.0,
         "zone": "red",
-        "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+        "zone_label": "⚪ 今日已交易過",
         "gate_open": false
       }
     }
