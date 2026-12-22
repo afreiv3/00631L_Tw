@@ -7160,18 +7160,18 @@
     },
     {
       "date": "2026-12-22",
-      "time": "09:30",
-      "price": 24.85,
-      "score": 62,
+      "time": "09:45",
+      "price": 25.11,
+      "score": 65,
       "zone": "amber",
-      "quant_sum": 42,
+      "quant_sum": 45,
       "ai_sum": 20,
       "ai_ok": true,
       "factors": {
         "pattern": {
-          "pts": 10.0,
+          "pts": 20,
           "max": 20,
-          "note": "開-2.4%、小幅回落，型態中性"
+          "note": "現價守在開盤之上(開-2.4%) → 有利"
         },
         "sector": {
           "pts": 10,
@@ -7179,19 +7179,19 @@
           "note": "隔夜費半約-0.67%(10,125)、NVDA約+0.2%、AMD -1.5%，美國眾議院通過晶片出口管制法案壓抑半導體，但Alphabet等megacap撐盤，分歧計中性。"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 0,
           "max": 15,
-          "note": "現價在區間中段(62%)"
+          "note": "現價在區間上緣(76%) → 屬追高"
         },
         "volume": {
           "pts": 15,
           "max": 15,
-          "note": "推估量約均量0.9倍 → 正常"
+          "note": "推估量約均量1.1倍 → 正常"
         },
         "vwap": {
           "pts": 10,
           "max": 10,
-          "note": "現價在VWAP之上(+0.13%) → 有利"
+          "note": "現價在VWAP之上(+0.62%) → 有利"
         },
         "macro": {
           "pts": 5,
@@ -7206,9 +7206,9 @@
       },
       "paper": {
         "cash": 661489,
-        "equity": 947662,
-        "market_value": 286173,
-        "return_pct": -5.23,
+        "equity": 950656,
+        "market_value": 289167,
+        "return_pct": -4.93,
         "holding": true,
         "position": {
           "shares": 11516,
@@ -7221,8 +7221,8 @@
         },
         "shares": 11516,
         "avg_cost": 24.63,
-        "unrealized": 2129,
-        "unrealized_pct": 0.75,
+        "unrealized": 5123,
+        "unrealized_pct": 1.8,
         "trades": 18,
         "wins": 6,
         "win_rate": 33.3,
