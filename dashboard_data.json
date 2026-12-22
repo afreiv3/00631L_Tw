@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 15:07 (Taipei)",
+  "updated": "2026-12-22 09:00 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -7151,6 +7151,77 @@
         "avg_cost": 24.63,
         "unrealized": 9730,
         "unrealized_pct": 3.43,
+        "trades": 18,
+        "wins": 6,
+        "win_rate": 33.3,
+        "realized_pnl": -54467
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "time": "09:00",
+      "price": null,
+      "score": 50,
+      "zone": "amber",
+      "quant_sum": 30,
+      "ai_sum": 20,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 10,
+          "max": 20,
+          "note": "隔夜費半約-0.67%(10,125)、NVDA約+0.2%、AMD -1.5%，美國眾議院通過晶片出口管制法案壓抑半導體，但Alphabet等megacap撐盤，分歧計中性。"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 5,
+          "max": 10,
+          "note": "美債10年期殖利率回升至約5.02%(+4bp)、Brent自高點回落至約85美元，高利率環境下略波動；Fed無新決策消息。"
+        },
+        "trend": {
+          "pts": 5,
+          "max": 10,
+          "note": "加權季線位置查不到(Yahoo被封鎖)，且搜尋台股點位互相矛盾(約27,987 vs 前日記錄38,437)，無法確認結構，以中性計。"
+        }
+      },
+      "paper": {
+        "cash": 661489,
+        "equity": 661489,
+        "market_value": 0,
+        "return_pct": -33.85,
+        "holding": true,
+        "position": {
+          "shares": 11516,
+          "entry_price": 24.63,
+          "entry_date": "2026-12-21",
+          "entry_time": "09:45",
+          "cost": 284043.27,
+          "entry_score": 70,
+          "frac": 0.3
+        },
+        "shares": 11516,
+        "avg_cost": 24.63,
+        "unrealized": -284043,
+        "unrealized_pct": -100.0,
         "trades": 18,
         "wins": 6,
         "win_rate": 33.3,
