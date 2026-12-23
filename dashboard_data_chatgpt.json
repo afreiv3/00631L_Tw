@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 13:30 (Taipei)",
+  "updated": "2026-12-23 15:05 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6800,20 +6800,31 @@
     },
     {
       "date": "2026-12-23",
-      "time": "13:30",
-      "price": 22.42,
-      "tier1": 40,
-      "ai_index": 50.0,
+      "time": "15:05",
+      "price": 22.3,
+      "tier1": 32,
+      "ai_index": 25.0,
       "target": 0.0,
       "zone": "red",
-      "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+      "zone_label": "⚪ 觀望（非盤中）",
       "gate_open": false,
       "market_ok": false,
       "asset_trend_ok": false,
       "ma10_ok": false,
-      "ai_ok": false,
-      "summary": "（今日盤前判讀尚未產生，暫以中性計）",
-      "news": [],
+      "ai_ok": true,
+      "summary": "美國針對中國晶片祭出嚴格出口管制並引發Nvidia等AI類股重挫，加上中東地緣政治推升油價，對台股科技重鎮及00631L帶來沈重的短線下行壓力。",
+      "news": [
+        "[Reuters] S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters - S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade&nbsp;&nbsp;Reuters",
+        "[Reuters] Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters - Wall Street lower on AI worries, Middle East attacks push up oil prices&nbsp;&nbsp;Reuters",
+        "[Reuters] US consumer confidence falls in December as midterm elections euphoria fizzles - Reuters - US consumer confidence falls in December as midterm elections euphoria fizzles&nbsp;&nbsp;Reuters",
+        "[Reuters] FTSE 100 rises for fourth day as energy and financials gain - Reuters - FTSE 100 rises for fourth day as energy and financials gain&nbsp;&nbsp;Reuters",
+        "[Reuters] EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters - EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters&nbsp;&nbsp;Reuters",
+        "[Reuters] Megadeals to drive global M&A surge into 2027, bankers say - Reuters - Megadeals to drive global M&A surge into 2027, bankers say&nbsp;&nbsp;Reuters",
+        "[Reuters] European shares extend winning streak to four sessions as autos offset tech drag - Reuters - European shares extend winning streak to four sessions as autos offset tech drag&nbsp;&nbsp;Reuters",
+        "[Reuters] Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters - Inflation, AI and debt will test central bankers' mettle in 2027&nbsp;&nbsp;Reuters",
+        "[Semis] Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions - Nasdaq - Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions&nbsp;&nbsp;Nasdaq",
+        "[Semis] Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily - Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due&nbsp;&nbsp;Investor's Business Daily"
+      ],
       "paper": {
         "cash": 1012012,
         "shares": 0.0,
@@ -6842,11 +6853,11 @@
         "frenzy_days": 0,
         "last_action": "SELL",
         "last_action_reason": "DATA_INVALID_NO_TRADE",
-        "tier1": 40,
-        "ai_index": 50.0,
+        "tier1": 32,
+        "ai_index": 25.0,
         "target": 0.0,
         "zone": "red",
-        "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+        "zone_label": "⚪ 觀望（非盤中）",
         "gate_open": false
       }
     }
