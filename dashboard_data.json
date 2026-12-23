@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 15:28 (Taipei)",
+  "updated": "2026-12-23 09:00 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -7222,6 +7222,77 @@
         "avg_cost": 24.63,
         "unrealized": -5817,
         "unrealized_pct": -2.05,
+        "trades": 18,
+        "wins": 6,
+        "win_rate": 33.3,
+        "realized_pnl": -54467
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "time": "09:00",
+      "price": null,
+      "score": 50,
+      "zone": "amber",
+      "quant_sum": 30,
+      "ai_sum": 20,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 10,
+          "max": 20,
+          "note": "查無12/22隔夜費半/Nasdaq收盤資料(Yahoo被擋、搜尋無當日報導)，依前一日半導體轉弱、無新證據，以中性10/20計"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 5,
+          "max": 10,
+          "note": "最新可查為10月資料：10Y殖利率約5.3%高檔、Fed偏鷹並於9月升息、中東/伊朗油價風險；12月數據缺漏，以略波動5/10計"
+        },
+        "trend": {
+          "pts": 5,
+          "max": 10,
+          "note": "加權與季線數據抓取失敗(^TWII 403)，無法確認位置，以中性5/10計"
+        }
+      },
+      "paper": {
+        "cash": 661489,
+        "equity": 661489,
+        "market_value": 0,
+        "return_pct": -33.85,
+        "holding": true,
+        "position": {
+          "shares": 11516,
+          "entry_price": 24.63,
+          "entry_date": "2026-12-21",
+          "entry_time": "09:45",
+          "cost": 284043.27,
+          "entry_score": 70,
+          "frac": 0.3
+        },
+        "shares": 11516,
+        "avg_cost": 24.63,
+        "unrealized": -284043,
+        "unrealized_pct": -100.0,
         "trades": 18,
         "wins": 6,
         "win_rate": 33.3,
