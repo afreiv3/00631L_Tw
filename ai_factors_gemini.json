@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22 14:48",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23 14:08",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 15.0,
-    "macro": 6.0,
-    "trend": 8.0
+    "sector": 2.0,
+    "macro": 4.0,
+    "trend": 4.0
   },
-  "ai_sentiment_index": 72.5,
-  "summary": "美股受惠於科技股與AI動能持續收高，第四度連續上揚，但亞洲晶片限制與油價高檔為台股帶來部分觀望壓力。",
+  "ai_sentiment_index": 25.0,
+  "summary": "美國針對中國晶片祭出嚴格出口管制並引發Nvidia等AI類股重挫，加上中東地緣政治推升油價，對台股科技重鎮及00631L帶來沈重的短線下行壓力。",
   "news_zh": [
-    "華爾街股市連續第四日收高，受Alphabet與Meta股價上漲帶動",
-    "人工智慧樂觀情緒與科技股買盤支撐美股大盤走高",
-    "美國晶片禁令憂慮使部分亞洲科技股與半導體動能受阻",
-    "油價維持在每桶90美元上方，引發投資人對通膨及宏觀風險的關注"
+    "美國國會通過全面對中晶片限制，拖累那斯達克指數與輝達等AI類股下挫",
+    "中東衝突升級推動油價上漲，加劇華爾街對全球總經與通膨的憂慮",
+    "英特爾在中國市場獲得重要AI晶片訂單承諾，而輝達表現則相對受挫",
+    "美國12月消費者信心指數下滑，中期選舉後的經濟樂觀情緒消退"
   ],
   "news": [
+    "[Reuters] S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters - S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade&nbsp;&nbsp;Reuters",
+    "[Reuters] Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters - Wall Street lower on AI worries, Middle East attacks push up oil prices&nbsp;&nbsp;Reuters",
+    "[Reuters] US consumer confidence falls in December as midterm elections euphoria fizzles - Reuters - US consumer confidence falls in December as midterm elections euphoria fizzles&nbsp;&nbsp;Reuters",
+    "[Reuters] FTSE 100 rises for fourth day as energy and financials gain - Reuters - FTSE 100 rises for fourth day as energy and financials gain&nbsp;&nbsp;Reuters",
+    "[Reuters] EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters - EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters&nbsp;&nbsp;Reuters",
+    "[Reuters] Megadeals to drive global M&A surge into 2027, bankers say - Reuters - Megadeals to drive global M&A surge into 2027, bankers say&nbsp;&nbsp;Reuters",
+    "[Reuters] European shares extend winning streak to four sessions as autos offset tech drag - Reuters - European shares extend winning streak to four sessions as autos offset tech drag&nbsp;&nbsp;Reuters",
     "[Reuters] Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters - Inflation, AI and debt will test central bankers' mettle in 2027&nbsp;&nbsp;Reuters",
-    "[Reuters] Indian shares extend losses as investors book profits, oil stays above $90 - Reuters - Indian shares extend losses as investors book profits, oil stays above $90&nbsp;&nbsp;Reuters",
-    "[Reuters] Wall Street and oil gain as investors eye AI, inflation risks - Reuters - Wall Street and oil gain as investors eye AI, inflation risks&nbsp;&nbsp;Reuters",
-    "[Reuters] GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say - Reuters - GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] Another record wave of borrowing could shake global markets in 2027 - Reuters - Another record wave of borrowing could shake global markets in 2027&nbsp;&nbsp;Reuters",
-    "[Reuters] Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters - Wall St closes higher for fourth straight day as Alphabet, Meta climb&nbsp;&nbsp;Reuters",
-    "[Reuters] Gold hits near three-week low as US rate hike bets weigh - Reuters - Gold hits near three-week low as US rate hike bets weigh&nbsp;&nbsp;Reuters",
-    "[Reuters] Asian shares drift as US chip curb sours AI mood - Reuters - Asian shares drift as US chip curb sours AI mood&nbsp;&nbsp;Reuters",
-    "[Semis] Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq - Stocks Settle Higher as AI Optimism Boosts Market Sentiment&nbsp;&nbsp;Nasdaq",
-    "[Semis] Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com - Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap&nbsp;&nbsp;Bloomberg.com"
+    "[Semis] Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions - Nasdaq - Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions&nbsp;&nbsp;Nasdaq",
+    "[Semis] Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily - Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due&nbsp;&nbsp;Investor's Business Daily"
   ],
   "debug_error": ""
 }
