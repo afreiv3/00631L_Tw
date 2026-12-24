@@ -7294,11 +7294,11 @@
     },
     {
       "date": "2026-12-24",
-      "time": "10:45",
-      "price": 23.21,
-      "score": 72,
-      "zone": "green",
-      "quant_sum": 52,
+      "time": "11:00",
+      "price": 23.37,
+      "score": 58,
+      "zone": "amber",
+      "quant_sum": 38,
       "ai_sum": 20,
       "ai_ok": true,
       "factors": {
@@ -7313,19 +7313,19 @@
           "note": "隔夜費半/Nasdaq/TSM ADR 數據取得失敗、新聞亦查無當日收盤，中性計 10/20。"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 0,
           "max": 15,
-          "note": "現價在區間中段(52%)"
+          "note": "現價在區間上緣(84%) → 屬追高"
         },
         "volume": {
-          "pts": 15,
+          "pts": 7.5,
           "max": 15,
-          "note": "推估量約均量0.9倍 → 正常"
+          "note": "推估量約均量1.7倍 → 偏離"
         },
         "vwap": {
           "pts": 10,
           "max": 10,
-          "note": "現價在VWAP之上(+0.02%) → 有利"
+          "note": "現價在VWAP之上(+0.45%) → 有利"
         },
         "macro": {
           "pts": 5,
@@ -7340,9 +7340,9 @@
       },
       "paper": {
         "cash": 644571,
-        "equity": 920956,
-        "market_value": 276385,
-        "return_pct": -7.9,
+        "equity": 922861,
+        "market_value": 278290,
+        "return_pct": -7.71,
         "holding": true,
         "position": {
           "shares": 11908,
@@ -7355,8 +7355,8 @@
         },
         "shares": 11908,
         "avg_cost": 23.21,
-        "unrealized": -394,
-        "unrealized_pct": -0.14,
+        "unrealized": 1511,
+        "unrealized_pct": 0.55,
         "trades": 19,
         "wins": 6,
         "win_rate": 31.6,
