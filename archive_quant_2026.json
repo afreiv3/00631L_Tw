@@ -7294,11 +7294,11 @@
     },
     {
       "date": "2026-12-24",
-      "time": "12:15",
-      "price": 23.36,
-      "score": 68,
+      "time": "12:30",
+      "price": 23.31,
+      "score": 62,
       "zone": "amber",
-      "quant_sum": 48,
+      "quant_sum": 42,
       "ai_sum": 20,
       "ai_ok": true,
       "factors": {
@@ -7315,17 +7315,17 @@
         "entry": {
           "pts": 7.5,
           "max": 15,
-          "note": "現價在區間中段(53%)"
+          "note": "現價在區間中段(46%)"
         },
         "volume": {
           "pts": 15,
           "max": 15,
-          "note": "推估量約均量1.3倍 → 正常"
+          "note": "推估量約均量1.2倍 → 正常"
         },
         "vwap": {
-          "pts": 5.0,
+          "pts": 0,
           "max": 10,
-          "note": "現價貼近VWAP(-0.12%)"
+          "note": "現價在VWAP之下(-0.33%) → 弱勢"
         },
         "macro": {
           "pts": 5,
@@ -7340,9 +7340,9 @@
       },
       "paper": {
         "cash": 644571,
-        "equity": 922742,
-        "market_value": 278171,
-        "return_pct": -7.73,
+        "equity": 922147,
+        "market_value": 277575,
+        "return_pct": -7.79,
         "holding": true,
         "position": {
           "shares": 11908,
@@ -7355,8 +7355,8 @@
         },
         "shares": 11908,
         "avg_cost": 23.21,
-        "unrealized": 1392,
-        "unrealized_pct": 0.5,
+        "unrealized": 797,
+        "unrealized_pct": 0.29,
         "trades": 19,
         "wins": 6,
         "win_rate": 31.6,
