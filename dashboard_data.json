@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 09:30 (Taipei)",
+  "updated": "2026-12-24 09:45 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -7293,18 +7293,18 @@
     },
     {
       "date": "2026-12-24",
-      "time": "09:30",
-      "price": 23.1,
-      "score": 58,
+      "time": "09:45",
+      "price": 23.23,
+      "score": 65,
       "zone": "amber",
-      "quant_sum": 38,
+      "quant_sum": 45,
       "ai_sum": 20,
       "ai_ok": true,
       "factors": {
         "pattern": {
-          "pts": 10.0,
+          "pts": 20,
           "max": 20,
-          "note": "開+3.9%、小幅回落，型態中性"
+          "note": "現價守在開盤之上(開+3.9%) → 有利"
         },
         "sector": {
           "pts": 10,
@@ -7312,19 +7312,19 @@
           "note": "隔夜費半/Nasdaq/TSM ADR 數據取得失敗、新聞亦查無當日收盤，中性計 10/20。"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 0,
           "max": 15,
-          "note": "現價在區間中段(41%)"
+          "note": "現價在區間上緣(71%) → 屬追高"
         },
         "volume": {
           "pts": 15,
           "max": 15,
-          "note": "推估量約均量1.2倍 → 正常"
+          "note": "推估量約均量1.3倍 → 正常"
         },
         "vwap": {
-          "pts": 5.0,
+          "pts": 10,
           "max": 10,
-          "note": "現價貼近VWAP(-0.14%)"
+          "note": "現價在VWAP之上(+0.30%) → 有利"
         },
         "macro": {
           "pts": 5,
