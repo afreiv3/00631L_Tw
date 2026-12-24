@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23 14:08",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24 14:15",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 2.0,
-    "macro": 4.0,
-    "trend": 4.0
+    "sector": 16.0,
+    "macro": 7.0,
+    "trend": 8.0
   },
-  "ai_sentiment_index": 25.0,
-  "summary": "美國針對中國晶片祭出嚴格出口管制並引發Nvidia等AI類股重挫，加上中東地緣政治推升油價，對台股科技重鎮及00631L帶來沈重的短線下行壓力。",
+  "ai_sentiment_index": 77.5,
+  "summary": "受輝達表現強勁與美股全面反彈帶動，台股今日開盤環境偏多，科技股動能穩健。",
   "news_zh": [
-    "美國國會通過全面對中晶片限制，拖累那斯達克指數與輝達等AI類股下挫",
-    "中東衝突升級推動油價上漲，加劇華爾街對全球總經與通膨的憂慮",
-    "英特爾在中國市場獲得重要AI晶片訂單承諾，而輝達表現則相對受挫",
-    "美國12月消費者信心指數下滑，中期選舉後的經濟樂觀情緒消退"
+    "美股在輝達帶動下收高，納斯達克指數隨通膨數據公布呈現震盪走高",
+    "道瓊指數突破五萬點大關，受油價下跌與假期市場反彈激勵",
+    "傳出中國正考慮針對美國晶片法案擴大稀土出口管制措施",
+    "美國與中國的貿易情勢傳出正面消息，為股市帶來年底的激勵效果"
   ],
   "news": [
-    "[Reuters] S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters - S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade&nbsp;&nbsp;Reuters",
-    "[Reuters] Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters - Wall Street lower on AI worries, Middle East attacks push up oil prices&nbsp;&nbsp;Reuters",
-    "[Reuters] US consumer confidence falls in December as midterm elections euphoria fizzles - Reuters - US consumer confidence falls in December as midterm elections euphoria fizzles&nbsp;&nbsp;Reuters",
-    "[Reuters] FTSE 100 rises for fourth day as energy and financials gain - Reuters - FTSE 100 rises for fourth day as energy and financials gain&nbsp;&nbsp;Reuters",
-    "[Reuters] EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters - EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters&nbsp;&nbsp;Reuters",
-    "[Reuters] Megadeals to drive global M&A surge into 2027, bankers say - Reuters - Megadeals to drive global M&A surge into 2027, bankers say&nbsp;&nbsp;Reuters",
-    "[Reuters] European shares extend winning streak to four sessions as autos offset tech drag - Reuters - European shares extend winning streak to four sessions as autos offset tech drag&nbsp;&nbsp;Reuters",
-    "[Reuters] Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters - Inflation, AI and debt will test central bankers' mettle in 2027&nbsp;&nbsp;Reuters",
-    "[Semis] Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions - Nasdaq - Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions&nbsp;&nbsp;Nasdaq",
-    "[Semis] Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily - Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due&nbsp;&nbsp;Investor's Business Daily"
+    "[Reuters] EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters - EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say&nbsp;&nbsp;Reuters",
+    "[Reuters] Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters - Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution&nbsp;&nbsp;Reuters",
+    "[Reuters] Wall Street gains, oil dips after US inflation report - Reuters - Wall Street gains, oil dips after US inflation report&nbsp;&nbsp;Reuters",
+    "[Reuters] UK stocks rise as banks rally; Imperial Brands surge - Reuters - UK stocks rise as banks rally; Imperial Brands surge&nbsp;&nbsp;Reuters",
+    "[Reuters] Toyota and Nissan in talks on engine cooperation, source says - Reuters - Toyota and Nissan in talks on engine cooperation, source says&nbsp;&nbsp;Reuters",
+    "[Reuters] US, China trade truce lends Christmas lift to stocks - Reuters - US, China trade truce lends Christmas lift to stocks&nbsp;&nbsp;Reuters",
+    "[Reuters] Gold near one-month low as US rate-hike bets persist despite soft inflation data - Reuters - Gold near one-month low as US rate-hike bets persist despite soft inflation data&nbsp;&nbsp;Reuters",
+    "[Reuters] EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say - Reuters - EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say&nbsp;&nbsp;Reuters",
+    "[Semis] Stock Market News for Dec 23, 2026 - Nasdaq - Stock Market News for Dec 23, 2026&nbsp;&nbsp;Nasdaq",
+    "[Semis] Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters - Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution&nbsp;&nbsp;Reuters"
   ],
   "debug_error": ""
 }
