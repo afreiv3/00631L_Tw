@@ -1,6 +1,6 @@
 {
   "year": "2026",
-  "count": 110,
+  "count": 111,
   "history": [
     {
       "date": "2026-07-20",
@@ -7273,6 +7273,69 @@
           "pts": 4,
           "max": 10,
           "note": "12/22加權收38667（-2.16%），12/23盤中最低約37651、一度失守3.8萬；季線位置與今日收盤查無，偏弱計4/10"
+        }
+      },
+      "paper": {
+        "cash": 921350,
+        "equity": 921350,
+        "market_value": 0,
+        "return_pct": -7.87,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 19,
+        "wins": 6,
+        "win_rate": 31.6,
+        "realized_pnl": -78650
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:00",
+      "price": null,
+      "score": 50,
+      "zone": "amber",
+      "quant_sum": 30,
+      "ai_sum": 20,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 10,
+          "max": 20,
+          "note": "隔夜費半/Nasdaq/TSM ADR 數據取得失敗、新聞亦查無當日收盤，中性計 10/20。"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 5,
+          "max": 10,
+          "note": "Fed、10Y殖利率、WTI 查無 12/23 當日資料（僅見2026年稍早 10Y 約5%、年內升息預期的背景），中性計 5/10。"
+        },
+        "trend": {
+          "pts": 5,
+          "max": 10,
+          "note": "加權指數與季線數據取得失敗，中性計 5/10。"
         }
       },
       "paper": {
