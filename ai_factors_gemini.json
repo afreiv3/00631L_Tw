@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24 14:15",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25 14:14",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 16.0,
-    "macro": 7.0,
-    "trend": 8.0
+    "sector": 18.0,
+    "macro": 8.0,
+    "trend": 9.0
   },
-  "ai_sentiment_index": 77.5,
-  "summary": "受輝達表現強勁與美股全面反彈帶動，台股今日開盤環境偏多，科技股動能穩健。",
+  "ai_sentiment_index": 87.5,
+  "summary": "美股受貿易樂觀情緒與大型科技股帶動收高，費城半導體與那斯達克表現強勁，有利台股今日多頭走勢。",
   "news_zh": [
-    "美股在輝達帶動下收高，納斯達克指數隨通膨數據公布呈現震盪走高",
-    "道瓊指數突破五萬點大關，受油價下跌與假期市場反彈激勵",
-    "傳出中國正考慮針對美國晶片法案擴大稀土出口管制措施",
-    "美國與中國的貿易情勢傳出正面消息，為股市帶來年底的激勵效果"
+    "華爾街股市在平安夜收高，受貿易樂觀情緒與大型科技股漲勢帶動",
+    "美中貿易休戰延長推動市場漲勢，標誌著聖誕老人行情持續",
+    "輝達股價攀升，受傳聞SpaceX計畫進行2,500億美元人工智慧晶片支出推動",
+    "美國將簽署晶片打擊令，但整體科技板塊仍展現強韌動能"
   ],
   "news": [
-    "[Reuters] EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters - EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say&nbsp;&nbsp;Reuters",
-    "[Reuters] Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters - Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution&nbsp;&nbsp;Reuters",
-    "[Reuters] Wall Street gains, oil dips after US inflation report - Reuters - Wall Street gains, oil dips after US inflation report&nbsp;&nbsp;Reuters",
-    "[Reuters] UK stocks rise as banks rally; Imperial Brands surge - Reuters - UK stocks rise as banks rally; Imperial Brands surge&nbsp;&nbsp;Reuters",
-    "[Reuters] Toyota and Nissan in talks on engine cooperation, source says - Reuters - Toyota and Nissan in talks on engine cooperation, source says&nbsp;&nbsp;Reuters",
-    "[Reuters] US, China trade truce lends Christmas lift to stocks - Reuters - US, China trade truce lends Christmas lift to stocks&nbsp;&nbsp;Reuters",
-    "[Reuters] Gold near one-month low as US rate-hike bets persist despite soft inflation data - Reuters - Gold near one-month low as US rate-hike bets persist despite soft inflation data&nbsp;&nbsp;Reuters",
-    "[Reuters] EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say - Reuters - EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say&nbsp;&nbsp;Reuters",
-    "[Semis] Stock Market News for Dec 23, 2026 - Nasdaq - Stock Market News for Dec 23, 2026&nbsp;&nbsp;Nasdaq",
-    "[Semis] Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters - Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution&nbsp;&nbsp;Reuters"
+    "[Reuters] Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters - Wall Street higher, dollar dips as Trump to sign chip crackdown&nbsp;&nbsp;Reuters",
+    "[Reuters] Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters - Wall Street ends higher on Christmas Eve on trade optimism, megacap gains&nbsp;&nbsp;Reuters",
+    "[Reuters] Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters - Dollar heads for best year since 2022 on Fed rate outlook, yuan gains&nbsp;&nbsp;Reuters",
+    "[Reuters] Most Gulf shares little changed as investors eschew risk - Reuters - Most Gulf shares little changed as investors eschew risk&nbsp;&nbsp;Reuters",
+    "[Reuters] No precious metals market report on Friday, Dec 25 - Reuters - No precious metals market report on Friday, Dec 25&nbsp;&nbsp;Reuters",
+    "[Reuters] Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters - Japan's record budget rides tax windfall, but long-term fiscal risks loom&nbsp;&nbsp;Reuters",
+    "[Reuters] Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes - Reuters - Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes&nbsp;&nbsp;Reuters",
+    "[Reuters] FTSE 100 ends two-week losing streak on financials boost - Reuters - FTSE 100 ends two-week losing streak on financials boost&nbsp;&nbsp;Reuters",
+    "[Semis] Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Nasdaq - Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension&nbsp;&nbsp;Nasdaq",
+    "[Semis] Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters - Wall Street ends higher on Christmas Eve on trade optimism, megacap gains&nbsp;&nbsp;Reuters"
   ],
   "debug_error": ""
 }
