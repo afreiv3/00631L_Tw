@@ -7365,18 +7365,18 @@
     },
     {
       "date": "2026-12-28",
-      "time": "09:15",
-      "price": null,
-      "score": 50,
+      "time": "09:30",
+      "price": 23.27,
+      "score": 60,
       "zone": "amber",
-      "quant_sum": 30,
+      "quant_sum": 40,
       "ai_sum": 20,
       "ai_ok": true,
       "factors": {
         "pattern": {
           "pts": 10.0,
           "max": 20,
-          "note": "盤中資料缺，型態以中性計"
+          "note": "開-0.6%、小幅回落，型態中性"
         },
         "sector": {
           "pts": 10,
@@ -7384,19 +7384,19 @@
           "note": "12/24費半漲跌報導分歧（-0.9%收9,743 vs NVDA+4.4%、AVGO+2.8%），出口管制新法為隱憂，按分歧計10分。"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 15,
           "max": 15,
-          "note": "區間資料缺，以中性計"
+          "note": "現價近今日低點(區間14%) → 接近支撐"
         },
         "volume": {
-          "pts": 7.5,
+          "pts": 15,
           "max": 15,
-          "note": "量能資料缺，以中性計"
+          "note": "推估量約均量1.0倍 → 正常"
         },
         "vwap": {
-          "pts": 5.0,
+          "pts": 0,
           "max": 10,
-          "note": "VWAP 資料缺，以中性計"
+          "note": "現價在VWAP之下(-0.76%) → 弱勢"
         },
         "macro": {
           "pts": 5,
@@ -7411,9 +7411,9 @@
       },
       "paper": {
         "cash": 644571,
-        "equity": 644571,
-        "market_value": 0,
-        "return_pct": -35.54,
+        "equity": 921670,
+        "market_value": 277099,
+        "return_pct": -7.83,
         "holding": true,
         "position": {
           "shares": 11908,
@@ -7426,8 +7426,8 @@
         },
         "shares": 11908,
         "avg_cost": 23.21,
-        "unrealized": -276779,
-        "unrealized_pct": -100.0,
+        "unrealized": 321,
+        "unrealized_pct": 0.12,
         "trades": 19,
         "wins": 6,
         "win_rate": 31.6,
