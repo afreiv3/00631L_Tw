@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25 14:14",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28 14:48",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 18.0,
-    "macro": 8.0,
-    "trend": 9.0
+    "sector": 12.0,
+    "macro": 6.0,
+    "trend": 7.0
   },
-  "ai_sentiment_index": 87.5,
-  "summary": "美股受貿易樂觀情緒與大型科技股帶動收高，費城半導體與那斯達克表現強勁，有利台股今日多頭走勢。",
+  "ai_sentiment_index": 62.5,
+  "summary": "全球市場受美國限制晶片法案與聯準會動向影響呈現觀望，亞洲股市開盤保守，半導體類股面臨壓力。",
   "news_zh": [
-    "華爾街股市在平安夜收高，受貿易樂觀情緒與大型科技股漲勢帶動",
-    "美中貿易休戰延長推動市場漲勢，標誌著聖誕老人行情持續",
-    "輝達股價攀升，受傳聞SpaceX計畫進行2,500億美元人工智慧晶片支出推動",
-    "美國將簽署晶片打擊令，但整體科技板塊仍展現強韌動能"
+    "美國擬祭出限制中國晶片存取法案，市場情緒轉趨審慎",
+    "聯準會升息預期升溫且美元走強，引發風險敏感貨幣與黃金回檔",
+    "新加坡檢方起訴與輝達晶片相關之企業案",
+    "亞洲股市普遍呈現謹慎開盤態勢，投資人聚焦後續Fed會議記錄"
   ],
   "news": [
-    "[Reuters] Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters - Wall Street higher, dollar dips as Trump to sign chip crackdown&nbsp;&nbsp;Reuters",
-    "[Reuters] Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters - Wall Street ends higher on Christmas Eve on trade optimism, megacap gains&nbsp;&nbsp;Reuters",
-    "[Reuters] Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters - Dollar heads for best year since 2022 on Fed rate outlook, yuan gains&nbsp;&nbsp;Reuters",
-    "[Reuters] Most Gulf shares little changed as investors eschew risk - Reuters - Most Gulf shares little changed as investors eschew risk&nbsp;&nbsp;Reuters",
-    "[Reuters] No precious metals market report on Friday, Dec 25 - Reuters - No precious metals market report on Friday, Dec 25&nbsp;&nbsp;Reuters",
-    "[Reuters] Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters - Japan's record budget rides tax windfall, but long-term fiscal risks loom&nbsp;&nbsp;Reuters",
-    "[Reuters] Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes - Reuters - Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes&nbsp;&nbsp;Reuters",
-    "[Reuters] FTSE 100 ends two-week losing streak on financials boost - Reuters - FTSE 100 ends two-week losing streak on financials boost&nbsp;&nbsp;Reuters",
-    "[Semis] Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Nasdaq - Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension&nbsp;&nbsp;Nasdaq",
-    "[Semis] Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters - Wall Street ends higher on Christmas Eve on trade optimism, megacap gains&nbsp;&nbsp;Reuters"
+    "[Reuters] Indian shares edge lower as banks slip on cybersecurity incidents - Reuters - Indian shares edge lower as banks slip on cybersecurity incidents&nbsp;&nbsp;Reuters",
+    "[Reuters] Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters - Stocks hesitant as US bill to curb China's chip access casts shadow&nbsp;&nbsp;Reuters",
+    "[Reuters] Gold drops 1% as Fed rate-hike bets, firm dollar weigh - Reuters - Gold drops 1% as Fed rate-hike bets, firm dollar weigh&nbsp;&nbsp;Reuters",
+    "[Reuters] Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters - Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year&nbsp;&nbsp;Reuters",
+    "[Reuters] Japan November factory output edges up 0.2% month-on-month - Reuters - Japan November factory output edges up 0.2% month-on-month&nbsp;&nbsp;Reuters",
+    "[Reuters] Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters - Singapore prosecutors charge Megaspeed in case linked to Nvidia chips&nbsp;&nbsp;Reuters",
+    "[Reuters] India's Yes Bank rises as Japan's SMFG aims to increase stake - Reuters - India's Yes Bank rises as Japan's SMFG aims to increase stake&nbsp;&nbsp;Reuters",
+    "[Reuters] Risk-sensitive currencies slide on chip worries; yen on intervention watch - Reuters - Risk-sensitive currencies slide on chip worries; yen on intervention watch&nbsp;&nbsp;Reuters",
+    "[Semis] High Open Predicted For Hong Kong Stock Market - Nasdaq - High Open Predicted For Hong Kong Stock Market&nbsp;&nbsp;Nasdaq",
+    "[Semis] Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com - Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap&nbsp;&nbsp;Bloomberg.com"
   ],
   "debug_error": ""
 }
