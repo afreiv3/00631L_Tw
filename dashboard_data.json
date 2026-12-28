@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 11:15 (Taipei)",
+  "updated": "2026-12-28 11:30 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -7364,18 +7364,18 @@
     },
     {
       "date": "2026-12-28",
-      "time": "11:15",
-      "price": 23.13,
-      "score": 62,
+      "time": "11:30",
+      "price": 23.37,
+      "score": 65,
       "zone": "amber",
-      "quant_sum": 42,
+      "quant_sum": 45,
       "ai_sum": 20,
       "ai_ok": true,
       "factors": {
         "pattern": {
-          "pts": 10.0,
+          "pts": 20,
           "max": 20,
-          "note": "開-0.6%、小幅回落，型態中性"
+          "note": "現價守在開盤之上(開-0.5%) → 有利"
         },
         "sector": {
           "pts": 10,
@@ -7383,9 +7383,9 @@
           "note": "12/24費半漲跌報導分歧（-0.9%收9,743 vs NVDA+4.4%、AVGO+2.8%），出口管制新法為隱憂，按分歧計10分。"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 0,
           "max": 15,
-          "note": "現價在區間中段(54%)"
+          "note": "現價在區間上緣(73%) → 屬追高"
         },
         "volume": {
           "pts": 15,
@@ -7395,7 +7395,7 @@
         "vwap": {
           "pts": 10,
           "max": 10,
-          "note": "現價在VWAP之上(+0.51%) → 有利"
+          "note": "現價在VWAP之上(+1.50%) → 有利"
         },
         "macro": {
           "pts": 5,
@@ -7410,9 +7410,9 @@
       },
       "paper": {
         "cash": 644571,
-        "equity": 920003,
-        "market_value": 275432,
-        "return_pct": -8.0,
+        "equity": 922861,
+        "market_value": 278290,
+        "return_pct": -7.71,
         "holding": true,
         "position": {
           "shares": 11908,
@@ -7425,8 +7425,8 @@
         },
         "shares": 11908,
         "avg_cost": 23.21,
-        "unrealized": -1346,
-        "unrealized_pct": -0.49,
+        "unrealized": 1511,
+        "unrealized_pct": 0.55,
         "trades": 19,
         "wins": 6,
         "win_rate": 31.6,
