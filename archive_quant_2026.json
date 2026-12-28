@@ -7365,28 +7365,28 @@
     },
     {
       "date": "2026-12-28",
-      "time": "13:30",
-      "price": 23.34,
-      "score": 58,
+      "time": "15:57",
+      "price": 23.16,
+      "score": 55,
       "zone": "amber",
-      "quant_sum": 38,
+      "quant_sum": 35,
       "ai_sum": 20,
       "ai_ok": true,
       "factors": {
         "pattern": {
-          "pts": 20,
+          "pts": 10.0,
           "max": 20,
-          "note": "現價守在開盤之上(開-0.6%) → 有利"
+          "note": "開-0.6%、小幅回落，型態中性"
         },
         "sector": {
           "pts": 10,
           "max": 20,
-          "note": "12/24費半漲跌報導分歧（-0.9%收9,743 vs NVDA+4.4%、AVGO+2.8%），出口管制新法為隱憂，按分歧計10分。"
+          "note": "費半訊號分歧、今日台積電收盤查不到，以中性10分計。"
         },
         "entry": {
-          "pts": 0,
+          "pts": 7.5,
           "max": 15,
-          "note": "現價在區間上緣(71%) → 屬追高"
+          "note": "現價在區間中段(56%)"
         },
         "volume": {
           "pts": 7.5,
@@ -7396,24 +7396,24 @@
         "vwap": {
           "pts": 10,
           "max": 10,
-          "note": "現價在VWAP之上(+1.15%) → 有利"
+          "note": "現價在VWAP之上(+0.34%) → 有利"
         },
         "macro": {
           "pts": 5,
           "max": 10,
-          "note": "1月升息機率約82.7%、10Y殖利率約5%高檔，但美中延長休兵、油價自高點回落，略波動計5分。"
+          "note": "升息預期與10Y高檔為壓力、美中休兵略緩和，維持略波動5分。"
         },
         "trend": {
           "pts": 5,
           "max": 10,
-          "note": "查不到今日加權收盤與季線位置（抓取失敗），以中性半分計5分。"
+          "note": "查不到今日加權收盤與季線，以中性5分計。"
         }
       },
       "paper": {
         "cash": 644571,
-        "equity": 922504,
-        "market_value": 277933,
-        "return_pct": -7.75,
+        "equity": 920360,
+        "market_value": 275789,
+        "return_pct": -7.96,
         "holding": true,
         "position": {
           "shares": 11908,
@@ -7426,8 +7426,8 @@
         },
         "shares": 11908,
         "avg_cost": 23.21,
-        "unrealized": 1154,
-        "unrealized_pct": 0.42,
+        "unrealized": -989,
+        "unrealized_pct": -0.36,
         "trades": 19,
         "wins": 6,
         "win_rate": 31.6,
