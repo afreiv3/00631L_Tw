@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 12:30 (Taipei)",
+  "updated": "2026-12-29 12:45 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -7435,11 +7435,11 @@
     },
     {
       "date": "2026-12-29",
-      "time": "12:30",
-      "price": 24.14,
-      "score": 72,
-      "zone": "green",
-      "quant_sum": 52,
+      "time": "12:45",
+      "price": 24.15,
+      "score": 65,
+      "zone": "amber",
+      "quant_sum": 45,
       "ai_sum": 20,
       "ai_ok": true,
       "factors": {
@@ -7456,17 +7456,17 @@
         "entry": {
           "pts": 7.5,
           "max": 15,
-          "note": "現價在區間中段(59%)"
+          "note": "現價在區間中段(60%)"
         },
         "volume": {
-          "pts": 15,
+          "pts": 7.5,
           "max": 15,
-          "note": "推估量約均量1.1倍 → 正常"
+          "note": "推估量約均量0.7倍 → 偏離"
         },
         "vwap": {
           "pts": 10,
           "max": 10,
-          "note": "現價在VWAP之上(+0.08%) → 有利"
+          "note": "現價在VWAP之上(+0.21%) → 有利"
         },
         "macro": {
           "pts": 5,
@@ -7481,9 +7481,9 @@
       },
       "paper": {
         "cash": 644571,
-        "equity": 932030,
-        "market_value": 287459,
-        "return_pct": -6.8,
+        "equity": 932149,
+        "market_value": 287578,
+        "return_pct": -6.79,
         "holding": true,
         "position": {
           "shares": 11908,
@@ -7496,8 +7496,8 @@
         },
         "shares": 11908,
         "avg_cost": 23.21,
-        "unrealized": 10681,
-        "unrealized_pct": 3.86,
+        "unrealized": 10800,
+        "unrealized_pct": 3.9,
         "trades": 19,
         "wins": 6,
         "win_rate": 31.6,
