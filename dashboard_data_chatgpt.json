@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 13:30 (Taipei)",
+  "updated": "2026-12-29 16:07 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -6989,20 +6989,31 @@
     },
     {
       "date": "2026-12-29",
-      "time": "13:30",
-      "price": 24.4,
+      "time": "16:07",
+      "price": 24.34,
       "tier1": 38,
-      "ai_index": 50.0,
+      "ai_index": 35.0,
       "target": 0.0,
       "zone": "red",
-      "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+      "zone_label": "⚪ 觀望（非盤中）",
       "gate_open": false,
       "market_ok": false,
       "asset_trend_ok": false,
       "ma10_ok": true,
-      "ai_ok": false,
-      "summary": "（今日盤前判讀尚未產生，暫以中性計）",
-      "news": [],
+      "ai_ok": true,
+      "summary": "美國對古巴發動打擊引發地緣政治擔憂，導致華爾街股市收低並衝擊全球風險偏好，台股開盤面臨下行壓力。",
+      "news": [
+        "[Reuters] Wall Street ends lower as Cuba attack dampens risk appetite - Reuters - Wall Street ends lower as Cuba attack dampens risk appetite&nbsp;&nbsp;Reuters",
+        "[Reuters] World stocks under pressure, dollar gains after US strike on Cuba - Reuters - World stocks under pressure, dollar gains after US strike on Cuba&nbsp;&nbsp;Reuters",
+        "[Reuters] US stock bull market under pressure as 2027 kicks off - Reuters - US stock bull market under pressure as 2027 kicks off&nbsp;&nbsp;Reuters",
+        "[Reuters] Hong Kong home prices ease for a second month in November - Reuters - Hong Kong home prices ease for a second month in November&nbsp;&nbsp;Reuters",
+        "[Reuters] Indian shares muted in thin trade, oil prices in focus - Reuters - Indian shares muted in thin trade, oil prices in focus&nbsp;&nbsp;Reuters",
+        "[Reuters] Standard Chartered restores online, mobile banking after month's second outage - Reuters - Standard Chartered restores online, mobile banking after month's second outage&nbsp;&nbsp;Reuters",
+        "[Reuters] European stocks starts final week of year higher as energy, defensives gain - Reuters - European stocks starts final week of year higher as energy, defensives gain&nbsp;&nbsp;Reuters",
+        "[Reuters] Indonesian mining shares drop after new 60% government levy ruling - Reuters - Indonesian mining shares drop after new 60% government levy ruling&nbsp;&nbsp;Reuters",
+        "[Semis] Wall Street ends lower as Cuba attack dampens risk appetite - Reuters - Wall Street ends lower as Cuba attack dampens risk appetite&nbsp;&nbsp;Reuters",
+        "[Semis] Hong Kong Stock Market Poised To Open Under Water - Nasdaq - Hong Kong Stock Market Poised To Open Under Water&nbsp;&nbsp;Nasdaq"
+      ],
       "paper": {
         "cash": 1012012,
         "shares": 0.0,
@@ -7032,10 +7043,10 @@
         "last_action": "SELL",
         "last_action_reason": "DATA_INVALID_NO_TRADE",
         "tier1": 38,
-        "ai_index": 50.0,
+        "ai_index": 35.0,
         "target": 0.0,
         "zone": "red",
-        "zone_label": "⚪ 觀望（等量化≥35＋趨勢）",
+        "zone_label": "⚪ 觀望（非盤中）",
         "gate_open": false
       }
     }
