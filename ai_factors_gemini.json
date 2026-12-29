@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28 14:48",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 15:16",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 12.0,
-    "macro": 6.0,
-    "trend": 7.0
+    "sector": 6.0,
+    "macro": 3.0,
+    "trend": 5.0
   },
-  "ai_sentiment_index": 62.5,
-  "summary": "全球市場受美國限制晶片法案與聯準會動向影響呈現觀望，亞洲股市開盤保守，半導體類股面臨壓力。",
+  "ai_sentiment_index": 35.0,
+  "summary": "美國對古巴發動打擊引發地緣政治擔憂，導致華爾街股市收低並衝擊全球風險偏好，台股開盤面臨下行壓力。",
   "news_zh": [
-    "美國擬祭出限制中國晶片存取法案，市場情緒轉趨審慎",
-    "聯準會升息預期升溫且美元走強，引發風險敏感貨幣與黃金回檔",
-    "新加坡檢方起訴與輝達晶片相關之企業案",
-    "亞洲股市普遍呈現謹慎開盤態勢，投資人聚焦後續Fed會議記錄"
+    "美國空襲古巴引發地緣政治緊張，導致華爾街股市與那斯達克指數走低",
+    "全球股市承壓且美元走強，投資人風險胃納顯著收斂",
+    "半導體板塊受地緣政治衝突與晶片法案消息衝擊，表現疲弱",
+    "市場預期台股在週二開盤時將面臨進一步修正與賣壓"
   ],
   "news": [
-    "[Reuters] Indian shares edge lower as banks slip on cybersecurity incidents - Reuters - Indian shares edge lower as banks slip on cybersecurity incidents&nbsp;&nbsp;Reuters",
-    "[Reuters] Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters - Stocks hesitant as US bill to curb China's chip access casts shadow&nbsp;&nbsp;Reuters",
-    "[Reuters] Gold drops 1% as Fed rate-hike bets, firm dollar weigh - Reuters - Gold drops 1% as Fed rate-hike bets, firm dollar weigh&nbsp;&nbsp;Reuters",
-    "[Reuters] Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters - Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year&nbsp;&nbsp;Reuters",
-    "[Reuters] Japan November factory output edges up 0.2% month-on-month - Reuters - Japan November factory output edges up 0.2% month-on-month&nbsp;&nbsp;Reuters",
-    "[Reuters] Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters - Singapore prosecutors charge Megaspeed in case linked to Nvidia chips&nbsp;&nbsp;Reuters",
-    "[Reuters] India's Yes Bank rises as Japan's SMFG aims to increase stake - Reuters - India's Yes Bank rises as Japan's SMFG aims to increase stake&nbsp;&nbsp;Reuters",
-    "[Reuters] Risk-sensitive currencies slide on chip worries; yen on intervention watch - Reuters - Risk-sensitive currencies slide on chip worries; yen on intervention watch&nbsp;&nbsp;Reuters",
-    "[Semis] High Open Predicted For Hong Kong Stock Market - Nasdaq - High Open Predicted For Hong Kong Stock Market&nbsp;&nbsp;Nasdaq",
-    "[Semis] Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com - Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap&nbsp;&nbsp;Bloomberg.com"
+    "[Reuters] Wall Street ends lower as Cuba attack dampens risk appetite - Reuters - Wall Street ends lower as Cuba attack dampens risk appetite&nbsp;&nbsp;Reuters",
+    "[Reuters] World stocks under pressure, dollar gains after US strike on Cuba - Reuters - World stocks under pressure, dollar gains after US strike on Cuba&nbsp;&nbsp;Reuters",
+    "[Reuters] US stock bull market under pressure as 2027 kicks off - Reuters - US stock bull market under pressure as 2027 kicks off&nbsp;&nbsp;Reuters",
+    "[Reuters] Hong Kong home prices ease for a second month in November - Reuters - Hong Kong home prices ease for a second month in November&nbsp;&nbsp;Reuters",
+    "[Reuters] Indian shares muted in thin trade, oil prices in focus - Reuters - Indian shares muted in thin trade, oil prices in focus&nbsp;&nbsp;Reuters",
+    "[Reuters] Standard Chartered restores online, mobile banking after month's second outage - Reuters - Standard Chartered restores online, mobile banking after month's second outage&nbsp;&nbsp;Reuters",
+    "[Reuters] European stocks starts final week of year higher as energy, defensives gain - Reuters - European stocks starts final week of year higher as energy, defensives gain&nbsp;&nbsp;Reuters",
+    "[Reuters] Indonesian mining shares drop after new 60% government levy ruling - Reuters - Indonesian mining shares drop after new 60% government levy ruling&nbsp;&nbsp;Reuters",
+    "[Semis] Wall Street ends lower as Cuba attack dampens risk appetite - Reuters - Wall Street ends lower as Cuba attack dampens risk appetite&nbsp;&nbsp;Reuters",
+    "[Semis] Hong Kong Stock Market Poised To Open Under Water - Nasdaq - Hong Kong Stock Market Poised To Open Under Water&nbsp;&nbsp;Nasdaq"
   ],
   "debug_error": ""
 }
