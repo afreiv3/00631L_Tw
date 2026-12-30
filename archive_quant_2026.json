@@ -7507,18 +7507,18 @@
     },
     {
       "date": "2026-12-30",
-      "time": "10:15",
-      "price": 24.11,
-      "score": 56,
+      "time": "10:30",
+      "price": 24.06,
+      "score": 48,
       "zone": "amber",
-      "quant_sum": 45,
+      "quant_sum": 38,
       "ai_sum": 11,
       "ai_ok": true,
       "factors": {
         "pattern": {
           "pts": 20,
           "max": 20,
-          "note": "現價守在開盤之上(開-1.4%) → 有利"
+          "note": "現價守在開盤之上(開-1.5%) → 有利"
         },
         "sector": {
           "pts": 4,
@@ -7528,17 +7528,17 @@
         "entry": {
           "pts": 0,
           "max": 15,
-          "note": "現價在區間上緣(85%) → 屬追高"
+          "note": "現價在區間上緣(71%) → 屬追高"
         },
         "volume": {
-          "pts": 15,
+          "pts": 7.5,
           "max": 15,
-          "note": "推估量約均量0.7倍 → 正常"
+          "note": "推估量約均量0.6倍 → 偏離"
         },
         "vwap": {
           "pts": 10,
           "max": 10,
-          "note": "現價在VWAP之上(+0.50%) → 有利"
+          "note": "現價在VWAP之上(+0.27%) → 有利"
         },
         "macro": {
           "pts": 2,
@@ -7552,28 +7552,20 @@
         }
       },
       "paper": {
-        "cash": 644571,
-        "equity": 931673,
-        "market_value": 287102,
-        "return_pct": -6.83,
-        "holding": true,
-        "position": {
-          "shares": 11908,
-          "entry_price": 23.21,
-          "entry_date": "2026-12-24",
-          "entry_time": "10:45",
-          "cost": 276778.53,
-          "entry_score": 72,
-          "frac": 0.3
-        },
-        "shares": 11908,
-        "avg_cost": 23.21,
-        "unrealized": 10323,
-        "unrealized_pct": 3.73,
-        "trades": 19,
-        "wins": 6,
-        "win_rate": 31.6,
-        "realized_pnl": -78650
+        "cash": 930383,
+        "equity": 930383,
+        "market_value": 0,
+        "return_pct": -6.96,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 20,
+        "wins": 7,
+        "win_rate": 35.0,
+        "realized_pnl": -69617
       }
     }
   ]
