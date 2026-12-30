@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 11:15 (Taipei)",
+  "updated": "2026-12-30 11:30 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -7506,18 +7506,18 @@
     },
     {
       "date": "2026-12-30",
-      "time": "11:15",
-      "price": 24.12,
-      "score": 56,
+      "time": "11:30",
+      "price": 24.37,
+      "score": 48,
       "zone": "amber",
-      "quant_sum": 45,
+      "quant_sum": 38,
       "ai_sum": 11,
       "ai_ok": true,
       "factors": {
         "pattern": {
           "pts": 20,
           "max": 20,
-          "note": "現價守在開盤之上(開-1.5%) → 有利"
+          "note": "現價守在開盤之上(開-1.4%) → 有利"
         },
         "sector": {
           "pts": 4,
@@ -7525,9 +7525,9 @@
           "note": "隔夜Nasdaq -0.6%、S&P -0.3%、NVDA -1.2%、Micron -4.5%，晶片股受美對中出口限制(週五生效)壓抑，偏轉弱；SOX/TSM ADR精確數字查無(Yahoo受阻)。"
         },
         "entry": {
-          "pts": 7.5,
+          "pts": 0,
           "max": 15,
-          "note": "現價在區間中段(65%)"
+          "note": "現價在區間上緣(100%) → 屬追高"
         },
         "volume": {
           "pts": 7.5,
@@ -7537,7 +7537,7 @@
         "vwap": {
           "pts": 10,
           "max": 10,
-          "note": "現價在VWAP之上(+0.41%) → 有利"
+          "note": "現價在VWAP之上(+1.38%) → 有利"
         },
         "macro": {
           "pts": 2,
