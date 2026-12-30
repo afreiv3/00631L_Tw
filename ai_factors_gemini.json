@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29 15:16",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30 14:39",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 6.0,
-    "macro": 3.0,
-    "trend": 5.0
+    "sector": 4.0,
+    "macro": 5.0,
+    "trend": 6.0
   },
-  "ai_sentiment_index": 35.0,
-  "summary": "美國對古巴發動打擊引發地緣政治擔憂，導致華爾街股市收低並衝擊全球風險偏好，台股開盤面臨下行壓力。",
+  "ai_sentiment_index": 37.5,
+  "summary": "美股受美債殖利率上升與科技股賣壓影響而收低，特別是晶片與AI相關類股表現疲軟，將對今日台灣半導體權值股帶來下行壓力。",
   "news_zh": [
-    "美國空襲古巴引發地緣政治緊張，導致華爾街股市與那斯達克指數走低",
-    "全球股市承壓且美元走強，投資人風險胃納顯著收斂",
-    "半導體板塊受地緣政治衝突與晶片法案消息衝擊，表現疲弱",
-    "市場預期台股在週二開盤時將面臨進一步修正與賣壓"
+    "美股因AI擔憂與殖利率攀升收低，納斯達克指數與美光引領科技股賣壓",
+    "輝達在AI市場的主導地位面臨挑戰，黃仁勳遭遇相關困境",
+    "中國針對美國晶片法案批評台灣背叛自身利益",
+    "市場等待聯準會會議記錄，亞洲股市在淡靜交易中表現分歧"
   ],
   "news": [
-    "[Reuters] Wall Street ends lower as Cuba attack dampens risk appetite - Reuters - Wall Street ends lower as Cuba attack dampens risk appetite&nbsp;&nbsp;Reuters",
-    "[Reuters] World stocks under pressure, dollar gains after US strike on Cuba - Reuters - World stocks under pressure, dollar gains after US strike on Cuba&nbsp;&nbsp;Reuters",
-    "[Reuters] US stock bull market under pressure as 2027 kicks off - Reuters - US stock bull market under pressure as 2027 kicks off&nbsp;&nbsp;Reuters",
-    "[Reuters] Hong Kong home prices ease for a second month in November - Reuters - Hong Kong home prices ease for a second month in November&nbsp;&nbsp;Reuters",
-    "[Reuters] Indian shares muted in thin trade, oil prices in focus - Reuters - Indian shares muted in thin trade, oil prices in focus&nbsp;&nbsp;Reuters",
-    "[Reuters] Standard Chartered restores online, mobile banking after month's second outage - Reuters - Standard Chartered restores online, mobile banking after month's second outage&nbsp;&nbsp;Reuters",
-    "[Reuters] European stocks starts final week of year higher as energy, defensives gain - Reuters - European stocks starts final week of year higher as energy, defensives gain&nbsp;&nbsp;Reuters",
-    "[Reuters] Indonesian mining shares drop after new 60% government levy ruling - Reuters - Indonesian mining shares drop after new 60% government levy ruling&nbsp;&nbsp;Reuters",
-    "[Semis] Wall Street ends lower as Cuba attack dampens risk appetite - Reuters - Wall Street ends lower as Cuba attack dampens risk appetite&nbsp;&nbsp;Reuters",
-    "[Semis] Hong Kong Stock Market Poised To Open Under Water - Nasdaq - Hong Kong Stock Market Poised To Open Under Water&nbsp;&nbsp;Nasdaq"
+    "[Reuters] Equities end lower as AI worries, rising yields stir caution - Reuters - Equities end lower as AI worries, rising yields stir caution&nbsp;&nbsp;Reuters",
+    "[Reuters] Stocks little changed in US, Europe a day after Cuba strike - Reuters - Stocks little changed in US, Europe a day after Cuba strike&nbsp;&nbsp;Reuters",
+    "[Reuters] Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters - Nvidia's grip on AI market loosens as Huang's troubles persist&nbsp;&nbsp;Reuters",
+    "[Reuters] STOXX 600 closes flat but marks longest winning streak in 19 months - Reuters - STOXX 600 closes flat but marks longest winning streak in 19 months&nbsp;&nbsp;Reuters",
+    "[Reuters] Indian state oil refiners shift bulk of dollar purchases back to open market, sources say - Reuters - Indian state oil refiners shift bulk of dollar purchases back to open market, sources say&nbsp;&nbsp;Reuters",
+    "[Reuters] Indian shares gain as oil prices ease - Reuters - Indian shares gain as oil prices ease&nbsp;&nbsp;Reuters",
+    "[Reuters] FTSE 100 ends flat as energy gains offset defensive losses in thin trading - Reuters - FTSE 100 ends flat as energy gains offset defensive losses in thin trading&nbsp;&nbsp;Reuters",
+    "[Reuters] China blames Taiwan for betraying its own interests over US chip bill - Reuters - China blames Taiwan for betraying its own interests over US chip bill&nbsp;&nbsp;Reuters",
+    "[Semis] Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027 - Nasdaq - Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027&nbsp;&nbsp;Nasdaq",
+    "[Semis] Equities end lower as AI worries, rising yields stir caution - Reuters - Equities end lower as AI worries, rising yields stir caution&nbsp;&nbsp;Reuters"
   ],
   "debug_error": ""
 }
