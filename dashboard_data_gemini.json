@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 13:30 (Taipei)",
+  "updated": "2026-12-30 15:48 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -5244,19 +5244,30 @@
     },
     {
       "date": "2026-12-30",
-      "time": "13:30",
-      "price": 24.57,
+      "time": "15:48",
+      "price": 24.69,
       "tier1": 38,
-      "ai_index": 50.0,
+      "ai_index": 37.5,
       "target": 0.0,
       "zone": "red",
       "zone_label": "⚪ 觀望（等好買點＋趨勢）",
       "gate_open": false,
       "market_ok": false,
       "asset_trend_ok": true,
-      "ai_ok": false,
-      "summary": "（今日 Gemini 盤前判讀尚未產生，暫以中性計）",
-      "news": [],
+      "ai_ok": true,
+      "summary": "美股受美債殖利率上升與科技股賣壓影響而收低，特別是晶片與AI相關類股表現疲軟，將對今日台灣半導體權值股帶來下行壓力。",
+      "news": [
+        "[Reuters] Equities end lower as AI worries, rising yields stir caution - Reuters - Equities end lower as AI worries, rising yields stir caution&nbsp;&nbsp;Reuters",
+        "[Reuters] Stocks little changed in US, Europe a day after Cuba strike - Reuters - Stocks little changed in US, Europe a day after Cuba strike&nbsp;&nbsp;Reuters",
+        "[Reuters] Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters - Nvidia's grip on AI market loosens as Huang's troubles persist&nbsp;&nbsp;Reuters",
+        "[Reuters] STOXX 600 closes flat but marks longest winning streak in 19 months - Reuters - STOXX 600 closes flat but marks longest winning streak in 19 months&nbsp;&nbsp;Reuters",
+        "[Reuters] Indian state oil refiners shift bulk of dollar purchases back to open market, sources say - Reuters - Indian state oil refiners shift bulk of dollar purchases back to open market, sources say&nbsp;&nbsp;Reuters",
+        "[Reuters] Indian shares gain as oil prices ease - Reuters - Indian shares gain as oil prices ease&nbsp;&nbsp;Reuters",
+        "[Reuters] FTSE 100 ends flat as energy gains offset defensive losses in thin trading - Reuters - FTSE 100 ends flat as energy gains offset defensive losses in thin trading&nbsp;&nbsp;Reuters",
+        "[Reuters] China blames Taiwan for betraying its own interests over US chip bill - Reuters - China blames Taiwan for betraying its own interests over US chip bill&nbsp;&nbsp;Reuters",
+        "[Semis] Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027 - Nasdaq - Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027&nbsp;&nbsp;Nasdaq",
+        "[Semis] Equities end lower as AI worries, rising yields stir caution - Reuters - Equities end lower as AI worries, rising yields stir caution&nbsp;&nbsp;Reuters"
+      ],
       "paper": {
         "cash": 960119,
         "shares": 0.0,
@@ -5271,7 +5282,7 @@
         "max_asset": 1012557,
         "frenzy_days": 0,
         "tier1": 38,
-        "ai_index": 50.0,
+        "ai_index": 37.5,
         "target": 0.0,
         "zone": "red",
         "zone_label": "⚪ 觀望（等好買點＋趨勢）",
