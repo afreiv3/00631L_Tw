@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 15:48 (Taipei)",
+  "updated": "2026-12-31 09:01 (Taipei)",
   "history": [
     {
       "date": "2026-07-20",
@@ -7548,6 +7548,69 @@
           "pts": 6,
           "max": 10,
           "note": "12/29加權收38774(+904點、重返月線)，今日盤中再站3萬9；季線數值與正式收盤查無(Yahoo被擋)，中性略偏多。"
+        }
+      },
+      "paper": {
+        "cash": 930383,
+        "equity": 930383,
+        "market_value": 0,
+        "return_pct": -6.96,
+        "holding": false,
+        "position": null,
+        "shares": 0,
+        "avg_cost": null,
+        "unrealized": 0,
+        "unrealized_pct": 0,
+        "trades": 20,
+        "wins": 7,
+        "win_rate": 35.0,
+        "realized_pnl": -69617
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "time": "09:01",
+      "price": null,
+      "score": 39,
+      "zone": "red",
+      "quant_sum": 30,
+      "ai_sum": 9,
+      "ai_ok": true,
+      "factors": {
+        "pattern": {
+          "pts": 10.0,
+          "max": 20,
+          "note": "盤中資料缺，型態以中性計"
+        },
+        "sector": {
+          "pts": 2,
+          "max": 20,
+          "note": "隔夜美晶片全面轉弱(NVDA約-3.4%、AVGO-1.7%、MU-2.4%)且出口限制週五生效；費半/TSM ADR精確數字查無，依新聞給偏弱。"
+        },
+        "entry": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "區間資料缺，以中性計"
+        },
+        "volume": {
+          "pts": 7.5,
+          "max": 15,
+          "note": "量能資料缺，以中性計"
+        },
+        "vwap": {
+          "pts": 5.0,
+          "max": 10,
+          "note": "VWAP 資料缺，以中性計"
+        },
+        "macro": {
+          "pts": 2,
+          "max": 10,
+          "note": "10Y殖利率約5.06%、Fed 1月升息機率約85%、會議紀要偏鷹；Brent回落至約84~85但仍高，風險升溫。"
+        },
+        "trend": {
+          "pts": 5,
+          "max": 10,
+          "note": "加權12/30收復3萬9、12/29重返月線(38774)；季線數值查無，中性計。"
         }
       },
       "paper": {
