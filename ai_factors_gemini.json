@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31 14:35",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01 15:03",
   "model": "gemini-2.5-flash",
   "factors": {
-    "sector": 4.0,
+    "sector": 3.0,
     "macro": 3.0,
     "trend": 4.0
   },
-  "ai_sentiment_index": 27.5,
-  "summary": "由於人工智慧產業前景的不確定性升高以及聯準會會議紀錄偏向鷹派，導致全球股市與半導體類股普遍拉回修正。",
+  "ai_sentiment_index": 25.0,
+  "summary": "美股封關日全面下挫且納斯達克指數走弱，加上關稅衝擊與AI晶片調查陰霾，對台灣半導體與00631L帶來明顯的短期壓力。",
   "news_zh": [
-    "由於人工智慧相關疑慮升溫，全球股市與半導體類股走跌",
-    "聯準會公布偏向鷹派的會議紀錄後，全球股市維持跌勢",
-    "市場擔憂人工智慧發展與聯準會動向，新興市場投資人情緒跌至兩年低點",
-    "中國國家投資機構承諾協助穩定股市"
+    "美股在2026年封關日全面收黑，主要指數連續四個交易日下跌",
+    "川普祭出銅關稅導致油銅價格跳漲，引發華爾街劇烈震盪",
+    "輝達受AI晶片調查後續影響拖累，股價收低結束2026年交易",
+    "通膨風險升溫使得交易員預期聯準會將於六月前升息三次"
   ],
   "news": [
-    "[Reuters] Stocks drop as AI uncertainty mounts - Reuters - Stocks drop as AI uncertainty mounts&nbsp;&nbsp;Reuters",
-    "[Reuters] Stocks drift, dollar stands tall as AI worries loom over 2027 - Reuters - Stocks drift, dollar stands tall as AI worries loom over 2027&nbsp;&nbsp;Reuters",
+    "[Reuters] US stocks stumble to end 2026, down for fourth straight day - Reuters - US stocks stumble to end 2026, down for fourth straight day&nbsp;&nbsp;Reuters",
+    "[Reuters] Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters - Oil and copper jump as Trump imposes tariffs, US stocks pull back&nbsp;&nbsp;Reuters",
+    "[Reuters] S&P 500 advances for 2026 despite losses in final four months - Reuters - S&P 500 advances for 2026 despite losses in final four months&nbsp;&nbsp;Reuters",
     "[Reuters] Markets in 2026: Bombs, bonds and bots - Reuters - Markets in 2026: Bombs, bonds and bots&nbsp;&nbsp;Reuters",
-    "[Reuters] China state investment firms pledge to help stabilise stock market - Reuters - China state investment firms pledge to help stabilise stock market&nbsp;&nbsp;Reuters",
-    "[Reuters] Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters - Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges&nbsp;&nbsp;Reuters",
-    "[Reuters] Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows - Reuters - Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows&nbsp;&nbsp;Reuters",
-    "[Reuters] European shares poised for strongest monthly gain since April; Fed minutes in focus - Reuters - European shares poised for strongest monthly gain since April; Fed minutes in focus&nbsp;&nbsp;Reuters",
-    "[Reuters] World shares stay down after hawkish Fed minutes, oil drops - Reuters - World shares stay down after hawkish Fed minutes, oil drops&nbsp;&nbsp;Reuters",
-    "[Semis] Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain - Nasdaq - Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain&nbsp;&nbsp;Nasdaq",
-    "[Semis] Stocks drop as AI uncertainty mounts - Reuters - Stocks drop as AI uncertainty mounts&nbsp;&nbsp;Reuters"
+    "[Reuters] European shares end 2026 with fourth straight annual gain - Reuters - European shares end 2026 with fourth straight annual gain&nbsp;&nbsp;Reuters",
+    "[Reuters] Precious metals market report will not be published on Friday, Jan 1 - Reuters - Precious metals market report will not be published on Friday, Jan 1&nbsp;&nbsp;Reuters",
+    "[Reuters] Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters - Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist&nbsp;&nbsp;Reuters",
+    "[Reuters] Traders expect three Fed rate hikes by June as inflation risks rise - Reuters - Traders expect three Fed rate hikes by June as inflation risks rise&nbsp;&nbsp;Reuters",
+    "[Semis] Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day - Nasdaq - Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day&nbsp;&nbsp;Nasdaq",
+    "[Semis] Is a Stock Market Crash Coming After the Nasdaq's 16% Slide? - The Motley Fool - Is a Stock Market Crash Coming After the Nasdaq's 16% Slide?&nbsp;&nbsp;The Motley Fool"
   ],
   "debug_error": ""
 }
